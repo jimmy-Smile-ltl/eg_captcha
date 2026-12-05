@@ -1,0 +1,6 @@
+answer: 黄色小写 p（与参照 小写 o 颜色一样）
+click: (91,33)
+unit: px
+source: offline-solver (unverified)
+note: 目标 bbox=[85, 13, 115, 59]；模板 IoU 0.635，side_ratio 0.119；坐标为点击点；见 annotated.png；未实机验证
+ref: 黄色 小写 O bbox=[227, 43, 267, 91]

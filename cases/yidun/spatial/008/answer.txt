@@ -1,0 +1,5 @@
+answer: 黄色大写 J
+click: (233,66)
+unit: px
+source: offline-solver (unverified)
+note: 目标 bbox=[217, 41, 252, 87]；模板 IoU 0.631，side_ratio 0.469；坐标为点击点；见 annotated.png；未实机验证

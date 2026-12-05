@@ -1,0 +1,266 @@
+{
+  "case_id": "yidun/spatial/011",
+  "kind": "points",
+  "status": "solved",
+  "evidence": "unverified",
+  "confidence": "high",
+  "method": "CV",
+  "method_detail": "color-class segmentation + k-means 3D face split (front/dark side) + bold-font template matching + question-rule selection",
+  "question": "请点击红色大写U",
+  "parsed": {
+    "raw": "请点击红色大写U",
+    "relation": null,
+    "color": 1,
+    "orientation": null,
+    "target_kind": "大写",
+    "target_char": "U",
+    "ref_kind": null,
+    "ref_char": null
+  },
+  "click": [
+    252,
+    84
+  ],
+  "answer": {
+    "char": "U",
+    "cls": "red",
+    "orientation": "side",
+    "bbox": [
+      233,
+      61,
+      268,
+      106
+    ],
+    "iou": 0.59,
+    "side_ratio": 0.495,
+    "color_rgb": [
+      232,
+      118,
+      119
+    ],
+    "angle": 15.0
+  },
+  "ref": null,
+  "instances": [
+    {
+      "char": "u",
+      "cls": "red",
+      "bbox": [
+        119,
+        32,
+        151,
+        79
+      ],
+      "center": [
+        132,
+        53
+      ],
+      "iou": 0.483,
+      "angle": -75.0,
+      "side_ratio": 0.234,
+      "color_rgb": [
+        229,
+        116,
+        117
+      ]
+    },
+    {
+      "char": "U",
+      "cls": "blue",
+      "bbox": [
+        51,
+        34,
+        88,
+        78
+      ],
+      "center": [
+        65,
+        56
+      ],
+      "iou": 0.573,
+      "angle": 15.0,
+      "side_ratio": 0.392,
+      "color_rgb": [
+        119,
+        131,
+        181
+      ]
+    },
+    {
+      "char": "U",
+      "cls": "gray",
+      "bbox": [
+        61,
+        36,
+        71,
+        60
+      ],
+      "center": [
+        65,
+        47
+      ],
+      "iou": 0.078,
+      "angle": -30.0,
+      "side_ratio": 0.583,
+      "color_rgb": [
+        142,
+        139,
+        150
+      ]
+    },
+    {
+      "char": "U",
+      "cls": "gray",
+      "bbox": [
+        78,
+        41,
+        85,
+        76
+      ],
+      "center": [
+        81,
+        61
+      ],
+      "iou": 0.149,
+      "angle": -30.0,
+      "side_ratio": 0.0,
+      "color_rgb": [
+        59,
+        59,
+        68
+      ]
+    },
+    {
+      "char": "U",
+      "cls": "gray",
+      "bbox": [
+        167,
+        52,
+        192,
+        96
+      ],
+      "center": [
+        177,
+        67
+      ],
+      "iou": 0.257,
+      "angle": 90.0,
+      "side_ratio": 1.368,
+      "color_rgb": [
+        194,
+        197,
+        209
+      ]
+    },
+    {
+      "char": "U",
+      "cls": "red",
+      "bbox": [
+        233,
+        61,
+        268,
+        106
+      ],
+      "center": [
+        247,
+        84
+      ],
+      "iou": 0.59,
+      "angle": 15.0,
+      "side_ratio": 0.495,
+      "color_rgb": [
+        232,
+        118,
+        119
+      ]
+    },
+    {
+      "char": "u",
+      "cls": "red",
+      "bbox": [
+        40,
+        85,
+        48,
+        130
+      ],
+      "center": [
+        43,
+        110
+      ],
+      "iou": 0.191,
+      "angle": -45.0,
+      "side_ratio": 0.0,
+      "color_rgb": [
+        247,
+        168,
+        165
+      ]
+    },
+    {
+      "char": "U",
+      "cls": "blue",
+      "bbox": [
+        103,
+        93,
+        120,
+        139
+      ],
+      "center": [
+        108,
+        114
+      ],
+      "iou": 0.295,
+      "angle": 30.0,
+      "side_ratio": 0.236,
+      "color_rgb": [
+        143,
+        157,
+        214
+      ]
+    },
+    {
+      "char": "U",
+      "cls": "gray",
+      "bbox": [
+        200,
+        93,
+        233,
+        137
+      ],
+      "center": [
+        213,
+        113
+      ],
+      "iou": 0.431,
+      "angle": 90.0,
+      "side_ratio": 0.0,
+      "color_rgb": [
+        178,
+        174,
+        171
+      ]
+    },
+    {
+      "char": "u",
+      "cls": "gray",
+      "bbox": [
+        112,
+        96,
+        123,
+        138
+      ],
+      "center": [
+        116,
+        117
+      ],
+      "iou": 0.204,
+      "angle": -45.0,
+      "side_ratio": 0.0,
+      "color_rgb": [
+        58,
+        58,
+        58
+      ]
+    }
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "case_id": "yidun/spatial/001",
+  "kind": "points",
+  "status": "solved",
+  "evidence": "unverified",
+  "confidence": "high",
+  "method": "CV",
+  "method_detail": "color-class segmentation + k-means 3D face split (front/dark side) + bold-font template matching + question-rule selection",
+  "question": "请点击灰色数字4",
+  "parsed": {
+    "raw": "请点击灰色数字4",
+    "relation": null,
+    "color": 0,
+    "orientation": null,
+    "target_kind": "数字",
+    "target_char": "4",
+    "ref_kind": null,
+    "ref_char": null
+  },
+  "click": [
+    39,
+    116
+  ],
+  "answer": {
+    "char": "4",
+    "cls": "gray",
+    "orientation": "side",
+    "bbox": [
+      24,
+      95,
+      57,
+      139
+    ],
+    "iou": 0.686,
+    "side_ratio": 0.417,
+    "color_rgb": [
+      163,
+      163,
+      165
+    ],
+    "angle": 0.0
+  },
+  "ref": null,
+  "instances": [
+    {
+      "char": "4",
+      "cls": "yellow",
+      "bbox": [
+        97,
+        9,
+        133,
+        55
+      ],
+      "center": [
+        115,
+        32
+      ],
+      "iou": 0.552,
+      "angle": 30.0,
+      "side_ratio": 0.0,
+      "color_rgb": [
+        239,
+        194,
+        100
+      ]
+    },
+    {
+      "char": "4",
+      "cls": "yellow",
+      "bbox": [
+        135,
+        35,
+        170,
+        81
+      ],
+      "center": [
+        151,
+        57
+      ],
+      "iou": 0.664,
+      "angle": 0.0,
+      "side_ratio": 0.5,
+      "color_rgb": [
+        249,
+        249,
+        103
+      ]
+    },
+    {
+      "char": "4",
+      "cls": "green",
+      "bbox": [
+        201,
+        42,
+        239,
+        88
+      ],
+      "center": [
+        217,
+        63
+      ],
+      "iou": 0.593,
+      "angle": 15.0,
+      "side_ratio": 0.308,
+      "color_rgb": [
+        146,
+        234,
+        112
+      ]
+    },
+    {
+      "char": "4",
+      "cls": "red",
+      "bbox": [
+        75,
+        60,
+        104,
+        105
+      ],
+      "center": [
+        90,
+        80
+      ],
+      "iou": 0.473,
+      "angle": 0.0,
+      "side_ratio": 0.087,
+      "color_rgb": [
+        235,
+        120,
+        123
+      ]
+    },
+    {
+      "char": "4",
+      "cls": "yellow",
+      "bbox": [
+        143,
+        88,
+        181,
+        135
+      ],
+      "center": [
+        161,
+        115
+      ],
+      "iou": 0.341,
+      "angle": 15.0,
+      "side_ratio": 0.0,
+      "color_rgb": [
+        249,
+        221,
+        63
+      ]
+    },
+    {
+      "char": "4",
+      "cls": "gray",
+      "bbox": [
+        24,
+        95,
+        57,
+        139
+      ],
+      "center": [
+        39,
+        116
+      ],
+      "iou": 0.686,
+      "angle": 0.0,
+      "side_ratio": 0.417,
+      "color_rgb": [
+        163,
+        163,
+        165
+      ]
+    },
+    {
+      "char": "4",
+      "cls": "red",
+      "bbox": [
+        213,
+        95,
+        259,
+        139
+      ],
+      "center": [
+        236,
+        119
+      ],
+      "iou": 0.748,
+      "angle": -15.0,
+      "side_ratio": 0.056,
+      "color_rgb": [
+        226,
+        115,
+        115
+      ]
+    }
+  ]
+}

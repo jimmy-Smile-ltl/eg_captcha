@@ -1,0 +1,6 @@
+answer: 灰色大写 G（与参照 数字 6 颜色一样）
+click: (165,91)
+unit: px
+source: offline-solver (unverified)
+note: 目标 bbox=[142, 68, 185, 112]；模板 IoU 0.814，side_ratio 0.037；坐标为点击点；见 annotated.png；未实机验证
+ref: 灰色 数字 6 bbox=[105, 36, 137, 80]

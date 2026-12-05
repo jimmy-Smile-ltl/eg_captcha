@@ -1,0 +1,5 @@
+answer: 黄色大写 B
+click: (247,113)
+unit: px
+source: offline-solver (unverified)
+note: 目标 bbox=[232, 91, 267, 137]；模板 IoU 0.678，side_ratio 0.000；坐标为点击点；见 annotated.png；未实机验证

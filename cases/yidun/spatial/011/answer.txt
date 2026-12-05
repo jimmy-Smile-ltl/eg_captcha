@@ -1,0 +1,5 @@
+answer: 红色大写 U
+click: (252,84)
+unit: px
+source: offline-solver (unverified)
+note: 目标 bbox=[233, 61, 268, 106]；模板 IoU 0.590，side_ratio 0.495；坐标为点击点；见 annotated.png；未实机验证

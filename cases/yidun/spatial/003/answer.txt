@@ -1,0 +1,6 @@
+answer: 黄色大写 Q（与参照 小写 l 颜色一样）
+click: (151,77)
+unit: px
+source: offline-solver (unverified)
+note: 目标 bbox=[129, 51, 179, 127]；模板 IoU 0.887，side_ratio 0.000；坐标为点击点；见 annotated.png；未实机验证
+ref: 黄色 小写 l bbox=[49, 53, 59, 92]

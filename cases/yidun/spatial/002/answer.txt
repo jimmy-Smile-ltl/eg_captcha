@@ -1,0 +1,5 @@
+answer: 绿色大写 A
+click: (134,35)
+unit: px
+source: offline-solver (unverified)
+note: 目标 bbox=[114, 12, 160, 56]；模板 IoU 0.892，side_ratio 0.054；坐标为点击点；见 annotated.png；未实机验证

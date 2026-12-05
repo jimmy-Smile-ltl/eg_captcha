@@ -1,0 +1,5 @@
+answer: 灰色数字 4
+click: (39,116)
+unit: px
+source: offline-solver (unverified)
+note: 目标 bbox=[24, 95, 57, 139]；模板 IoU 0.686，side_ratio 0.417；坐标为点击点；见 annotated.png；未实机验证

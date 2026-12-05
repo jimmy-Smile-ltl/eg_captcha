@@ -1,0 +1,5 @@
+answer: 蓝色小写 y
+click: (100,90)
+unit: px
+source: offline-solver (unverified)
+note: 目标 bbox=[86, 70, 117, 116]；模板 IoU 0.733，side_ratio 1.511；坐标为点击点；见 annotated.png；未实机验证

@@ -1,0 +1,6 @@
+answer: 绿色数字 2（与参照 小写 c 朝向一样）
+click: (246,116)
+unit: px
+source: offline-solver (unverified)
+note: 目标 bbox=[226, 92, 264, 139]；模板 IoU 0.843，side_ratio 0.000；坐标为点击点；见 annotated.png；未实机验证
+ref: 绿色 小写 C bbox=[63, 61, 100, 107]

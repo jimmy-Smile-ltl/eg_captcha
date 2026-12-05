@@ -17,20 +17,23 @@
     "annotated": "annotated.png"
   },
   "answer_format": "points",
-  "status": "sample-only",
+  "status": "result-pending-review",
   "sample_state": "neutral",
   "solver": {
     "status": "exists",
     "accuracy": "high",
-    "notes": "源记录 3/3 离线；结果待审查"
+    "notes": "本地 CV 求解器 12/12 离线（2026-12-05），逐组目视复核；未实机验证"
   },
   "review": {
     "state": "pass",
     "result": "correct",
-    "reviewed_at": "2026-11-18",
-    "notes": ""
+    "notes": "本地求解器重算后目视复核",
+    "reviewed_at": "2026-12-05T02:12:06.647Z"
   },
-  "notes": "覆盖批次：样本中立收录；结果未纳入。源记录 3/3 离线；结果待审查",
-  "method": "VLM+CV",
-  "method_note": "本地 CV 定位图形 + 视觉 LLM 选空间关系"
+  "notes": "覆盖批次：结果已纳入；结果由零 LLM 本地 CV 求解器重算，旧 VLM 标注已替换",
+  "method": "CV",
+  "method_note": "零 LLM 本地 CV：颜色分割 + 每字 k-means 拆 3D 正面/暗侧面（正向/侧向）+ 模板匹配定字 + 题面规则（颜色/朝向/参照）选目标",
+  "pass_criteria": "点击题面描述的唯一目标字符（颜色、朝向、字符类型与参照关系需全部满足），由服务端判定。",
+  "evidence": "unverified",
+  "confidence": "high"
 }

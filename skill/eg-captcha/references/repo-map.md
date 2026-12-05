@@ -1,4 +1,4 @@
-# 仓库索引（快照 2026-11-25）
+# 仓库索引（快照 2026-12-05）
 
 > 以下路径均相对仓库根目录 `EG_CAPTCHA_ROOT`。
 > 数字与状态以仓库 `README.md` 和各案例 `meta.json` 为准；这里只做路由，不复制正文。
@@ -22,7 +22,7 @@
 | slug | 厂商 | 厂商索引 | 类型数 | 样本 | 方法重点 |
 |---|---|---|---:|---:|---|
 | `geetest` | 极验 GeeTest | `docs/geetest.md` | 4 | 48 | CV（slide/icon）、PROTO（棋盘） |
-| `yidun` | 网易易盾 | `docs/yidun.md` | 12 | 120 | CV、DET+OCR+VLM、DET+CV+VLM、DET+OCR+CV、VLM+CV |
+| `yidun` | 网易易盾 | `docs/yidun.md` | 12 | 120 | CV、DET+OCR+VLM、DET+CV+OCR、DET+OCR+CV |
 | `tencent` | 腾讯云验证码 | `docs/tencent.md` | 5 | 48 | CV、DET+OCR+VLM；invisible 仅文档 |
 | `shumei` | 数美 | `docs/shumei.md` | 5 | 56 | CV、DET+OCR+VLM、DET+OCR+CV（word-order 零 LLM） |
 | `dingxiang` | 顶象 | `docs/dingxiang.md` | 13 | 156 | CV、CV+VLM、VLM；rotate/voice/word-order 无求解器 |
@@ -66,7 +66,7 @@
 ## 快照统计
 
 - 18 家厂商、93 个厂商×类型组合（86 个有案例 + 7 个 documented-only）、995 个案例。
-- 案例状态：629 `sample-only` + 318 `result-pending-review` + 48 `solved`。
-- 人工审查：通过 722 / 部分正确 17 / 未通过 42 / 待审 109 / 不适用 105。
+- 案例状态：617 `sample-only` + 330 `result-pending-review` + 48 `solved`。
+- 人工审查：通过 724 / 部分正确 17 / 未通过 40 / 待审 109 / 不适用 105。
 - 求解器（案例级）：`exists` 668 / `weak` 80 / `partial` 72 / `none` 168 / `browser` 7。
 - 以 `README.md` 当前数字为准，更新仓库后请重读。

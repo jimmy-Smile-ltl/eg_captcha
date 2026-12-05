@@ -1,0 +1,156 @@
+{
+  "case_id": "yidun/spatial/010",
+  "kind": "points",
+  "status": "solved",
+  "evidence": "unverified",
+  "confidence": "high",
+  "method": "CV",
+  "method_detail": "color-class segmentation + k-means 3D face split (front/dark side) + bold-font template matching + question-rule selection",
+  "question": "请点击侧向的大写E",
+  "parsed": {
+    "raw": "请点击侧向的大写E",
+    "relation": null,
+    "color": null,
+    "orientation": "side",
+    "target_kind": "大写",
+    "target_char": "E",
+    "ref_kind": null,
+    "ref_char": null
+  },
+  "click": [
+    108,
+    111
+  ],
+  "answer": {
+    "char": "E",
+    "cls": "red",
+    "orientation": "side",
+    "bbox": [
+      96,
+      89,
+      127,
+      135
+    ],
+    "iou": 0.672,
+    "side_ratio": 0.226,
+    "color_rgb": [
+      250,
+      123,
+      106
+    ],
+    "angle": 15.0
+  },
+  "ref": null,
+  "instances": [
+    {
+      "char": "E",
+      "cls": "blue",
+      "bbox": [
+        33,
+        41,
+        65,
+        87
+      ],
+      "center": [
+        45,
+        60
+      ],
+      "iou": 0.426,
+      "angle": 15.0,
+      "side_ratio": 0.977,
+      "color_rgb": [
+        170,
+        244,
+        252
+      ]
+    },
+    {
+      "char": "E",
+      "cls": "green",
+      "bbox": [
+        126,
+        41,
+        165,
+        87
+      ],
+      "center": [
+        142,
+        65
+      ],
+      "iou": 0.851,
+      "angle": 0.0,
+      "side_ratio": 0.0,
+      "color_rgb": [
+        145,
+        201,
+        126
+      ]
+    },
+    {
+      "char": "e",
+      "cls": "blue",
+      "bbox": [
+        223,
+        52,
+        265,
+        100
+      ],
+      "center": [
+        241,
+        71
+      ],
+      "iou": 0.456,
+      "angle": 90.0,
+      "side_ratio": 1.206,
+      "color_rgb": [
+        116,
+        167,
+        246
+      ]
+    },
+    {
+      "char": "E",
+      "cls": "blue",
+      "bbox": [
+        184,
+        87,
+        213,
+        133
+      ],
+      "center": [
+        195,
+        108
+      ],
+      "iou": 0.312,
+      "angle": -15.0,
+      "side_ratio": 0.1,
+      "color_rgb": [
+        140,
+        214,
+        248
+      ]
+    },
+    {
+      "char": "E",
+      "cls": "red",
+      "bbox": [
+        96,
+        89,
+        127,
+        135
+      ],
+      "center": [
+        108,
+        111
+      ],
+      "iou": 0.672,
+      "angle": 15.0,
+      "side_ratio": 0.226,
+      "color_rgb": [
+        250,
+        123,
+        106
+      ]
+    }
+  ]
+}

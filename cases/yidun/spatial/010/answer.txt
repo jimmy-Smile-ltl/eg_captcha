@@ -1,0 +1,5 @@
+answer: 红色大写 E
+click: (108,111)
+unit: px
+source: offline-solver (unverified)
+note: 目标 bbox=[96, 89, 127, 135]；模板 IoU 0.672，side_ratio 0.226；坐标为点击点；见 annotated.png；未实机验证

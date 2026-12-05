@@ -1,0 +1,156 @@
+{
+  "case_id": "yidun/spatial/006",
+  "kind": "points",
+  "status": "solved",
+  "evidence": "unverified",
+  "confidence": "high",
+  "method": "CV",
+  "method_detail": "color-class segmentation + k-means 3D face split (front/dark side) + bold-font template matching + question-rule selection",
+  "question": "请点击蓝色小写y",
+  "parsed": {
+    "raw": "请点击蓝色小写y",
+    "relation": null,
+    "color": 5,
+    "orientation": null,
+    "target_kind": "小写",
+    "target_char": "y",
+    "ref_kind": null,
+    "ref_char": null
+  },
+  "click": [
+    100,
+    90
+  ],
+  "answer": {
+    "char": "y",
+    "cls": "blue",
+    "orientation": "side",
+    "bbox": [
+      86,
+      70,
+      117,
+      116
+    ],
+    "iou": 0.733,
+    "side_ratio": 1.511,
+    "color_rgb": [
+      140,
+      197,
+      226
+    ],
+    "angle": 0.0
+  },
+  "ref": null,
+  "instances": [
+    {
+      "char": "y",
+      "cls": "red",
+      "bbox": [
+        45,
+        7,
+        74,
+        53
+      ],
+      "center": [
+        55,
+        28
+      ],
+      "iou": 0.475,
+      "angle": 0.0,
+      "side_ratio": 0.546,
+      "color_rgb": [
+        248,
+        183,
+        186
+      ]
+    },
+    {
+      "char": "Y",
+      "cls": "blue",
+      "bbox": [
+        44,
+        53,
+        87,
+        100
+      ],
+      "center": [
+        63,
+        76
+      ],
+      "iou": 0.478,
+      "angle": 15.0,
+      "side_ratio": 0.0,
+      "color_rgb": [
+        109,
+        178,
+        249
+      ]
+    },
+    {
+      "char": "y",
+      "cls": "blue",
+      "bbox": [
+        86,
+        70,
+        117,
+        116
+      ],
+      "center": [
+        100,
+        90
+      ],
+      "iou": 0.733,
+      "angle": 0.0,
+      "side_ratio": 1.511,
+      "color_rgb": [
+        140,
+        197,
+        226
+      ]
+    },
+    {
+      "char": "y",
+      "cls": "blue",
+      "bbox": [
+        175,
+        77,
+        208,
+        123
+      ],
+      "center": [
+        187,
+        99
+      ],
+      "iou": 0.484,
+      "angle": -15.0,
+      "side_ratio": 0.393,
+      "color_rgb": [
+        75,
+        190,
+        248
+      ]
+    },
+    {
+      "char": "y",
+      "cls": "blue",
+      "bbox": [
+        223,
+        85,
+        259,
+        131
+      ],
+      "center": [
+        245,
+        111
+      ],
+      "iou": 0.556,
+      "angle": 45.0,
+      "side_ratio": 0.0,
+      "color_rgb": [
+        74,
+        187,
+        246
+      ]
+    }
+  ]
+}
