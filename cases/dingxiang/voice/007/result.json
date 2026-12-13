@@ -1,0 +1,47 @@
+{
+  "case_id": "dingxiang/voice/007",
+  "kind": "digits",
+  "status": "solved",
+  "evidence": "offline-verified",
+  "confidence": "high",
+  "answer": {
+    "kind": "digits",
+    "unit": "digits4",
+    "text": "6518"
+  },
+  "solution": {
+    "language": "en",
+    "source_set": "14",
+    "method": "energy VAD -> MFCC(13 dims, 40 frames) mean-template 1-NN -> two-read digit arbitration",
+    "sample_rate": 22050,
+    "duration_s": 17.07,
+    "segments": 10,
+    "read1_digits": "6518",
+    "read2_digits": "6518",
+    "read1_margins": [
+      103.94,
+      37.83,
+      22.28,
+      80.78
+    ],
+    "read2_margins": [
+      100.4,
+      38.22,
+      17.98,
+      74.75
+    ],
+    "elapsed_ms": 29.6,
+    "validation": "LOOCV on the 24-sample source set: 192/192 segments, 24/24 samples (truth = ASR labels)",
+    "asr_truth": {
+      "model": "faster-whisper small",
+      "pass1": "6518",
+      "pass2": "6518",
+      "avg_logprob": [
+        -0.27,
+        -0.28
+      ]
+    },
+    "note": "离线结果；未在线提交，未人工听音复核"
+  },
+  "notes": "顶象语音验证 4 位数字；AUDIO(DSP) 求解器与 ASR 转写交叉一致；等待人工审查"
+}

@@ -1,0 +1,160 @@
+{
+  "case_id": "kgcaptcha/word-order/002",
+  "kind": "points+order",
+  "status": "solved",
+  "evidence": "unverified",
+  "confidence": "low",
+  "method": "DET+OCR+CV",
+  "method_detail": "flat-color clusters + connected components + size prior + multi-angle/multi-mask RapidOCR voting + word/idiom lexicon assignment (3-char words + 4-char idioms, unified scoring)",
+  "word": "金夫人",
+  "word_len": 3,
+  "source": "word3",
+  "score": 1.335,
+  "total": 0.817,
+  "margin": 0.261,
+  "cover": 3,
+  "top1_hits": 1,
+  "n_glyphs": 8,
+  "order": [
+    {
+      "step": 1,
+      "char": "金",
+      "glyph_index": 8,
+      "box": [
+        315,
+        151,
+        333,
+        179
+      ],
+      "center": [
+        324.0,
+        165.0
+      ],
+      "ocr_votes": 7
+    },
+    {
+      "step": 2,
+      "char": "夫",
+      "glyph_index": 1,
+      "box": [
+        11,
+        25,
+        49,
+        62
+      ],
+      "center": [
+        30.0,
+        43.5
+      ],
+      "ocr_votes": 47
+    },
+    {
+      "step": 3,
+      "char": "人",
+      "glyph_index": 6,
+      "box": [
+        239,
+        151,
+        281,
+        179
+      ],
+      "center": [
+        260.0,
+        165.0
+      ],
+      "ocr_votes": 10
+    }
+  ],
+  "candidates": [
+    {
+      "idiom": "金夫人",
+      "total": 0.817,
+      "score": 1.335,
+      "prior": 0.231,
+      "cover": 3,
+      "top1": 1,
+      "src": "word3"
+    },
+    {
+      "idiom": "好心人",
+      "total": 0.556,
+      "score": 0.6,
+      "prior": 0.655,
+      "cover": 2,
+      "top1": 1,
+      "src": "word3"
+    },
+    {
+      "idiom": "一夫之勇",
+      "total": 0.491,
+      "score": 1.519,
+      "prior": 0.0,
+      "cover": 2,
+      "top1": 2,
+      "src": "base"
+    },
+    {
+      "idiom": "一夫之用",
+      "total": 0.491,
+      "score": 1.519,
+      "prior": 0.0,
+      "cover": 2,
+      "top1": 2,
+      "src": "base"
+    },
+    {
+      "idiom": "一心一意",
+      "total": 0.443,
+      "score": 0.753,
+      "prior": 1.0,
+      "cover": 2,
+      "top1": 2,
+      "src": "base"
+    },
+    {
+      "idiom": "好心好意",
+      "total": 0.401,
+      "score": 0.711,
+      "prior": 0.803,
+      "cover": 2,
+      "top1": 2,
+      "src": "base"
+    },
+    {
+      "idiom": "小金人",
+      "total": 0.398,
+      "score": 0.344,
+      "prior": 0.231,
+      "cover": 2,
+      "top1": 0,
+      "src": "word3"
+    },
+    {
+      "idiom": "中心列",
+      "total": 0.379,
+      "score": 0.286,
+      "prior": 0.231,
+      "cover": 2,
+      "top1": 0,
+      "src": "word3"
+    },
+    {
+      "idiom": "一德一心",
+      "total": 0.299,
+      "score": 0.753,
+      "prior": 0.0,
+      "cover": 2,
+      "top1": 2,
+      "src": "base"
+    },
+    {
+      "idiom": "一心一力",
+      "total": 0.293,
+      "score": 0.753,
+      "prior": 0.0,
+      "cover": 2,
+      "top1": 2,
+      "src": "base"
+    }
+  ]
+}

@@ -3,13 +3,13 @@
 ![vendors](https://img.shields.io/badge/vendors-19-brightgreen?style=flat-square)
 ![vendor types](https://img.shields.io/badge/vendor_types-94-blue?style=flat-square)
 ![type pages](https://img.shields.io/badge/type_pages-87-9cf?style=flat-square)
-![cases](https://img.shields.io/badge/cases-1009-blueviolet?style=flat-square)
+![cases](https://img.shields.io/badge/cases-1021-blueviolet?style=flat-square)
 ![code](https://img.shields.io/badge/runnable_code-0-red?style=flat-square)
-![review](https://img.shields.io/badge/review-109_pending-orange?style=flat-square)
+![review](https://img.shields.io/badge/review-127_pending-orange?style=flat-square)
 ![license](https://img.shields.io/badge/license-CC_BY--NC--SA_4.0-lightgrey?style=flat-square)
 [![live viewer](https://img.shields.io/badge/live-viewer-5eead4?style=flat-square)](https://eg-captcha-viewer.jimmysmileltl.workers.dev/)
 
-> **19 家厂商 · 94 个厂商×类型 · 87 个类型页 · 1009 组真实样本 · 0 可执行代码**
+> **19 家厂商 · 94 个厂商×类型 · 87 个类型页 · 1021 组真实样本 · 0 可执行代码**
 >
 > 一个不发放武器、只沉淀知识的验证码档案库：样本、方法、成本、失败原因，按厂商与类型整理。文档分层：`docs/<vendor>.md` 是索引，`cases/<vendor>/<type>/README.md` 是详解（可含 `text` 伪代码/公式，不含可运行脚本）。
 >
@@ -17,7 +17,7 @@
 
 **一句话**：按厂商/类型查样本，按类型页看思路与结果，按方法/成本选路线，按审查状态看可信度。
 
-**English**：A zero-code CAPTCHA knowledge base — 19 vendors, 94 vendor×type combinations, 1009 real samples, method tags (CV/DET/OCR/VLM/ASR/PROTO/ACT), cost notes, and honest failure records.
+**English**：A zero-code CAPTCHA knowledge base — 19 vendors, 94 vendor×type combinations, 1021 real samples, method tags (CV/DET/OCR/VLM/AUDIO/ASR/PROTO/ACT), cost notes, and honest failure records.
 
 > ⭐ 如果这个库帮你省下收集样本或技术选型的时间，点个 Star，让更多人找到它。
 >
@@ -26,9 +26,9 @@
 ## 为什么值得收藏
 
 - **19 家厂商，一张地图**：极验、易盾、腾讯、数美、顶象、天爱、百度、银联、企讯通、凯格、美团、Amazon、reCAPTCHA、hCaptcha、HUMAN、DataDome、MTCaptcha、哔哩哔哩 B站、小红书，主流与长尾都在。
-- **1009 组真实样本，不是手绘示意图**：来自公开 demo、体验页或公开挑战页；每组都有来源、类型、方法和状态。
+- **1021 组真实样本，不是手绘示意图**：来自公开 demo、体验页或公开挑战页；每组都有来源、类型、方法和状态。
 - **方法 + 成本，一起给**：CV / DET / OCR / VLM / ASR / PROTO / ACT，标明是否借助多模态 LLM，以及量大时该不该换路线。
-- **失败也归档**：22 个类型没有求解器（15 个有案例，7 个仅文档）、6 个效果差、6 个部分进展、2 个只能靠浏览器；为什么没解，往往比“能解”更有信息量。
+- **失败也归档**：18 个类型没有求解器（11 个有案例，7 个仅文档）、6 个效果差、6 个部分进展、2 个只能靠浏览器；为什么没解，往往比“能解”更有信息量。
 - **0 可执行代码，分享无压力**：没有 solver、token、密钥、原始报文或命令；类型页只含 `text` 伪代码/公式，适合在公司内部、课堂和团队里传阅。
 - **AI 也能直接用**：自带 Claude Code skill，按厂商/类型/方法检索，不用把整库塞进上下文。
 
@@ -40,11 +40,11 @@
 |---|---|
 | 厂商 | 19 家 |
 | 厂商×类型 | 94 个（44 个主类型，含无图/仅文档类型） |
-| 案例 | 1009 组（617 个纯样本 + 330 个结果待审 + 62 个已解） |
-| 人工审核 | 795 组已审（通过 738 / 部分正确 17 / 未通过 40）；待审 109 / 不适用 105 |
+| 案例 | 1021 组（571 个纯样本 + 388 个结果待审 + 62 个已解） |
+| 人工审核 | 837 组已审（通过 782 / 部分正确 17 / 未通过 38）；待审 127 / 不适用 57 |
 | 类型页 | 87 篇（每个有案例的厂商×类型一篇） |
 | 厂商索引 | 19 篇（+ 类型清单、方法论、体验入口共 22 篇 docs） |
-| 类型级求解器 | 有 56 / 混合 2 / 无 22（含 7 个仅文档类型）/ 效果差 6 / 部分进展 6 / 需浏览器 2 |
+| 类型级求解器 | 有 60 / 混合 2 / 无 18（含 7 个仅文档类型）/ 效果差 6 / 部分进展 6 / 需浏览器 2 |
 | 可执行代码 | 0（无 py/js/html/sh；类型页可含 `text` 伪代码） |
 | 体积 | 约 443 MB（以图片、音频与过程图为主） |
 
@@ -123,13 +123,14 @@
 | `CV` | 否 | 缺口、边缘、几何、模板 | 极验 slide / 易盾 jigsaw / 顶象 jigsaw / 易盾 word-group | 最低；量大更省 |
 | `DET` | 否 | 图标、网格、字符框 | 易盾 text-click / 腾讯 text-click / 天爱 icon-click | 中；需权重/标注 |
 | `OCR` | 否 | 文字点选、字体、语序 | 易盾 text-click / 腾讯 text-click / MTCaptcha（OCR 兜底） | 低-中 |
-| `VLM` | **是** | 语义点选、空间推理、网格、长尾 | reCAPTCHA grid / Amazon grid / 腾讯 spatial（建议） | **起步最便宜；按调用计费** |
+| `VLM` | **是** | 语义点选、空间推理、网格、长尾 | reCAPTCHA grid / Amazon grid / hCaptcha area-select（建议） | **起步最便宜；按调用计费** |
 | `ASR` | 否 | 音频听写、语音验证 | Amazon audio / reCAPTCHA audio / DataDome audio | 中 |
+| `AUDIO` | 否 | 能量 VAD、MFCC 模板、音频 DSP | 顶象 voice / DataDome audio | 低-中 |
 | `PROTO` | 否 | 棋盘枚举、token、PoW | 极验 gobang / Amazon token / reCAPTCHA v3 | 低 |
 | `ACT` | 否 | 轨迹、按压、无感 | 银联 no-image / HUMAN press-hold | 低 |
 | `NONE` | — | 未做，括号内为建议路线 | 凯格 / hCaptcha / 企讯通 | — |
 
-**选型口诀**：坐标题先 CV/DET，文字题先 OCR/DET，语义与长尾题先 VLM，声音题先 ASR，无题面题看 PROTO/ACT。
+**选型口诀**：坐标题先 CV/DET，文字题先 OCR/DET，语义与长尾题先 VLM，声音题先 AUDIO/ASR，无题面题看 PROTO/ACT。
 
 **成本判断**：VLM 不需要训练数据和标注，适合语义题、长尾题、网格题；量大时 CV 更便宜、更稳定。常见组合是 CV/OCR 先定位，VLM 只对分歧点或语义点调用（如 `DET+OCR+VLM`）。
 
@@ -162,11 +163,11 @@
 | 网易易盾 | 12 | 120 | CV / DET+OCR+VLM / DET+CV+OCR / DET+OCR+CV | [yidun.md](docs/yidun.md) |
 | 腾讯云验证码 | 5 | 48 | CV / DET+OCR+VLM | [tencent.md](docs/tencent.md) |
 | 数美 | 5 | 56 | CV / DET+OCR+VLM / DET+OCR+CV | [shumei.md](docs/shumei.md) |
-| 顶象 | 13 | 156 | CV / VLM / CV+VLM | [dingxiang.md](docs/dingxiang.md) |
+| 顶象 | 13 | 156 | CV / VLM / CV+VLM / CV+OCR / AUDIO | [dingxiang.md](docs/dingxiang.md) |
 | 天爱 | 14 | 156 | CV / CV+ACT / VLM / VLM+ACT / DET+OCR+VLM | [tianai.md](docs/tianai.md) |
 | 中国银联 | 5 | 48 | CV / VLM / PROTO+ACT | [cup.md](docs/cup.md) |
 | 企讯通 | 6 | 84 | CV / DET+OCR+CV / CV+ACT / NONE（rotate） | [qingtongbu.md](docs/qingtongbu.md) |
-| 凯格 | 5 | 60 | DET+CV+OCR（文字点选 weak）、其余 NONE | [kgcaptcha.md](docs/kgcaptcha.md) |
+| 凯格 | 5 | 72 | DET+CV+OCR（文字点选 weak）/ DET+OCR+CV（语序点选 exists）、其余 NONE | [kgcaptcha.md](docs/kgcaptcha.md) |
 | 美团 Yoda | 5 | 60 | CV / DET+OCR（部分进展） | [meituan.md](docs/meituan.md) |
 | Amazon AWS WAF | 3 | 24 | VLM / ASR / PROTO | [amazon.md](docs/amazon.md) |
 | Google reCAPTCHA | 4 | 36 | VLM / ASR / PROTO | [recaptcha.md](docs/recaptcha.md) |
@@ -180,6 +181,13 @@
 
 ## 最近更新
 
+- **2026-12-14**：凯格语序点选 `kgcaptcha/word-order` **全量 24 组统一重跑，去噪增强后 5 组经用户确认正确**。检测端新增「同色胶囊源」：对墨色与局部背景差足够的候选，按该字自身颜色在局部窗口重建近色掩膜，并用 1px 膨胀桥接 1–2px 笔画断口，救回被背景线条切断的描边字（020 的 顶 被蓝色波线切开只剩 40×31 残片，重建后恢复完整字形）；打分端新增「墨色-背景差惩罚」，压制墨色≈背景的伪字框。重跑后 22/24 出答案（10 high / 7 medium / 5 low，013/015 拒答）：此前 2026-12-13 目检判为「不一致」的 5 组全部给出 **败家子 / 不二门 / 解人颐 / 烧冷灶 / 顶梁柱**，经用户确认答案与语序正确，`review` 记 pass；016 文字狱（high）与 021 好心人（low）仍未确认、保持待审。三字库补齐 解人颐/烧冷灶/顶梁柱/不二门 等缺收词（130,988 条）。类型页八节与 `docs/kgcaptcha.md` 按新结果重写，README/skill 快照同步；viewer 重建并核对全部 24 组展示。案例总数 1021（571 纯样本 + 388 待审 + 62 已解）；审查 837 已审（782 通过 / 17 部分正确 / 38 未通过）、待审 127、不适用 57。
+- **2026-12-13**：凯格语序点选 `kgcaptcha/word-order` **新增 12 组盲测样本（013–024），无答案盲跑验证求解器**。新样本采集时不带任何人工答案，求解器离线出完候选后才逐组目检：**3 组与字形一致**（022 拍马屁、023 软钉子、024 放大镜）、**5 组不一致**（014 真值疑似败家子、016 蒙古文、018 解人颐、019 烧冷灶、020 顶梁柱）、1 组部分（017 不二法门：真实字框只有 不/二/门，点击序可能对，但词标签多出没有字框的「法」）、1 组存疑（021 描边云线无法辨认）、2 组拒答（013/015 读字证据不足）。主因是背景伪字框读出强票后抢走真字位置（014 的 败×24 输给渐变条「一×23」，016 的「安」来自花瓣框），以及三字词库缺 解人颐/烧冷灶/顶梁柱/不二门 这类常见词，求解器只能凑出 安子文、中和力、一一分 等在库错词；盲测下 margin ≤ 0.02 的 low/medium 候选全部不可信，说明前 12 组的好成绩与已知答案下的迭代有关。24 组全部入库（21 组出答案），类型页新增盲测核对表与三类盲测失败项，`docs/kgcaptcha.md`、README/skill 统计、samples 同步；viewer 修复无答案案例的结果面板（007 现在显示「候选定位（非答案）」并明确说明未给候选），重建后核对 007 与 024。案例总数 1009→1021（572 纯样本 + 387 待审 + 62 已解）。
+- **2026-12-13**：凯格语序点选 `kgcaptcha/word-order` **第二轮修正：答案支持三字词，去噪与中间过程图重做**。核对发现 008–012 的答案其实是三字词——赶时髦、一指禅、应用文、百叶窗、露一手，原先「答案必为四字成语」的假设在这 5 组上全错。求解器新增 130,985 条三字词库（剔除纯数词串），与 29,502 条成语主库、16,274 条补充库统一指派打分：读字证据按「读字等级 × 绝对票数强度」计（旧版按票数占比，会压掉只有单一读法的生僻字），加入无票位罚分与覆盖率门槛，三字/四字跨词长取最优；OCR 系统性误读（百几乎总被读成自/首）以协同投票映射回目标字再参与定序。9 组已核对答案全部命中（001/003/005/006 审查通过，008–012 经人工核对一致），002 缺「十」、004 低置信、007 读字证据不足不发布候选（11/12 出答案）。过程图重做为三步：`denoised.png`（只保留答案字形像素，背景与干扰线涂白，保留范围限制在字框约 2px 邻域内，同色细线伸出框外的线尾也裁掉——011 百上的斜线由此清除；未解出时展示全部候选字）、`ocr.png`（逐框放大裁片 + 多角度读字票数，绿框标记被答案采用的框）、`mark.png`（候选框 + 序号 + 读字），未解出的 007 也有完整过程图；类型页八节重写，`docs/kgcaptcha.md`、README 统计与 samples 同步；viewer 重建并核对 011/012 的过程图与布局。
+- **2026-12-13**：顶象语序点选 `dingxiang/word-order` 从「无求解器、LLM 标注」升级为**零 LLM 求解器**（离线 7/12，待审）。切字沿用候选切分 CV（48/48 框），每字 8 种掩码变体 × 25 个旋转角度，ddddocr(default+beta) 与 RapidOCR 逐张投票；再以 29,502 条成语库 × 24 种语序分配打分（可读性置信 rel→conf、未知槽、弱词频先验 0.1）定语序。发现并纠正：旧 `annotated.png` 实为 LLM 求解器产物，12 组里 8 组成语与人工判读不符（如 007 把「争前恐后」读成「争先恐后」），已全部替换为求解器标注；真值由 8 倍字形拼图与 5 倍放大图人工判读（001/010 中等置信）。12 组写入 `answer.txt` / `result.json`（含 `manual_truth` / `matches_manual_truth`）与过程图 `cv_glyphs.png`，状态 `result-pending-review`、证据 `unverified`、审查 12 待审。已知边界：空心描边字不可直接读（003 依→金、004 仅 1 个 top1 命中），形近字（001 之→一、007 前→平）与弱先验仍有 5 组错误。类型页重写为 B 档八节，`docs/dingxiang.md` 与 README/skill 统计同步；viewer 重建。
+- **2026-12-13**：腾讯空间推理 `tencent/spatial` **改为零 LLM 本地 CV 求解器，12/12 离线对人工锁定答案（偏差 ≤3px）**，放弃 VLM 建议路线。流水线：颜色类分割 → 同色复合体行切分（一侧恒宽条带、几何体侧近实心 ≥0.88 且高度 ≥30%；候选中取字母侧 2D 模板 IoU 最高者，避免切进宽碗字形）→ 2D 前视模板定字 top-5（62 字形 × 13 字体 × 3 横向缩放，轮廓 IoU）→ 侧对分（最亮色簇竖直最长亮带 × 窄宽比 × 高度占比）与几何体模板（球/柱/锥/立方体）→ 题面文法（侧对/正对/正下方/上面/大小写对应）选目标；提交坐标为场景 ×2（680×460）。12 组写入 `solve.png` / `answer.txt` / `result.json`（场景/截图/提交三点坐标、字形 top-5、侧对分、模板得分、候选清单），状态 `result-pending-review`、证据 `unverified`、审查 12 通过（离线目视复核，未实机验证；挑战已过期、单次机会）。已知边界：侧对弱样本边际薄（007 0.131）、形近字 top-1 混淆（Q→o、X→z、R→k、G→a，靠 top-5 锁锚）、复合体仅支持竖直堆叠。类型页重写为八节，`docs/tencent.md`、README/skill 统计与 samples 同步；viewer 重建。
+- **2026-12-13**：凯格语序点选 `kgcaptcha/word-order` 从「无求解器」升级为**零 LLM 本地 CV 求解器**（已被同日第二轮修正取代：008–012 实为三字词、评分与过程图均已重做，见上）。两步：① 平色连通域量化 + 近色链式合并 + 背景差源定位散落汉字，尺寸先验枚举 4 元组合（最大边 22–56px、最小边 ≥14、墨量 ≥50），不足 4 字时放宽阈值重试，并把「大块 + 小碎片」（面积比 <0.2 且 IoU >0.06）并回同一字；② 每字三条 OCR 路线（原图裁片 ±25° + kmeans 变体 / 颜色隔离 / 颜色掩码线稿 ±45°，RapidOCR small+medium 投票），再枚举「字框 → 成语位置」注入分配（4 字 24 种、3 字 4P3 种），总分 = 证据分 + top1 命中 + 覆盖率 + THUOCL 词频先验；主库 29,502 条之外补 16,274 条本地成语库（需超主库 +0.35 才采用）。12/12 组给出成语与点击序，9 组目检语序与字形一致；004（自/求误读成福，落点可能互换）、007（只检出 3 字，缺「意」）、012（照片背景仅 2 字有票）仍弱。12 组写入 `answer.txt` / `result.json` 与语序标注 `annotated.png`，状态 `result-pending-review`、证据 `unverified`、审查 `pending`；类型页重写为八节，`docs/kgcaptcha.md` 与 README/skill 统计同步；viewer 重建并核对 003。
+- **2026-12-13**：顶象语音验证 `dingxiang/voice` **从“无转写、无求解器”升级为零模型 DSP 离线解出 12/12**。音频结构是同一组 4 位数字连读两遍（10 段：介绍 + 4 位 + 介绍 + 4 位）；求解器用能量 VAD（15 ms/5 ms、峰值 5%、合并 250 ms）+ MFCC（13 维、40 帧、CMVN）平均模板 1-NN，并与第一遍逐位裁决；不使用模型文件。12 组答案与 faster-whisper 双遍转写一致，源集 LOOCV 192/192 段级、24/24 样本级；本库 12 组单条 20.6–29.6 ms。12 组写入 `answer.txt` / `result.json`，状态 `result-pending-review`、证据 `offline-verified`；未在线提交、未人工听音，009 因 ASR 第二遍为空标 medium。类型页重写为八节，`docs/dingxiang.md` 与 README/skill 统计同步；viewer 新增数字答案卡，重建并核对（19 厂商 / 94 厂商×类型 / 1009 案例）。
 - **2026-12-13**：新增小红书滑块 `xiaohongshu/slide` 14 组（`solved`）。题型是**双缺口**：背景里一个真目标、一个由背景其他内容压暗的干扰缺口；拼图块横向位移由逐题生成的平滑非线性曲线映射，纵向位置随横向进度走弧线。源记录双缺口判别 14/14（top1 NCC 0.800–0.977、次峰 ≤0.566）、线上通过 4 次；14 组收录 `solved.png` / `answer.txt` / `result.json`，`solved.png` 以拼图块原始亮度按 alpha 合成（源概览图缺口偏暗，未采用），最终 `dx` 与落点可逐组核对；审查 `pass` 14（correct 14）。**不公开曲线闭式与生成常量**；001 另附单轮 `mark.png` 轨迹图，仅作可视化，不提供轨迹坐标数组。新增厂商索引 `docs/xiaohongshu.md`，同步 `docs/types.md`、`docs/demos.md`、NOTICE、CONTRIBUTING 与 skill；viewer 重建（19 厂商 / 94 厂商×类型 / 1009 案例）。
 - **2026-12-05**：网易易盾空间推理 `yidun/spatial` **改为零 LLM 本地 CV 求解器，12/12 离线全对**。放弃 VLM+CV 路线（旧一轮 12 组里 3 组点错，005/011 人工审查判错）；新求解器沿用「分割 → 属性 → 规则选目标」架构：颜色类分割 + 每字 k-means(K=4) 拆 3D 正面/暗侧面（`side_ratio` = 暗侧面/正面，≥0.12 判侧向）+ 6 种粗黑字体模板匹配定字 + 直接/参照两类题面规则选目标。12 组结果按本地解算重写（`annotated.png` / `answer.txt` / `result.json`），002/009 补正向/侧向与参照筛选过程图；005/011 由 fail 改判 pass，审查统计 12 通过 / 0 错误。类型页八节、`docs/yidun.md`、README/skill 统计与 samples README 同步；viewer 重建。
 
@@ -245,7 +253,7 @@
 - **2026-11-15**：修正网易易盾分类：`yidun/jigsaw` 收录源目录全部 12 组缺口滑块，`yidun/inference` 单独收录 12 组 8 块换位乱序拼图；在线浏览器改为“类型首页 → 同类型全部案例 → 左右对照详情”，覆盖 89 个厂商×类型（含 8 个仅文档），类型页补官方体验入口；补齐 192 个背景还原图与 309 个结果图（源目录可视化，未复核）；详情页新增人工审核（本地 + Cloudflare Worker/KV 远端），支持 ↑↓ 切换案例。
 - **2026-11-08**：仓库公开；新增 Claude Code skill；README 重构；在线浏览器上线：[eg-captcha-viewer](https://eg-captcha-viewer.jimmysmileltl.workers.dev/)。
 - **2026-11-07**：Google reCAPTCHA 扩到 4 类：新增音频 12 组、v3 documented-only；Amazon 新增音频 12 组；全部案例补方法标签。
-- 当前 109 个结果待人工审查、105 个案例无结果可审；审查结果会回填到案例 `meta.json`。
+- 当前 127 个结果待人工审查、57 个案例无结果可审；审查结果会回填到案例 `meta.json`。
 
 ## 热门体验入口
 
@@ -297,7 +305,7 @@
 
 不能。它是知识库，不含求解器、API、token、签名或调用代码；类型页只有不可执行的 `text` 伪代码/公式。它帮你判断题型、方法、成本与可信度；需要实现请自行编写或使用对应的 solver 项目。
 
-**Q：1009 组样本都能商用吗？**
+**Q：1021 组样本都能商用吗？**
 
 不能。样本版权归各厂商，仅用于研究与教学；文档采用 CC BY-NC-SA 4.0，样本不在文档许可范围内。
 
@@ -307,7 +315,7 @@
 
 **Q：准确率数字可信吗？**
 
-文档里的准确率来自源记录，未经本库复核；109 个结果待人工审查、105 个案例无结果可审。`sample-only` 只代表有样本，不代表已解；`result-pending-review` 也不代表已通过。
+文档里的准确率来自源记录，未经本库复核；127 个结果待人工审查、57 个案例无结果可审。`sample-only` 只代表有样本，不代表已解；`result-pending-review` 也不代表已通过。
 
 **Q：和 solver / 模型仓库有什么区别？**
 

@@ -14,23 +14,35 @@
   "prompt": "按正确语序点击文字",
   "roles": {
     "bg": "bg.png",
+    "denoised": "denoised.png",
+    "mark": "mark.png",
     "annotated": "annotated.png"
   },
   "answer_format": "points+order",
-  "status": "sample-only",
+  "status": "result-pending-review",
   "sample_state": "neutral",
   "solver": {
-    "status": "none",
-    "accuracy": "unknown",
-    "notes": "仅采集，未撰写求解器"
+    "status": "exists",
+    "accuracy": "medium",
+    "notes": "定位 8 个字框；OCR+词库命中「旷古一人」（4 字 base）[medium]；缺字: 第1位旷；score 1.788 / total 0.616 / margin 0.246；cover 3 / top1 3；未实机验证；待人工审查"
   },
   "review": {
-    "state": "not-applicable",
+    "state": "pending",
     "result": "",
-    "reviewed_at": "",
-    "notes": ""
+    "notes": "",
+    "reviewed_at": ""
   },
-  "notes": "覆盖批次：样本中立收录；结果未纳入。仅采集，未撰写求解器",
-  "method": "NONE(OCR+VLM)",
-  "method_note": "未撰写；建议 OCR + VLM 语序"
+  "notes": "覆盖批次：样本中立收录；零 LLM 求解器按图给候选或拒答（读字证据不足时不发答案）；三字词与四字成语统一处理；结果待审，不代表线上通过率",
+  "method": "DET+OCR+CV",
+  "method_note": "零 LLM 四步：颜色聚类 + 连通域 + 尺寸先验定位散落字框（放阈值救援 / 碎片并回 / 按字的自身颜色重建被背景线条切断的残字） → 多角度 × 多掩膜 OCR 读字（small+medium 双模型投票） → 三字词库（十余万条，剔除纯数词串）+ 四字成语主库/补充库统一定序 → 指派算法把字框分给词中每一位，按读字等级、票数强度与常用度打分。纯 CPU，无训练，未实机验证",
+  "evidence": "unverified",
+  "pass_criteria": "按正确语序依次点击背景中散落的汉字（三字词或四字成语），由服务端判定顺序。",
+  "process": [
+    {
+      "file": "ocr.png",
+      "label": "文字识别",
+      "hint": "每个字框的放大裁片 + 多角度 OCR 读字与票数"
+    }
+  ],
+  "process_note": "过程图依次为：去噪（只保留答案字形像素，背景与干扰线涂白）→ 文字识别（各字框放大裁片与 OCR 读字票数）→ 定位标记（候选框 + 序号 + 读字）→ 答案标注（点击顺序）。最终结果见右侧「最终求解结果」。"
 }

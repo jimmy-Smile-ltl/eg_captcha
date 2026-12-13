@@ -1,0 +1,5 @@
+answer: 另眼相待
+order: 另(168.2,89.2) -> 眼(134.1,57.1) -> 相(77.0,47.5) -> 待(85.9,112.2)
+unit: px
+source: offline-solver (unverified)
+note: 零 LLM 求解器预测，未实机验证；人工判读真值「另眼相待」（high 置信），与预测一致

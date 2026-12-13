@@ -1,0 +1,5 @@
+answer: 束手就擒
+order: 束(154.1,102.8) -> 手(127.7,49.0) -> 就(202.8,92.6) -> 擒(33.4,80.1)
+unit: px
+source: offline-solver (unverified)
+note: 零 LLM 求解器预测，未实机验证；人工判读真值「束手就擒」（high 置信），与预测一致

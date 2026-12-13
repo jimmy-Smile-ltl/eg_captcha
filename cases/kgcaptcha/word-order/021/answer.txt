@@ -1,0 +1,6 @@
+answer: 好心人
+word_len: 3
+order: 好(94,122) -> 心(268,48) -> 人(94,116)
+unit: px
+source: offline-solver (unverified)
+note: 按词语语序点击；坐标为字形框中心；图中编号见 annotated.png；未实机验证

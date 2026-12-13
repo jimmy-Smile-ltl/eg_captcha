@@ -1,0 +1,131 @@
+{
+  "case_id": "dingxiang/word-order/012",
+  "kind": "points+order",
+  "status": "solved",
+  "evidence": "unverified",
+  "confidence": "medium",
+  "method": "CV+OCR",
+  "method_detail": "候选切分 CV 切 4 字形 + 8 变体 × 25 角度 ddddocr(default/beta) + RapidOCR 投票 + 29,502 条成语库 24 排列双射打分",
+  "idiom": "束手就擒",
+  "score": 1.248,
+  "total": 1.269,
+  "margin": 0.126,
+  "cover": 3,
+  "top1_hits": 2,
+  "glyph_rel": [
+    0.081,
+    0.056,
+    0.111,
+    0.2
+  ],
+  "manual_truth": "束手就擒",
+  "matches_manual_truth": true,
+  "order": [
+    {
+      "step": 1,
+      "char": "束",
+      "glyph_index": 2,
+      "box": [
+        136,
+        85,
+        38,
+        37
+      ],
+      "center": [
+        154.1,
+        102.8
+      ],
+      "ocr_votes": 0
+    },
+    {
+      "step": 2,
+      "char": "手",
+      "glyph_index": 1,
+      "box": [
+        112,
+        32,
+        33,
+        38
+      ],
+      "center": [
+        127.7,
+        49.0
+      ],
+      "ocr_votes": 18
+    },
+    {
+      "step": 3,
+      "char": "就",
+      "glyph_index": 3,
+      "box": [
+        184,
+        69,
+        40,
+        47
+      ],
+      "center": [
+        202.8,
+        92.6
+      ],
+      "ocr_votes": 55
+    },
+    {
+      "step": 4,
+      "char": "擒",
+      "glyph_index": 0,
+      "box": [
+        14,
+        67,
+        36,
+        25
+      ],
+      "center": [
+        33.4,
+        80.1
+      ],
+      "ocr_votes": 8
+    }
+  ],
+  "candidates": [
+    {
+      "idiom": "束手就擒",
+      "score": 1.248,
+      "total": 1.269,
+      "prior": 0.715,
+      "cover": 3,
+      "top1": 2
+    },
+    {
+      "idiom": "避祸就福",
+      "score": 1.243,
+      "total": 1.143,
+      "prior": 0.0,
+      "cover": 2,
+      "top1": 2
+    },
+    {
+      "idiom": "一蹴而就",
+      "score": 1.108,
+      "total": 1.092,
+      "prior": 0.838,
+      "cover": 2,
+      "top1": 1
+    },
+    {
+      "idiom": "束手就困",
+      "score": 1.19,
+      "total": 1.09,
+      "prior": 0.0,
+      "cover": 2,
+      "top1": 2
+    },
+    {
+      "idiom": "束手就殪",
+      "score": 1.19,
+      "total": 1.09,
+      "prior": 0.0,
+      "cover": 2,
+      "top1": 2
+    }
+  ]
+}

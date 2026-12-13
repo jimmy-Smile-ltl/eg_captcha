@@ -1,0 +1,6 @@
+answer: 烧冷灶
+word_len: 3
+order: 烧(140,41) -> 冷(238,120) -> 灶(147,101)
+unit: px
+source: offline-solver (unverified)
+note: 按词语语序点击；坐标为字形框中心；图中编号见 annotated.png；未实机验证

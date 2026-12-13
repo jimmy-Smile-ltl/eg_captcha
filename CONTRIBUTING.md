@@ -302,7 +302,7 @@ note: 缺口左上角坐标 (178, 96)，图为 320x160
 5. **全局索引**：`docs/types.md` 厂商覆盖链到类型页；新厂商补 README 厂商总览、`docs/demos.md`、NOTICE 来源、本文厂商 slug 表；重算 README 的厂商/类型/案例/审查计数。
 6. **skill**：更新 `skill/eg-captcha/references/repo-map.md` 的厂商表、类型页路径与快照统计；`SKILL.md` 路由保持「厂商索引 → 类型页 → meta.json」。
 7. **校验**：仓库外脚本检查 README 覆盖、链接/图片、8 列表格、代码围栏；用 meta 重算样本数与审查统计。
-8. **viewer**：在 viewer 仓库重新构建（命令与数据路径解析见该仓库 README），确认厂商数 / 厂商×类型数 / 案例数符合预期（当前 19 / 94 / 1009，其中 7 个 documented-only），并打开类型页与案例页检查布局。
+8. **viewer**：在 viewer 仓库重新构建（命令与数据路径解析见该仓库 README），确认厂商数 / 厂商×类型数 / 案例数符合预期（当前 19 / 94 / 1021，其中 7 个 documented-only），并打开类型页与案例页检查布局。
 
 **外部并入检查清单**：
 

@@ -1,0 +1,113 @@
+{
+  "case_id": "kgcaptcha/word-order/005",
+  "kind": "points+order",
+  "status": "solved",
+  "evidence": "unverified",
+  "confidence": "high",
+  "method": "DET+OCR+CV",
+  "method_detail": "flat-color clusters + connected components + size prior + multi-angle/multi-mask RapidOCR voting + word/idiom lexicon assignment (3-char words + 4-char idioms, unified scoring)",
+  "word": "旱涝保收",
+  "word_len": 4,
+  "source": "extra",
+  "score": 2.725,
+  "total": 1.095,
+  "margin": 0.44,
+  "cover": 4,
+  "top1_hits": 4,
+  "n_glyphs": 6,
+  "order": [
+    {
+      "step": 1,
+      "char": "旱",
+      "glyph_index": 1,
+      "box": [
+        113,
+        103,
+        150,
+        140
+      ],
+      "center": [
+        131.5,
+        121.5
+      ],
+      "ocr_votes": 21
+    },
+    {
+      "step": 2,
+      "char": "涝",
+      "glyph_index": 3,
+      "box": [
+        173,
+        113,
+        202,
+        152
+      ],
+      "center": [
+        187.5,
+        132.5
+      ],
+      "ocr_votes": 17
+    },
+    {
+      "step": 3,
+      "char": "保",
+      "glyph_index": 4,
+      "box": [
+        224,
+        29,
+        259,
+        64
+      ],
+      "center": [
+        241.5,
+        46.5
+      ],
+      "ocr_votes": 50
+    },
+    {
+      "step": 4,
+      "char": "收",
+      "glyph_index": 5,
+      "box": [
+        280,
+        0,
+        333,
+        50
+      ],
+      "center": [
+        306.5,
+        25.0
+      ],
+      "ocr_votes": 51
+    }
+  ],
+  "candidates": [
+    {
+      "idiom": "旱涝保收",
+      "total": 1.095,
+      "score": 2.725,
+      "prior": 0.507,
+      "cover": 4,
+      "top1": 4,
+      "src": "extra"
+    },
+    {
+      "idiom": "青年人",
+      "total": 0.715,
+      "score": 0.706,
+      "prior": 0.977,
+      "cover": 3,
+      "top1": 0,
+      "src": "word3"
+    },
+    {
+      "idiom": "年青人",
+      "total": 0.669,
+      "score": 0.706,
+      "prior": 0.668,
+      "cover": 3,
+      "top1": 0,
+      "src": "word3"
+    }
+  ]
+}

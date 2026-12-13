@@ -1,0 +1,160 @@
+{
+  "case_id": "kgcaptcha/word-order/016",
+  "kind": "points+order",
+  "status": "solved",
+  "evidence": "unverified",
+  "confidence": "high",
+  "method": "DET+OCR+CV",
+  "method_detail": "flat-color clusters + connected components + size prior + multi-angle/multi-mask RapidOCR voting + word/idiom lexicon assignment (3-char words + 4-char idioms, unified scoring)",
+  "word": "文字狱",
+  "word_len": 3,
+  "source": "word3",
+  "score": 1.75,
+  "total": 1.031,
+  "margin": 0.268,
+  "cover": 3,
+  "top1_hits": 2,
+  "n_glyphs": 8,
+  "order": [
+    {
+      "step": 1,
+      "char": "文",
+      "glyph_index": 8,
+      "box": [
+        247,
+        108,
+        285,
+        144
+      ],
+      "center": [
+        266.0,
+        126.0
+      ],
+      "ocr_votes": 36
+    },
+    {
+      "step": 2,
+      "char": "字",
+      "glyph_index": 6,
+      "box": [
+        127,
+        44,
+        154,
+        81
+      ],
+      "center": [
+        140.5,
+        62.5
+      ],
+      "ocr_votes": 60
+    },
+    {
+      "step": 3,
+      "char": "狱",
+      "glyph_index": 2,
+      "box": [
+        10,
+        24,
+        45,
+        58
+      ],
+      "center": [
+        27.5,
+        41.0
+      ],
+      "ocr_votes": 13
+    }
+  ],
+  "candidates": [
+    {
+      "idiom": "文字狱",
+      "total": 1.031,
+      "score": 1.75,
+      "prior": 0.674,
+      "cover": 3,
+      "top1": 2,
+      "src": "word3"
+    },
+    {
+      "idiom": "一字一句",
+      "total": 0.703,
+      "score": 1.501,
+      "prior": 1.0,
+      "cover": 3,
+      "top1": 2,
+      "src": "base"
+    },
+    {
+      "idiom": "文中子",
+      "total": 0.761,
+      "score": 1.113,
+      "prior": 0.299,
+      "cover": 3,
+      "top1": 2,
+      "src": "word3"
+    },
+    {
+      "idiom": "子公子",
+      "total": 0.715,
+      "score": 1.033,
+      "prior": 0.183,
+      "cover": 3,
+      "top1": 2,
+      "src": "word3"
+    },
+    {
+      "idiom": "一字千金",
+      "total": 0.633,
+      "score": 1.328,
+      "prior": 0.837,
+      "cover": 3,
+      "top1": 2,
+      "src": "base"
+    },
+    {
+      "idiom": "今公子",
+      "total": 0.675,
+      "score": 0.917,
+      "prior": 0.183,
+      "cover": 3,
+      "top1": 3,
+      "src": "word3"
+    },
+    {
+      "idiom": "女公子",
+      "total": 0.673,
+      "score": 0.853,
+      "prior": 0.299,
+      "cover": 3,
+      "top1": 2,
+      "src": "word3"
+    },
+    {
+      "idiom": "一字一板",
+      "total": 0.553,
+      "score": 1.501,
+      "prior": 0.0,
+      "cover": 3,
+      "top1": 2,
+      "src": "base"
+    },
+    {
+      "idiom": "一字一泪",
+      "total": 0.553,
+      "score": 1.501,
+      "prior": 0.0,
+      "cover": 3,
+      "top1": 2,
+      "src": "base"
+    },
+    {
+      "idiom": "一字一珠",
+      "total": 0.553,
+      "score": 1.501,
+      "prior": 0.0,
+      "cover": 3,
+      "top1": 2,
+      "src": "base"
+    }
+  ]
+}

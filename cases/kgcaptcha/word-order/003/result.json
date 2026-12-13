@@ -1,0 +1,113 @@
+{
+  "case_id": "kgcaptcha/word-order/003",
+  "kind": "points+order",
+  "status": "solved",
+  "evidence": "unverified",
+  "confidence": "high",
+  "method": "DET+OCR+CV",
+  "method_detail": "flat-color clusters + connected components + size prior + multi-angle/multi-mask RapidOCR voting + word/idiom lexicon assignment (3-char words + 4-char idioms, unified scoring)",
+  "word": "焕然一新",
+  "word_len": 4,
+  "source": "base",
+  "score": 2.446,
+  "total": 1.1,
+  "margin": 0.429,
+  "cover": 4,
+  "top1_hits": 4,
+  "n_glyphs": 4,
+  "order": [
+    {
+      "step": 1,
+      "char": "焕",
+      "glyph_index": 4,
+      "box": [
+        269,
+        83,
+        296,
+        118
+      ],
+      "center": [
+        282.5,
+        100.5
+      ],
+      "ocr_votes": 52
+    },
+    {
+      "step": 2,
+      "char": "然",
+      "glyph_index": 1,
+      "box": [
+        102,
+        59,
+        148,
+        98
+      ],
+      "center": [
+        125.0,
+        78.5
+      ],
+      "ocr_votes": 56
+    },
+    {
+      "step": 3,
+      "char": "一",
+      "glyph_index": 2,
+      "box": [
+        118,
+        16,
+        150,
+        35
+      ],
+      "center": [
+        134.0,
+        25.5
+      ],
+      "ocr_votes": 54
+    },
+    {
+      "step": 4,
+      "char": "新",
+      "glyph_index": 3,
+      "box": [
+        243,
+        122,
+        282,
+        161
+      ],
+      "center": [
+        262.5,
+        141.5
+      ],
+      "ocr_votes": 112
+    }
+  ],
+  "candidates": [
+    {
+      "idiom": "焕然一新",
+      "total": 1.1,
+      "score": 2.446,
+      "prior": 1.0,
+      "cover": 4,
+      "top1": 4,
+      "src": "base"
+    },
+    {
+      "idiom": "灿然一新",
+      "total": 0.671,
+      "score": 1.982,
+      "prior": 0.0,
+      "cover": 3,
+      "top1": 3,
+      "src": "base"
+    },
+    {
+      "idiom": "焕然如新",
+      "total": 0.667,
+      "score": 1.964,
+      "prior": 0.0,
+      "cover": 3,
+      "top1": 3,
+      "src": "base"
+    }
+  ]
+}

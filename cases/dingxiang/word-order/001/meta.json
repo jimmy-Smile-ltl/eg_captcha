@@ -18,20 +18,30 @@
     "annotated": "annotated.png"
   },
   "answer_format": "points+order",
-  "status": "sample-only",
+  "status": "result-pending-review",
   "sample_state": "neutral",
   "solver": {
-    "status": "none",
-    "accuracy": "unknown",
-    "notes": "源记录为待做，未撰写求解器"
+    "status": "exists",
+    "accuracy": "medium",
+    "notes": "本组与人工判读真值不一致：预测「上下一心」，真值「压卷之作」；置信度 medium，cover=3，top1=2；未实机验证"
   },
   "review": {
-    "state": "not-applicable",
+    "state": "pending",
     "result": "",
     "reviewed_at": "",
     "notes": ""
   },
-  "notes": "覆盖批次：样本中立收录；结果未纳入。源记录为待做，未撰写求解器",
-  "method": "NONE(OCR+VLM)",
-  "method_note": "未撰写；建议 OCR + VLM 语序"
+  "notes": "覆盖批次：样本中立收录；零 LLM 求解器已跑通 12 组（对照人工判读真值 7/12）；旧 LLM 标注已被求解器标注替换；结果待审",
+  "method": "CV+OCR",
+  "method_note": "零 LLM：切分 CV 提取 4 字形 + 8 种掩码变体 × 25 角度 ddddocr/RapidOCR 多模型投票 + 29,502 条成语库 24 排列联合打分；仅 CPU，无 API 成本；12 组离线 7/12（对照人工判读真值），未实机验证",
+  "pass_criteria": "按四字成语的语序依次点击 4 个散落汉字，由服务端判定顺序。",
+  "evidence": "unverified",
+  "process": [
+    {
+      "file": "cv_glyphs.png",
+      "label": "字形提取",
+      "hint": "4 个字形裁片（g0–g3，按提取顺序）"
+    }
+  ],
+  "confidence": "medium"
 }

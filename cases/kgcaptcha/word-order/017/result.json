@@ -1,0 +1,160 @@
+{
+  "case_id": "kgcaptcha/word-order/017",
+  "kind": "points+order",
+  "status": "solved",
+  "evidence": "unverified",
+  "confidence": "medium",
+  "method": "DET+OCR+CV",
+  "method_detail": "flat-color clusters + connected components + size prior + multi-angle/multi-mask RapidOCR voting + word/idiom lexicon assignment (3-char words + 4-char idioms, unified scoring)",
+  "word": "不二门",
+  "word_len": 3,
+  "source": "word3",
+  "score": 2.262,
+  "total": 1.189,
+  "margin": 0.184,
+  "cover": 3,
+  "top1_hits": 3,
+  "n_glyphs": 8,
+  "order": [
+    {
+      "step": 1,
+      "char": "不",
+      "glyph_index": 6,
+      "box": [
+        245,
+        19,
+        281,
+        42
+      ],
+      "center": [
+        263.0,
+        30.5
+      ],
+      "ocr_votes": 99
+    },
+    {
+      "step": 2,
+      "char": "二",
+      "glyph_index": 2,
+      "box": [
+        137,
+        143,
+        172,
+        179
+      ],
+      "center": [
+        154.5,
+        161.0
+      ],
+      "ocr_votes": 107
+    },
+    {
+      "step": 3,
+      "char": "门",
+      "glyph_index": 4,
+      "box": [
+        146,
+        99,
+        179,
+        134
+      ],
+      "center": [
+        162.5,
+        116.5
+      ],
+      "ocr_votes": 36
+    }
+  ],
+  "candidates": [
+    {
+      "idiom": "不二门",
+      "total": 1.189,
+      "score": 2.262,
+      "prior": 0.572,
+      "cover": 3,
+      "top1": 3,
+      "src": "word3"
+    },
+    {
+      "idiom": "说一不二",
+      "total": 0.945,
+      "score": 2.486,
+      "prior": 1.0,
+      "cover": 3,
+      "top1": 3,
+      "src": "base"
+    },
+    {
+      "idiom": "不二法门",
+      "total": 0.9,
+      "score": 2.262,
+      "prior": 1.0,
+      "cover": 3,
+      "top1": 3,
+      "src": "base"
+    },
+    {
+      "idiom": "不管一二",
+      "total": 0.806,
+      "score": 2.486,
+      "prior": 0.0,
+      "cover": 3,
+      "top1": 3,
+      "src": "base"
+    },
+    {
+      "idiom": "划一不二",
+      "total": 0.795,
+      "score": 2.486,
+      "prior": 0.0,
+      "cover": 3,
+      "top1": 3,
+      "src": "base"
+    },
+    {
+      "idiom": "心口不一",
+      "total": 0.671,
+      "score": 1.511,
+      "prior": 0.799,
+      "cover": 3,
+      "top1": 2,
+      "src": "base"
+    },
+    {
+      "idiom": "上下一心",
+      "total": 0.574,
+      "score": 1.002,
+      "prior": 1.0,
+      "cover": 3,
+      "top1": 1,
+      "src": "base"
+    },
+    {
+      "idiom": "人心不古",
+      "total": 0.57,
+      "score": 0.997,
+      "prior": 1.0,
+      "cover": 3,
+      "top1": 1,
+      "src": "base"
+    },
+    {
+      "idiom": "一心无二",
+      "total": 0.569,
+      "score": 1.586,
+      "prior": 0.0,
+      "cover": 3,
+      "top1": 2,
+      "src": "base"
+    },
+    {
+      "idiom": "不得人心",
+      "total": 0.568,
+      "score": 0.997,
+      "prior": 1.0,
+      "cover": 3,
+      "top1": 1,
+      "src": "base"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+answer: 一心一意
+order: 一(59.2,48.8) -> 心(170.8,67.5) -> 一(247.3,75.1) -> 意(123.2,86.4)
+unit: px
+source: offline-solver (unverified)
+note: 零 LLM 求解器预测，未实机验证；人工判读真值「心细如发」（medium 置信），与预测不一致

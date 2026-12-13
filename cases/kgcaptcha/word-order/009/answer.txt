@@ -1,0 +1,6 @@
+answer: 一指禅
+word_len: 3
+order: 一(162,141) -> 指(224,148) -> 禅(188,28)
+unit: px
+source: offline-solver (unverified)
+note: 按词语语序点击；坐标为字形框中心；图中编号见 annotated.png；未实机验证

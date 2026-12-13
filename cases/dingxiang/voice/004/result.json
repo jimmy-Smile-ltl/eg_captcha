@@ -1,0 +1,47 @@
+{
+  "case_id": "dingxiang/voice/004",
+  "kind": "digits",
+  "status": "solved",
+  "evidence": "offline-verified",
+  "confidence": "high",
+  "answer": {
+    "kind": "digits",
+    "unit": "digits4",
+    "text": "3841"
+  },
+  "solution": {
+    "language": "zh",
+    "source_set": "07",
+    "method": "energy VAD -> MFCC(13 dims, 40 frames) mean-template 1-NN -> two-read digit arbitration",
+    "sample_rate": 22050,
+    "duration_s": 14.9,
+    "segments": 10,
+    "read1_digits": "3841",
+    "read2_digits": "3841",
+    "read1_margins": [
+      12.92,
+      12.11,
+      15.59,
+      13.35
+    ],
+    "read2_margins": [
+      16.55,
+      13.66,
+      21.18,
+      15.07
+    ],
+    "elapsed_ms": 22.1,
+    "validation": "LOOCV on the 24-sample source set: 192/192 segments, 24/24 samples (truth = ASR labels)",
+    "asr_truth": {
+      "model": "faster-whisper small",
+      "pass1": "3841",
+      "pass2": "3841",
+      "avg_logprob": [
+        -0.17,
+        -0.25
+      ]
+    },
+    "note": "离线结果；未在线提交，未人工听音复核"
+  },
+  "notes": "顶象语音验证 4 位数字；AUDIO(DSP) 求解器与 ASR 转写交叉一致；等待人工审查"
+}

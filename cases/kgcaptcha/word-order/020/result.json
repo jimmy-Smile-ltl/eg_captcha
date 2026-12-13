@@ -1,0 +1,133 @@
+{
+  "case_id": "kgcaptcha/word-order/020",
+  "kind": "points+order",
+  "status": "solved",
+  "evidence": "unverified",
+  "confidence": "high",
+  "method": "DET+OCR+CV",
+  "method_detail": "flat-color clusters + connected components + size prior + multi-angle/multi-mask RapidOCR voting + word/idiom lexicon assignment (3-char words + 4-char idioms, unified scoring)",
+  "word": "顶梁柱",
+  "word_len": 3,
+  "source": "word3",
+  "score": 2.439,
+  "total": 1.234,
+  "margin": 0.324,
+  "cover": 3,
+  "top1_hits": 3,
+  "n_glyphs": 8,
+  "order": [
+    {
+      "step": 1,
+      "char": "顶",
+      "glyph_index": 2,
+      "box": [
+        116,
+        125,
+        164,
+        166
+      ],
+      "center": [
+        140.0,
+        145.5
+      ],
+      "ocr_votes": 24
+    },
+    {
+      "step": 2,
+      "char": "梁",
+      "glyph_index": 7,
+      "box": [
+        258,
+        17,
+        287,
+        52
+      ],
+      "center": [
+        272.5,
+        34.5
+      ],
+      "ocr_votes": 41
+    },
+    {
+      "step": 3,
+      "char": "柱",
+      "glyph_index": 8,
+      "box": [
+        264,
+        124,
+        302,
+        163
+      ],
+      "center": [
+        283.0,
+        143.5
+      ],
+      "ocr_votes": 35
+    }
+  ],
+  "candidates": [
+    {
+      "idiom": "顶梁柱",
+      "total": 1.234,
+      "score": 2.439,
+      "prior": 0.561,
+      "cover": 3,
+      "top1": 3,
+      "src": "word3"
+    },
+    {
+      "idiom": "梁中书",
+      "total": 0.91,
+      "score": 1.351,
+      "prior": 0.811,
+      "cover": 3,
+      "top1": 1,
+      "src": "word3"
+    },
+    {
+      "idiom": "一唱一和",
+      "total": 0.633,
+      "score": 1.23,
+      "prior": 1.0,
+      "cover": 3,
+      "top1": 2,
+      "src": "base"
+    },
+    {
+      "idiom": "一倡一和",
+      "total": 0.483,
+      "score": 1.23,
+      "prior": 0.0,
+      "cover": 3,
+      "top1": 2,
+      "src": "base"
+    },
+    {
+      "idiom": "一迎一和",
+      "total": 0.483,
+      "score": 1.23,
+      "prior": 0.0,
+      "cover": 3,
+      "top1": 2,
+      "src": "base"
+    },
+    {
+      "idiom": "一缘一会",
+      "total": 0.371,
+      "score": 0.829,
+      "prior": 0.0,
+      "cover": 3,
+      "top1": 3,
+      "src": "base"
+    },
+    {
+      "idiom": "一语中人",
+      "total": 0.33,
+      "score": 0.618,
+      "prior": 0.0,
+      "cover": 3,
+      "top1": 1,
+      "src": "base"
+    }
+  ]
+}

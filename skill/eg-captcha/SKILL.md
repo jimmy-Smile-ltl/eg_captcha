@@ -14,7 +14,7 @@ description: 查询与使用 eg_captcha 验证码知识库：按厂商/类型给
 - 求解器状态：`none` / `exists` / `weak` / `partial` / `browser`
 - 人工审查状态：`pending` / `not-applicable`（等待回填）
 
-当前快照（以仓库 README 为准）：19 家厂商、94 个厂商×类型组合、1009 个案例（617 个 `sample-only` + 330 个 `result-pending-review` + 62 个 `solved`）；已审查 795 组（通过 738 / 部分正确 17 / 未通过 40）、待审 109、不适用 105。
+当前快照（以仓库 README 为准）：19 家厂商、94 个厂商×类型组合、1021 个案例（571 个 `sample-only` + 388 个 `result-pending-review` + 62 个 `solved`）；已审查 837 组（通过 782 / 部分正确 17 / 未通过 38）、待审 127、不适用 57。
 
 ## 定位仓库
 
@@ -80,6 +80,7 @@ description: 查询与使用 eg_captcha 验证码知识库：按厂商/类型给
 | `ASR` | 语音识别 / 说话人分离 | 否（专用模型） | 中 |
 | `PROTO` | 协议 / 枚举 / 计算 | 否 | 低 |
 | `ACT` | 行为 / 轨迹 / 浏览器交互 | 否 | 低 |
+| `AUDIO` | 音频 DSP / 模板（VAD、MFCC、模板匹配） | 否 | 低-中 |
 | `NONE(...)` | 无求解器；括号内是建议路线 | — | — |
 
 **成本判断**：VLM 不需要训练数据和标注，适合语义题、长尾题、网格题；量大时 CV 更便宜、更稳定。常见组合是 CV/OCR 先定位，VLM 只对分歧点或语义点调用（如 `DET+OCR+VLM`）。

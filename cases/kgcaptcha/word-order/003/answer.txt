@@ -1,0 +1,6 @@
+answer: 焕然一新
+word_len: 4
+order: 焕(282,100) -> 然(125,78) -> 一(134,26) -> 新(262,142)
+unit: px
+source: offline-solver (unverified)
+note: 按词语语序点击；坐标为字形框中心；图中编号见 annotated.png；未实机验证

@@ -1,0 +1,5 @@
+answer: 在此一举
+order: 在(62.5,60.7) -> 此(130.5,39.5) -> 一(84.8,85.3) -> 举(166.3,90.5)
+unit: px
+source: offline-solver (unverified)
+note: 零 LLM 求解器预测，未实机验证；人工判读真值「在此一举」（high 置信），与预测一致

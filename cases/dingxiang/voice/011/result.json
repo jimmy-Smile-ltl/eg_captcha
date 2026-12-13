@@ -1,0 +1,47 @@
+{
+  "case_id": "dingxiang/voice/011",
+  "kind": "digits",
+  "status": "solved",
+  "evidence": "offline-verified",
+  "confidence": "high",
+  "answer": {
+    "kind": "digits",
+    "unit": "digits4",
+    "text": "0587"
+  },
+  "solution": {
+    "language": "en",
+    "source_set": "22",
+    "method": "energy VAD -> MFCC(13 dims, 40 frames) mean-template 1-NN -> two-read digit arbitration",
+    "sample_rate": 22050,
+    "duration_s": 17.09,
+    "segments": 10,
+    "read1_digits": "0587",
+    "read2_digits": "0587",
+    "read1_margins": [
+      67.56,
+      38.49,
+      80.44,
+      58.97
+    ],
+    "read2_margins": [
+      68.77,
+      37.59,
+      79.57,
+      62.39
+    ],
+    "elapsed_ms": 24.2,
+    "validation": "LOOCV on the 24-sample source set: 192/192 segments, 24/24 samples (truth = ASR labels)",
+    "asr_truth": {
+      "model": "faster-whisper small",
+      "pass1": "0587",
+      "pass2": "0587",
+      "avg_logprob": [
+        -0.27,
+        -0.28
+      ]
+    },
+    "note": "离线结果；未在线提交，未人工听音复核"
+  },
+  "notes": "顶象语音验证 4 位数字；AUDIO(DSP) 求解器与 ASR 转写交叉一致；等待人工审查"
+}

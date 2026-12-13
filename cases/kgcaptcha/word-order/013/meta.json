@@ -1,0 +1,47 @@
+{
+  "case_id": "kgcaptcha/word-order/013",
+  "vendor": "kgcaptcha",
+  "vendor_name": "凯格",
+  "type": "word-order",
+  "type_name": "语序点选",
+  "variant": "classic",
+  "media": [
+    "image"
+  ],
+  "source_url": "https://www.kgcaptcha.com/",
+  "source_path": "kgcaptcha/word-order/sets/13",
+  "collected_at": "2026-12-13",
+  "prompt": "按正确语序点击文字",
+  "roles": {
+    "bg": "bg.png",
+    "denoised": "denoised.png",
+    "mark": "mark.png"
+  },
+  "answer_format": "points+order",
+  "status": "sample-only",
+  "sample_state": "neutral",
+  "solver": {
+    "status": "exists",
+    "accuracy": "unknown",
+    "notes": "定位 4 个字框；OCR 读字不足以锁定词库候选；未给出答案"
+  },
+  "review": {
+    "state": "pending",
+    "result": "",
+    "notes": "",
+    "reviewed_at": ""
+  },
+  "notes": "零 LLM 求解器未给出可信候选；不发布答案，仅保留过程图。",
+  "method": "DET+OCR+CV",
+  "method_note": "零 LLM 四步：颜色聚类 + 连通域 + 尺寸先验定位散落字框（放阈值救援 / 碎片并回 / 按字的自身颜色重建被背景线条切断的残字） → 多角度 × 多掩膜 OCR 读字（small+medium 双模型投票） → 三字词库（十余万条，剔除纯数词串）+ 四字成语主库/补充库统一定序 → 指派算法把字框分给词中每一位，按读字等级、票数强度与常用度打分。纯 CPU，无训练，未实机验证",
+  "evidence": "unverified",
+  "pass_criteria": "按正确语序依次点击背景中散落的汉字（三字词或四字成语），由服务端判定顺序。",
+  "process": [
+    {
+      "file": "ocr.png",
+      "label": "文字识别",
+      "hint": "每个字框的放大裁片 + 多角度 OCR 读字与票数"
+    }
+  ],
+  "process_note": "过程图依次为：去噪 → 文字识别（各字框放大裁片与 OCR 读字票数）→ 定位标记（候选框 + 序号 + 读字）。本组字框读字证据不足，未给出可信候选。"
+}

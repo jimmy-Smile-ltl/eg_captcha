@@ -1,0 +1,160 @@
+{
+  "case_id": "kgcaptcha/word-order/012",
+  "kind": "points+order",
+  "status": "solved",
+  "evidence": "unverified",
+  "confidence": "low",
+  "method": "DET+OCR+CV",
+  "method_detail": "flat-color clusters + connected components + size prior + multi-angle/multi-mask RapidOCR voting + word/idiom lexicon assignment (3-char words + 4-char idioms, unified scoring)",
+  "word": "露一手",
+  "word_len": 3,
+  "source": "word3",
+  "score": 1.53,
+  "total": 0.936,
+  "margin": 0.055,
+  "cover": 3,
+  "top1_hits": 1,
+  "n_glyphs": 8,
+  "order": [
+    {
+      "step": 1,
+      "char": "露",
+      "glyph_index": 1,
+      "box": [
+        40,
+        5,
+        84,
+        53
+      ],
+      "center": [
+        62.0,
+        29.0
+      ],
+      "ocr_votes": 20
+    },
+    {
+      "step": 2,
+      "char": "一",
+      "glyph_index": 8,
+      "box": [
+        180,
+        27,
+        215,
+        41
+      ],
+      "center": [
+        197.5,
+        34.0
+      ],
+      "ocr_votes": 28
+    },
+    {
+      "step": 3,
+      "char": "手",
+      "glyph_index": 7,
+      "box": [
+        104,
+        24,
+        125,
+        63
+      ],
+      "center": [
+        114.5,
+        43.5
+      ],
+      "ocr_votes": 4
+    }
+  ],
+  "candidates": [
+    {
+      "idiom": "露一手",
+      "total": 0.936,
+      "score": 1.53,
+      "prior": 0.583,
+      "cover": 3,
+      "top1": 1,
+      "src": "word3"
+    },
+    {
+      "idiom": "一是一",
+      "total": 0.881,
+      "score": 1.429,
+      "prior": 0.491,
+      "cover": 3,
+      "top1": 3,
+      "src": "word3"
+    },
+    {
+      "idiom": "一路福星",
+      "total": 0.678,
+      "score": 2.032,
+      "prior": 0.0,
+      "cover": 3,
+      "top1": 2,
+      "src": "base"
+    },
+    {
+      "idiom": "一二日",
+      "total": 0.727,
+      "score": 1.127,
+      "prior": 0.701,
+      "cover": 2,
+      "top1": 1,
+      "src": "word3"
+    },
+    {
+      "idiom": "大福星",
+      "total": 0.718,
+      "score": 1.064,
+      "prior": 0.231,
+      "cover": 3,
+      "top1": 1,
+      "src": "word3"
+    },
+    {
+      "idiom": "一手一脚",
+      "total": 0.654,
+      "score": 1.438,
+      "prior": 0.822,
+      "cover": 3,
+      "top1": 2,
+      "src": "base"
+    },
+    {
+      "idiom": "一笑了之",
+      "total": 0.546,
+      "score": 1.152,
+      "prior": 1.0,
+      "cover": 2,
+      "top1": 1,
+      "src": "base"
+    },
+    {
+      "idiom": "一走了之",
+      "total": 0.546,
+      "score": 1.152,
+      "prior": 1.0,
+      "cover": 2,
+      "top1": 1,
+      "src": "base"
+    },
+    {
+      "idiom": "一手一足",
+      "total": 0.53,
+      "score": 1.438,
+      "prior": 0.0,
+      "cover": 3,
+      "top1": 2,
+      "src": "base"
+    },
+    {
+      "idiom": "一人之交",
+      "total": 0.398,
+      "score": 1.152,
+      "prior": 0.0,
+      "cover": 2,
+      "top1": 1,
+      "src": "base"
+    }
+  ]
+}

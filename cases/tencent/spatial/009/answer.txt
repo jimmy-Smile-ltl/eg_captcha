@@ -1,0 +1,4 @@
+answer: ans="170,192"
+unit: 680×460 原图坐标（场景 340×230 的 2 倍）
+source: offline-solver (unverified)
+note: 目标=绿色字母「A」（侧对）；场景点 (85.0,96.0)、截图点 (95.0,160.0)；见 solve.png；未实机验证

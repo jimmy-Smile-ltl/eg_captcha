@@ -1,0 +1,4 @@
+answer: 0587
+unit: digits4
+source: offline-solver (offline-verified)
+note: AUDIO(DSP) 求解器（能量 VAD + MFCC 模板 1-NN）；与 faster-whisper 双遍转写一致；未在线提交

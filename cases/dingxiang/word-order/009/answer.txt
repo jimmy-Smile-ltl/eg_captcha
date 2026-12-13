@@ -1,0 +1,5 @@
+answer: 冰天雪地
+order: 冰(151.5,99.9) -> 天(103.5,110.6) -> 雪(204.5,101.0) -> 地(62.2,58.3)
+unit: px
+source: offline-solver (unverified)
+note: 零 LLM 求解器预测，未实机验证；人工判读真值「冰天雪地」（high 置信），与预测一致

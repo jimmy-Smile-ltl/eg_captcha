@@ -1,0 +1,7 @@
+answer: 旷古一人
+word_len: 4
+order: 古(104,59) -> 一(180,101) -> 人(194,109)
+unit: px
+source: offline-solver (unverified)
+note: 按词语语序点击；坐标为字形框中心；图中编号见 annotated.png；未实机验证
+missing: 第1位旷(缺字)

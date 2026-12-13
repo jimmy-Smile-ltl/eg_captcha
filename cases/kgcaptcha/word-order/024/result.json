@@ -1,0 +1,79 @@
+{
+  "case_id": "kgcaptcha/word-order/024",
+  "kind": "points+order",
+  "status": "solved",
+  "evidence": "unverified",
+  "confidence": "high",
+  "method": "DET+OCR+CV",
+  "method_detail": "flat-color clusters + connected components + size prior + multi-angle/multi-mask RapidOCR voting + word/idiom lexicon assignment (3-char words + 4-char idioms, unified scoring)",
+  "word": "放大镜",
+  "word_len": 3,
+  "source": "word3",
+  "score": 1.873,
+  "total": 1.076,
+  "margin": 1.076,
+  "cover": 3,
+  "top1_hits": 3,
+  "n_glyphs": 3,
+  "order": [
+    {
+      "step": 1,
+      "char": "放",
+      "glyph_index": 1,
+      "box": [
+        11,
+        67,
+        40,
+        101
+      ],
+      "center": [
+        25.5,
+        84.0
+      ],
+      "ocr_votes": 67
+    },
+    {
+      "step": 2,
+      "char": "大",
+      "glyph_index": 3,
+      "box": [
+        276,
+        124,
+        311,
+        162
+      ],
+      "center": [
+        293.5,
+        143.0
+      ],
+      "ocr_votes": 157
+    },
+    {
+      "step": 3,
+      "char": "镜",
+      "glyph_index": 2,
+      "box": [
+        229,
+        28,
+        260,
+        62
+      ],
+      "center": [
+        244.5,
+        45.0
+      ],
+      "ocr_votes": 70
+    }
+  ],
+  "candidates": [
+    {
+      "idiom": "放大镜",
+      "total": 1.076,
+      "score": 1.873,
+      "prior": 0.703,
+      "cover": 3,
+      "top1": 3,
+      "src": "word3"
+    }
+  ]
+}

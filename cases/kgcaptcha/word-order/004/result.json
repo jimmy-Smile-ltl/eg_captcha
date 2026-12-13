@@ -1,0 +1,94 @@
+{
+  "case_id": "kgcaptcha/word-order/004",
+  "kind": "points+order",
+  "status": "solved",
+  "evidence": "unverified",
+  "confidence": "low",
+  "method": "DET+OCR+CV",
+  "method_detail": "flat-color clusters + connected components + size prior + multi-angle/multi-mask RapidOCR voting + word/idiom lexicon assignment (3-char words + 4-char idioms, unified scoring)",
+  "word": "一口三舌",
+  "word_len": 4,
+  "source": "base",
+  "score": 1.111,
+  "total": 0.452,
+  "margin": 0.007,
+  "cover": 3,
+  "top1_hits": 2,
+  "n_glyphs": 8,
+  "order": [
+    {
+      "step": 1,
+      "char": "一",
+      "glyph_index": 7,
+      "box": [
+        283,
+        0,
+        333,
+        48
+      ],
+      "center": [
+        308.0,
+        24.0
+      ],
+      "ocr_votes": 6
+    },
+    {
+      "step": 3,
+      "char": "三",
+      "glyph_index": 1,
+      "box": [
+        120,
+        17,
+        170,
+        69
+      ],
+      "center": [
+        145.0,
+        43.0
+      ],
+      "ocr_votes": 2
+    },
+    {
+      "step": 4,
+      "char": "舌",
+      "glyph_index": 3,
+      "box": [
+        181,
+        104,
+        215,
+        139
+      ],
+      "center": [
+        198.0,
+        121.5
+      ],
+      "ocr_votes": 66
+    }
+  ],
+  "candidates": [
+    {
+      "idiom": "一口三舌",
+      "total": 0.452,
+      "score": 1.111,
+      "prior": 0.0,
+      "cover": 3,
+      "top1": 2,
+      "src": "base"
+    },
+    {
+      "idiom": "第三局",
+      "total": 0.504,
+      "score": 0.191,
+      "prior": 0.665,
+      "cover": 3,
+      "top1": 0,
+      "src": "word3"
+    }
+  ],
+  "missing": [
+    {
+      "position": 2,
+      "char": "口"
+    }
+  ]
+}

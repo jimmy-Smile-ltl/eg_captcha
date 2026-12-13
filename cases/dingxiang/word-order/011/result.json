@@ -1,0 +1,131 @@
+{
+  "case_id": "dingxiang/word-order/011",
+  "kind": "points+order",
+  "status": "solved",
+  "evidence": "unverified",
+  "confidence": "medium",
+  "method": "CV+OCR",
+  "method_detail": "候选切分 CV 切 4 字形 + 8 变体 × 25 角度 ddddocr(default/beta) + RapidOCR 投票 + 29,502 条成语库 24 排列双射打分",
+  "idiom": "一年一度",
+  "score": 2.284,
+  "total": 2.278,
+  "margin": 0.009,
+  "cover": 2,
+  "top1_hits": 2,
+  "glyph_rel": [
+    0.099,
+    0.1,
+    0.324,
+    0.907
+  ],
+  "manual_truth": "一年一度",
+  "matches_manual_truth": true,
+  "order": [
+    {
+      "step": 1,
+      "char": "一",
+      "glyph_index": 2,
+      "box": [
+        103,
+        85,
+        29,
+        34
+      ],
+      "center": [
+        110.7,
+        94.3
+      ],
+      "ocr_votes": 34
+    },
+    {
+      "step": 2,
+      "char": "年",
+      "glyph_index": 0,
+      "box": [
+        50,
+        83,
+        34,
+        44
+      ],
+      "center": [
+        66.3,
+        101.5
+      ],
+      "ocr_votes": 0
+    },
+    {
+      "step": 3,
+      "char": "一",
+      "glyph_index": 3,
+      "box": [
+        142,
+        26,
+        40,
+        27
+      ],
+      "center": [
+        161.6,
+        43.0
+      ],
+      "ocr_votes": 147
+    },
+    {
+      "step": 4,
+      "char": "度",
+      "glyph_index": 1,
+      "box": [
+        71,
+        39,
+        33,
+        69
+      ],
+      "center": [
+        76.1,
+        85.5
+      ],
+      "ocr_votes": 0
+    }
+  ],
+  "candidates": [
+    {
+      "idiom": "一年一度",
+      "score": 2.284,
+      "total": 2.278,
+      "prior": 0.943,
+      "cover": 2,
+      "top1": 2
+    },
+    {
+      "idiom": "一模一样",
+      "score": 2.284,
+      "total": 2.27,
+      "prior": 0.857,
+      "cover": 2,
+      "top1": 2
+    },
+    {
+      "idiom": "一举一动",
+      "score": 2.284,
+      "total": 2.268,
+      "prior": 0.84,
+      "cover": 2,
+      "top1": 2
+    },
+    {
+      "idiom": "一心一意",
+      "score": 2.284,
+      "total": 2.264,
+      "prior": 0.796,
+      "cover": 2,
+      "top1": 2
+    },
+    {
+      "idiom": "一点一滴",
+      "score": 2.284,
+      "total": 2.263,
+      "prior": 0.786,
+      "cover": 2,
+      "top1": 2
+    }
+  ]
+}

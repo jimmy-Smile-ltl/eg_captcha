@@ -1,0 +1,142 @@
+{
+  "case_id": "kgcaptcha/word-order/023",
+  "kind": "points+order",
+  "status": "solved",
+  "evidence": "unverified",
+  "confidence": "medium",
+  "method": "DET+OCR+CV",
+  "method_detail": "flat-color clusters + connected components + size prior + multi-angle/multi-mask RapidOCR voting + word/idiom lexicon assignment (3-char words + 4-char idioms, unified scoring)",
+  "word": "软钉子",
+  "word_len": 3,
+  "source": "word3",
+  "score": 2.143,
+  "total": 1.111,
+  "margin": 0.17,
+  "cover": 3,
+  "top1_hits": 3,
+  "n_glyphs": 7,
+  "order": [
+    {
+      "step": 1,
+      "char": "软",
+      "glyph_index": 5,
+      "box": [
+        158,
+        66,
+        197,
+        105
+      ],
+      "center": [
+        177.5,
+        85.5
+      ],
+      "ocr_votes": 70
+    },
+    {
+      "step": 2,
+      "char": "钉",
+      "glyph_index": 3,
+      "box": [
+        29,
+        142,
+        84,
+        175
+      ],
+      "center": [
+        56.5,
+        158.5
+      ],
+      "ocr_votes": 52
+    },
+    {
+      "step": 3,
+      "char": "子",
+      "glyph_index": 6,
+      "box": [
+        200,
+        52,
+        249,
+        91
+      ],
+      "center": [
+        224.5,
+        71.5
+      ],
+      "ocr_votes": 28
+    }
+  ],
+  "candidates": [
+    {
+      "idiom": "软钉子",
+      "total": 1.111,
+      "score": 2.143,
+      "prior": 0.384,
+      "cover": 3,
+      "top1": 3,
+      "src": "word3"
+    },
+    {
+      "idiom": "钉钉子",
+      "total": 0.941,
+      "score": 1.714,
+      "prior": 0.231,
+      "cover": 3,
+      "top1": 3,
+      "src": "word3"
+    },
+    {
+      "idiom": "一家子",
+      "total": 0.694,
+      "score": 0.671,
+      "prior": 0.836,
+      "cover": 3,
+      "top1": 3,
+      "src": "word3"
+    },
+    {
+      "idiom": "一二年",
+      "total": 0.551,
+      "score": 0.34,
+      "prior": 0.623,
+      "cover": 3,
+      "top1": 2,
+      "src": "word3"
+    },
+    {
+      "idiom": "一年一度",
+      "total": 0.396,
+      "score": 0.285,
+      "prior": 1.0,
+      "cover": 3,
+      "top1": 1,
+      "src": "base"
+    },
+    {
+      "idiom": "一家无二",
+      "total": 0.273,
+      "score": 0.371,
+      "prior": 0.0,
+      "cover": 3,
+      "top1": 3,
+      "src": "base"
+    },
+    {
+      "idiom": "一家一火",
+      "total": 0.254,
+      "score": 0.316,
+      "prior": 0.0,
+      "cover": 3,
+      "top1": 2,
+      "src": "base"
+    },
+    {
+      "idiom": "一家一计",
+      "total": 0.254,
+      "score": 0.316,
+      "prior": 0.0,
+      "cover": 3,
+      "top1": 2,
+      "src": "base"
+    }
+  ]
+}

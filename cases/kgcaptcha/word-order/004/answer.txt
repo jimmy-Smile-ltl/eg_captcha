@@ -1,0 +1,7 @@
+answer: 一口三舌
+word_len: 4
+order: 一(308,24) -> 三(145,43) -> 舌(198,122)
+unit: px
+source: offline-solver (unverified)
+note: 按词语语序点击；坐标为字形框中心；图中编号见 annotated.png；未实机验证
+missing: 第2位口(缺字)

@@ -1,0 +1,131 @@
+{
+  "case_id": "dingxiang/word-order/004",
+  "kind": "points+order",
+  "status": "solved",
+  "evidence": "unverified",
+  "confidence": "low",
+  "method": "CV+OCR",
+  "method_detail": "候选切分 CV 切 4 字形 + 8 变体 × 25 角度 ddddocr(default/beta) + RapidOCR 投票 + 29,502 条成语库 24 排列双射打分",
+  "idiom": "绚丽多彩",
+  "score": 0.674,
+  "total": 0.643,
+  "margin": 0.017,
+  "cover": 2,
+  "top1_hits": 1,
+  "glyph_rel": [
+    0.097,
+    0.073,
+    0.067,
+    0.039
+  ],
+  "manual_truth": "迎刃而解",
+  "matches_manual_truth": false,
+  "order": [
+    {
+      "step": 1,
+      "char": "绚",
+      "glyph_index": 1,
+      "box": [
+        47,
+        86,
+        39,
+        46
+      ],
+      "center": [
+        61.7,
+        102.0
+      ],
+      "ocr_votes": 0
+    },
+    {
+      "step": 2,
+      "char": "丽",
+      "glyph_index": 0,
+      "box": [
+        27,
+        38,
+        35,
+        42
+      ],
+      "center": [
+        48.3,
+        63.0
+      ],
+      "ocr_votes": 28
+    },
+    {
+      "step": 3,
+      "char": "多",
+      "glyph_index": 3,
+      "box": [
+        194,
+        70,
+        33,
+        44
+      ],
+      "center": [
+        209.9,
+        90.8
+      ],
+      "ocr_votes": 10
+    },
+    {
+      "step": 4,
+      "char": "彩",
+      "glyph_index": 2,
+      "box": [
+        97,
+        61,
+        29,
+        29
+      ],
+      "center": [
+        108.2,
+        77.4
+      ],
+      "ocr_votes": 0
+    }
+  ],
+  "candidates": [
+    {
+      "idiom": "绚丽多彩",
+      "score": 0.674,
+      "total": 0.643,
+      "prior": 0.687,
+      "cover": 2,
+      "top1": 1
+    },
+    {
+      "idiom": "一画开天",
+      "score": 0.698,
+      "total": 0.627,
+      "prior": 0.284,
+      "cover": 2,
+      "top1": 2
+    },
+    {
+      "idiom": "一蹴而就",
+      "score": 0.631,
+      "total": 0.614,
+      "prior": 0.838,
+      "cover": 2,
+      "top1": 1
+    },
+    {
+      "idiom": "一拥而上",
+      "score": 0.631,
+      "total": 0.607,
+      "prior": 0.76,
+      "cover": 2,
+      "top1": 1
+    },
+    {
+      "idiom": "不一而足",
+      "score": 0.631,
+      "total": 0.603,
+      "prior": 0.724,
+      "cover": 2,
+      "top1": 1
+    }
+  ]
+}

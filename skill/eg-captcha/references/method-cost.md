@@ -8,10 +8,10 @@
 | `DET` | 目标检测 / 物体识别 | 否 | 中；需权重/标注 | icon-click、grid |
 | `OCR` | 文字识别 / 字形匹配 | 否 | 低-中 | text-click、font |
 | `VLM` | 多模态 LLM / 视觉推理 | **是** | 起步最便宜；按调用计费 | 语义点选、空间推理、网格、长尾题 |
-| `ASR` | 语音识别 / 说话人分离 | 否（专用模型） | 中 | audio、voice |
+| `ASR` | 语音识别 / 说话人分离 | 否（专用模型） | 中 | audio |
 | `PROTO` | 协议 / 枚举 / 计算 | 否 | 低 | gobang、token、pow |
 | `ACT` | 行为 / 轨迹 / 浏览器交互 | 否 | 低 | 滑块轨迹、按压、无感 |
-| `AUDIO` | 音频 DSP / 模板 | 否 | 低-中 | DataDome 音频 |
+| `AUDIO` | 音频 DSP / 模板 | 否 | 低-中 | DataDome 音频、顶象 voice |
 | `NONE(...)` | 无求解器；括号内是建议路线 | — | — | 未做 |
 
 组合标签用 `+`，例如 `DET+OCR+VLM`、`VLM+ACT`、`CV+VLM`。

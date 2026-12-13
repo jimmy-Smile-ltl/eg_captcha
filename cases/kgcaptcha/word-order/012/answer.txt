@@ -1,0 +1,6 @@
+answer: 露一手
+word_len: 3
+order: 露(62,29) -> 一(198,34) -> 手(114,44)
+unit: px
+source: offline-solver (unverified)
+note: 按词语语序点击；坐标为字形框中心；图中编号见 annotated.png；未实机验证

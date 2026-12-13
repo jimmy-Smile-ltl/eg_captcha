@@ -1,0 +1,142 @@
+{
+  "case_id": "kgcaptcha/word-order/014",
+  "kind": "points+order",
+  "status": "solved",
+  "evidence": "unverified",
+  "confidence": "medium",
+  "method": "DET+OCR+CV",
+  "method_detail": "flat-color clusters + connected components + size prior + multi-angle/multi-mask RapidOCR voting + word/idiom lexicon assignment (3-char words + 4-char idioms, unified scoring)",
+  "word": "败家子",
+  "word_len": 3,
+  "source": "word3",
+  "score": 1.855,
+  "total": 1.065,
+  "margin": 0.192,
+  "cover": 3,
+  "top1_hits": 3,
+  "n_glyphs": 7,
+  "order": [
+    {
+      "step": 1,
+      "char": "败",
+      "glyph_index": 1,
+      "box": [
+        24,
+        50,
+        63,
+        86
+      ],
+      "center": [
+        43.5,
+        68.0
+      ],
+      "ocr_votes": 76
+    },
+    {
+      "step": 2,
+      "char": "家",
+      "glyph_index": 5,
+      "box": [
+        267,
+        114,
+        321,
+        167
+      ],
+      "center": [
+        294.0,
+        140.5
+      ],
+      "ocr_votes": 40
+    },
+    {
+      "step": 3,
+      "char": "子",
+      "glyph_index": 4,
+      "box": [
+        242,
+        103,
+        281,
+        139
+      ],
+      "center": [
+        261.5,
+        121.0
+      ],
+      "ocr_votes": 25
+    }
+  ],
+  "candidates": [
+    {
+      "idiom": "败家子",
+      "total": 1.065,
+      "score": 1.855,
+      "prior": 0.746,
+      "cover": 3,
+      "top1": 3,
+      "src": "word3"
+    },
+    {
+      "idiom": "一家子",
+      "total": 0.873,
+      "score": 1.224,
+      "prior": 0.836,
+      "cover": 3,
+      "top1": 3,
+      "src": "word3"
+    },
+    {
+      "idiom": "一家家",
+      "total": 0.83,
+      "score": 1.237,
+      "prior": 0.507,
+      "cover": 3,
+      "top1": 3,
+      "src": "word3"
+    },
+    {
+      "idiom": "一家一火",
+      "total": 0.666,
+      "score": 1.306,
+      "prior": 0.0,
+      "cover": 4,
+      "top1": 3,
+      "src": "base"
+    },
+    {
+      "idiom": "败国丧家",
+      "total": 0.588,
+      "score": 1.645,
+      "prior": 0.0,
+      "cover": 3,
+      "top1": 2,
+      "src": "base"
+    },
+    {
+      "idiom": "败国亡家",
+      "total": 0.588,
+      "score": 1.645,
+      "prior": 0.0,
+      "cover": 3,
+      "top1": 2,
+      "src": "base"
+    },
+    {
+      "idiom": "一家一计",
+      "total": 0.466,
+      "score": 1.158,
+      "prior": 0.0,
+      "cover": 3,
+      "top1": 3,
+      "src": "base"
+    },
+    {
+      "idiom": "一家无二",
+      "total": 0.416,
+      "score": 0.955,
+      "prior": 0.0,
+      "cover": 3,
+      "top1": 2,
+      "src": "base"
+    }
+  ]
+}

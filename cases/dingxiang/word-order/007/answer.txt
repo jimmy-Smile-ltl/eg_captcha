@@ -1,0 +1,5 @@
+answer: 三平二满
+order: 三(112.8,47.2) -> 平(182.3,107.4) -> 二(36.7,67.0) -> 满(99.4,73.3)
+unit: px
+source: offline-solver (unverified)
+note: 零 LLM 求解器预测，未实机验证；人工判读真值「争前恐后」（high 置信），与预测不一致

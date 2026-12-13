@@ -1,0 +1,6 @@
+answer: 赶时髦
+word_len: 3
+order: 赶(56,36) -> 时(28,110) -> 髦(125,56)
+unit: px
+source: offline-solver (unverified)
+note: 按词语语序点击；坐标为字形框中心；图中编号见 annotated.png；未实机验证

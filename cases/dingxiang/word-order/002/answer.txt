@@ -1,0 +1,5 @@
+answer: 清平世界
+order: 清(51.9,102.9) -> 平(122.1,47.9) -> 世(52.5,35.1) -> 界(218.7,75.7)
+unit: px
+source: offline-solver (unverified)
+note: 零 LLM 求解器预测，未实机验证；人工判读真值「清平世界」（high 置信），与预测一致

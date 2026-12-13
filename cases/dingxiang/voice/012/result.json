@@ -1,0 +1,47 @@
+{
+  "case_id": "dingxiang/voice/012",
+  "kind": "digits",
+  "status": "solved",
+  "evidence": "offline-verified",
+  "confidence": "high",
+  "answer": {
+    "kind": "digits",
+    "unit": "digits4",
+    "text": "1574"
+  },
+  "solution": {
+    "language": "en",
+    "source_set": "24",
+    "method": "energy VAD -> MFCC(13 dims, 40 frames) mean-template 1-NN -> two-read digit arbitration",
+    "sample_rate": 22050,
+    "duration_s": 17.51,
+    "segments": 10,
+    "read1_digits": "1574",
+    "read2_digits": "1574",
+    "read1_margins": [
+      21.6,
+      40.76,
+      64.37,
+      51.27
+    ],
+    "read2_margins": [
+      18.67,
+      37.47,
+      60.08,
+      58.18
+    ],
+    "elapsed_ms": 24.3,
+    "validation": "LOOCV on the 24-sample source set: 192/192 segments, 24/24 samples (truth = ASR labels)",
+    "asr_truth": {
+      "model": "faster-whisper small",
+      "pass1": "1574",
+      "pass2": "1574",
+      "avg_logprob": [
+        -0.34,
+        -0.43
+      ]
+    },
+    "note": "离线结果；未在线提交，未人工听音复核"
+  },
+  "notes": "顶象语音验证 4 位数字；AUDIO(DSP) 求解器与 ASR 转写交叉一致；等待人工审查"
+}

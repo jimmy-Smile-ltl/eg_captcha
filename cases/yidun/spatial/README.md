@@ -167,6 +167,6 @@ insts  <- 分割出的全部字形（颜色类、字符 IoU、side_ratio、bbox�
 - 厂商索引：[docs/yidun.md](../../../docs/yidun.md)
 - 全量类型：[docs/types.md](../../../docs/types.md) · 方法论：[docs/00-methodology.md](../../../docs/00-methodology.md)
 - 同厂商对照：[text-click](../text-click/)（文字点选）、[word-order](../word-order/)（语序点选）、[word-group](../word-group/)（语序选词）
-- 同类型对照：[顶象 spatial](../../dingxiang/spatial/)（受光比平面/立体判别）、[腾讯 spatial](../../tencent/spatial/)（3D 场景，无求解器）
+- 同类型对照：[顶象 spatial](../../dingxiang/spatial/)（受光比平面/立体判别）、[腾讯 spatial](../../tencent/spatial/)（3D 场景，零 LLM CV 求解，12/12 离线）
 - 案例：[001](001/) – [012](012/)（每组含 `meta.json` / `bg.jpg` / `annotated.png` / `answer.txt` / `result.json`）
 - 来源：<https://dun.163.com/trial>；样本版权归网易易盾所有，仅用于研究与教学。

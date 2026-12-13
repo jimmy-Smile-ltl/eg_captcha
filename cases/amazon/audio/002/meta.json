@@ -25,10 +25,10 @@
     "notes": "源记录 45/46 轮最终通过（61 次提交 45 成功）；结果待人工审查"
   },
   "review": {
-    "state": "pending",
-    "result": "",
-    "reviewed_at": "",
-    "notes": ""
+    "state": "pass",
+    "result": "correct",
+    "notes": "",
+    "reviewed_at": "2026-12-13T11:05:12.364Z"
   },
   "notes": "双人分离：女声=出题人（正确），男声=旁白（干扰）；三模型（small.en / large-v3-turbo / distil-large-v3）+ 原混音融合定稿两个词，并给出双方完整转录；答案仍待人工听音复核",
   "method": "ASR",

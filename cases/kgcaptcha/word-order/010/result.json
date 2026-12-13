@@ -1,0 +1,97 @@
+{
+  "case_id": "kgcaptcha/word-order/010",
+  "kind": "points+order",
+  "status": "solved",
+  "evidence": "unverified",
+  "confidence": "high",
+  "method": "DET+OCR+CV",
+  "method_detail": "flat-color clusters + connected components + size prior + multi-angle/multi-mask RapidOCR voting + word/idiom lexicon assignment (3-char words + 4-char idioms, unified scoring)",
+  "word": "应用文",
+  "word_len": 3,
+  "source": "word3",
+  "score": 1.755,
+  "total": 1.006,
+  "margin": 0.54,
+  "cover": 3,
+  "top1_hits": 3,
+  "n_glyphs": 7,
+  "order": [
+    {
+      "step": 1,
+      "char": "应",
+      "glyph_index": 3,
+      "box": [
+        34,
+        92,
+        70,
+        116
+      ],
+      "center": [
+        52.0,
+        104.0
+      ],
+      "ocr_votes": 98
+    },
+    {
+      "step": 2,
+      "char": "用",
+      "glyph_index": 4,
+      "box": [
+        141,
+        105,
+        175,
+        137
+      ],
+      "center": [
+        158.0,
+        121.0
+      ],
+      "ocr_votes": 66
+    },
+    {
+      "step": 3,
+      "char": "文",
+      "glyph_index": 6,
+      "box": [
+        187,
+        89,
+        230,
+        130
+      ],
+      "center": [
+        208.5,
+        109.5
+      ],
+      "ocr_votes": 8
+    }
+  ],
+  "candidates": [
+    {
+      "idiom": "应用文",
+      "total": 1.006,
+      "score": 1.755,
+      "prior": 0.53,
+      "cover": 3,
+      "top1": 3,
+      "src": "word3"
+    },
+    {
+      "idiom": "一一分",
+      "total": 0.467,
+      "score": 0.285,
+      "prior": 0.366,
+      "cover": 3,
+      "top1": 2,
+      "src": "word3"
+    },
+    {
+      "idiom": "一分一毫",
+      "total": 0.378,
+      "score": 0.285,
+      "prior": 0.967,
+      "cover": 3,
+      "top1": 2,
+      "src": "base"
+    }
+  ]
+}

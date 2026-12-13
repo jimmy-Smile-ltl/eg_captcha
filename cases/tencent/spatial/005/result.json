@@ -1,0 +1,591 @@
+{
+  "case_id": "tencent/spatial/005",
+  "kind": "points",
+  "status": "solved",
+  "evidence": "unverified",
+  "confidence": "high",
+  "method": "CV",
+  "method_detail": "zero-LLM CV: colour-class segmentation + composite row-split (identity-max) + 2D-frontal glyph template IoU + side-facing brightness-run score + geometry-primitive templates + instruction grammar",
+  "question": "请点击侧对着你的字母\"H\"",
+  "parsed": {
+    "kind": "aspect",
+    "aspect": "side",
+    "char": "H",
+    "char_kind": "letter"
+  },
+  "click_scene": [
+    131.0,
+    106.5
+  ],
+  "click_screenshot": [
+    141.0,
+    170.5
+  ],
+  "click_natural": [
+    262,
+    213
+  ],
+  "answer": {
+    "description": "绿色字母「H」（侧对）",
+    "part_id": "0g:whole",
+    "role": "whole",
+    "glyph": "H",
+    "glyph_score": 0.781,
+    "color": "green",
+    "side": 0.963,
+    "geom": [
+      "cylinder",
+      0.646
+    ],
+    "bbox_scene": [
+      102,
+      65,
+      160,
+      148
+    ],
+    "identity_top5": [
+      {
+        "ch": "H",
+        "score": 0.781
+      },
+      {
+        "ch": "N",
+        "score": 0.746
+      },
+      {
+        "ch": "h",
+        "score": 0.723
+      },
+      {
+        "ch": "R",
+        "score": 0.691
+      },
+      {
+        "ch": "B",
+        "score": 0.688
+      }
+    ]
+  },
+  "items": [
+    {
+      "part_id": "0g:whole",
+      "role": "whole",
+      "glyph": "H",
+      "glyph_score": 0.781,
+      "color": "green",
+      "side": 0.963,
+      "geom": [
+        "cylinder",
+        0.646
+      ],
+      "bbox_scene": [
+        102,
+        65,
+        160,
+        148
+      ],
+      "identity_top5": [
+        {
+          "ch": "H",
+          "score": 0.781
+        },
+        {
+          "ch": "N",
+          "score": 0.746
+        },
+        {
+          "ch": "h",
+          "score": 0.723
+        },
+        {
+          "ch": "R",
+          "score": 0.691
+        },
+        {
+          "ch": "B",
+          "score": 0.688
+        }
+      ]
+    },
+    {
+      "part_id": "1b:whole",
+      "role": "whole",
+      "glyph": "w",
+      "glyph_score": 0.487,
+      "color": "blue",
+      "side": 0.568,
+      "geom": [
+        "cube",
+        0.456
+      ],
+      "bbox_scene": [
+        163,
+        90,
+        243,
+        159
+      ],
+      "identity_top5": [
+        {
+          "ch": "w",
+          "score": 0.487
+        },
+        {
+          "ch": "W",
+          "score": 0.465
+        },
+        {
+          "ch": "M",
+          "score": 0.413
+        },
+        {
+          "ch": "m",
+          "score": 0.412
+        },
+        {
+          "ch": "F",
+          "score": 0.357
+        }
+      ]
+    },
+    {
+      "part_id": "2r:whole",
+      "role": "whole",
+      "glyph": "H",
+      "glyph_score": 0.675,
+      "color": "red",
+      "side": 0.0,
+      "geom": [
+        "cylinder",
+        0.41
+      ],
+      "bbox_scene": [
+        52,
+        55,
+        108,
+        122
+      ],
+      "identity_top5": [
+        {
+          "ch": "H",
+          "score": 0.675
+        },
+        {
+          "ch": "M",
+          "score": 0.586
+        },
+        {
+          "ch": "N",
+          "score": 0.543
+        },
+        {
+          "ch": "R",
+          "score": 0.524
+        },
+        {
+          "ch": "K",
+          "score": 0.508
+        }
+      ]
+    },
+    {
+      "part_id": "3r:whole",
+      "role": "whole",
+      "glyph": "H",
+      "glyph_score": 0.788,
+      "color": "red",
+      "side": 0.005,
+      "geom": [
+        "cylinder",
+        0.506
+      ],
+      "bbox_scene": [
+        36,
+        113,
+        83,
+        169
+      ],
+      "identity_top5": [
+        {
+          "ch": "H",
+          "score": 0.788
+        },
+        {
+          "ch": "M",
+          "score": 0.711
+        },
+        {
+          "ch": "N",
+          "score": 0.665
+        },
+        {
+          "ch": "n",
+          "score": 0.542
+        },
+        {
+          "ch": "R",
+          "score": 0.537
+        }
+      ]
+    },
+    {
+      "part_id": "4y:whole",
+      "role": "whole",
+      "glyph": "A",
+      "glyph_score": 0.729,
+      "color": "yellow",
+      "side": 0.0,
+      "geom": [
+        "cone",
+        0.928
+      ],
+      "bbox_scene": [
+        199,
+        43,
+        243,
+        92
+      ],
+      "identity_top5": [
+        {
+          "ch": "A",
+          "score": 0.729
+        },
+        {
+          "ch": "4",
+          "score": 0.641
+        },
+        {
+          "ch": "6",
+          "score": 0.628
+        },
+        {
+          "ch": "8",
+          "score": 0.623
+        },
+        {
+          "ch": "s",
+          "score": 0.621
+        }
+      ]
+    },
+    {
+      "part_id": "5b:whole",
+      "role": "whole",
+      "glyph": "H",
+      "glyph_score": 0.824,
+      "color": "blue",
+      "side": 0.001,
+      "geom": [
+        "cylinder",
+        0.53
+      ],
+      "bbox_scene": [
+        251,
+        56,
+        291,
+        104
+      ],
+      "identity_top5": [
+        {
+          "ch": "H",
+          "score": 0.824
+        },
+        {
+          "ch": "M",
+          "score": 0.745
+        },
+        {
+          "ch": "N",
+          "score": 0.701
+        },
+        {
+          "ch": "n",
+          "score": 0.581
+        },
+        {
+          "ch": "u",
+          "score": 0.576
+        }
+      ]
+    },
+    {
+      "part_id": "6b:whole",
+      "role": "whole",
+      "glyph": "e",
+      "glyph_score": 0.777,
+      "color": "blue",
+      "side": 0.081,
+      "geom": [
+        "cylinder",
+        0.812
+      ],
+      "bbox_scene": [
+        28,
+        75,
+        52,
+        110
+      ],
+      "identity_top5": [
+        {
+          "ch": "e",
+          "score": 0.777
+        },
+        {
+          "ch": "8",
+          "score": 0.737
+        },
+        {
+          "ch": "g",
+          "score": 0.733
+        },
+        {
+          "ch": "d",
+          "score": 0.732
+        },
+        {
+          "ch": "a",
+          "score": 0.731
+        }
+      ]
+    },
+    {
+      "part_id": "7r:whole",
+      "role": "whole",
+      "glyph": "u",
+      "glyph_score": 0.89,
+      "color": "red",
+      "side": 0.139,
+      "geom": [
+        "cylinder",
+        0.657
+      ],
+      "bbox_scene": [
+        273,
+        148,
+        298,
+        179
+      ],
+      "identity_top5": [
+        {
+          "ch": "u",
+          "score": 0.89
+        },
+        {
+          "ch": "U",
+          "score": 0.862
+        },
+        {
+          "ch": "a",
+          "score": 0.718
+        },
+        {
+          "ch": "o",
+          "score": 0.687
+        },
+        {
+          "ch": "D",
+          "score": 0.683
+        }
+      ]
+    },
+    {
+      "part_id": "8r:whole",
+      "role": "whole",
+      "glyph": "B",
+      "glyph_score": 0.756,
+      "color": "red",
+      "side": 0.169,
+      "geom": [
+        "cylinder",
+        0.832
+      ],
+      "bbox_scene": [
+        260,
+        104,
+        282,
+        131
+      ],
+      "identity_top5": [
+        {
+          "ch": "B",
+          "score": 0.756
+        },
+        {
+          "ch": "z",
+          "score": 0.751
+        },
+        {
+          "ch": "R",
+          "score": 0.741
+        },
+        {
+          "ch": "s",
+          "score": 0.737
+        },
+        {
+          "ch": "2",
+          "score": 0.733
+        }
+      ]
+    },
+    {
+      "part_id": "9b:whole",
+      "role": "whole",
+      "glyph": "A",
+      "glyph_score": 0.741,
+      "color": "blue",
+      "side": 1.0,
+      "geom": [
+        "cone",
+        0.911
+      ],
+      "bbox_scene": [
+        310,
+        78,
+        336,
+        107
+      ],
+      "identity_top5": [
+        {
+          "ch": "A",
+          "score": 0.741
+        },
+        {
+          "ch": "8",
+          "score": 0.648
+        },
+        {
+          "ch": "s",
+          "score": 0.642
+        },
+        {
+          "ch": "6",
+          "score": 0.638
+        },
+        {
+          "ch": "4",
+          "score": 0.63
+        }
+      ]
+    },
+    {
+      "part_id": "10y:letter",
+      "role": "letter",
+      "glyph": "d",
+      "glyph_score": 0.684,
+      "color": "yellow",
+      "side": 0.0,
+      "geom": [
+        "cylinder",
+        0.625
+      ],
+      "bbox_scene": [
+        326,
+        146,
+        340,
+        166
+      ],
+      "identity_top5": [
+        {
+          "ch": "d",
+          "score": 0.684
+        },
+        {
+          "ch": "J",
+          "score": 0.644
+        },
+        {
+          "ch": "2",
+          "score": 0.616
+        },
+        {
+          "ch": "a",
+          "score": 0.599
+        },
+        {
+          "ch": "z",
+          "score": 0.579
+        }
+      ]
+    },
+    {
+      "part_id": "10y:primitive",
+      "role": "primitive",
+      "glyph": "m",
+      "glyph_score": 0.669,
+      "color": "yellow",
+      "side": 0.0,
+      "geom": [
+        "sphere",
+        0.68
+      ],
+      "bbox_scene": [
+        323,
+        166,
+        340,
+        176
+      ],
+      "identity_top5": [
+        {
+          "ch": "m",
+          "score": 0.669
+        },
+        {
+          "ch": "w",
+          "score": 0.65
+        },
+        {
+          "ch": "a",
+          "score": 0.58
+        },
+        {
+          "ch": "W",
+          "score": 0.548
+        },
+        {
+          "ch": "M",
+          "score": 0.53
+        }
+      ]
+    },
+    {
+      "part_id": "11y:whole",
+      "role": "whole",
+      "glyph": "l",
+      "glyph_score": 0.172,
+      "color": "yellow",
+      "side": 0.0,
+      "geom": [
+        "cone",
+        0.04
+      ],
+      "bbox_scene": [
+        101,
+        71,
+        102,
+        121
+      ],
+      "identity_top5": [
+        {
+          "ch": "l",
+          "score": 0.172
+        },
+        {
+          "ch": "i",
+          "score": 0.167
+        },
+        {
+          "ch": "I",
+          "score": 0.148
+        },
+        {
+          "ch": "j",
+          "score": 0.127
+        },
+        {
+          "ch": "f",
+          "score": 0.11
+        }
+      ]
+    }
+  ]
+}

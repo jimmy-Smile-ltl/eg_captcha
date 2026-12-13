@@ -1,0 +1,6 @@
+answer: 软钉子
+word_len: 3
+order: 软(178,86) -> 钉(56,158) -> 子(224,72)
+unit: px
+source: offline-solver (unverified)
+note: 按词语语序点击；坐标为字形框中心；图中编号见 annotated.png；未实机验证

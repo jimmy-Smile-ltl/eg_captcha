@@ -1,0 +1,131 @@
+{
+  "case_id": "dingxiang/word-order/006",
+  "kind": "points+order",
+  "status": "solved",
+  "evidence": "unverified",
+  "confidence": "medium",
+  "method": "CV+OCR",
+  "method_detail": "候选切分 CV 切 4 字形 + 8 变体 × 25 角度 ddddocr(default/beta) + RapidOCR 投票 + 29,502 条成语库 24 排列双射打分",
+  "idiom": "在此一举",
+  "score": 0.645,
+  "total": 0.586,
+  "margin": 0.02,
+  "cover": 2,
+  "top1_hits": 2,
+  "glyph_rel": [
+    0.072,
+    0.068,
+    0.05,
+    0.049
+  ],
+  "manual_truth": "在此一举",
+  "matches_manual_truth": true,
+  "order": [
+    {
+      "step": 1,
+      "char": "在",
+      "glyph_index": 0,
+      "box": [
+        42,
+        38,
+        40,
+        43
+      ],
+      "center": [
+        62.5,
+        60.7
+      ],
+      "ocr_votes": 17
+    },
+    {
+      "step": 2,
+      "char": "此",
+      "glyph_index": 2,
+      "box": [
+        111,
+        18,
+        40,
+        45
+      ],
+      "center": [
+        130.5,
+        39.5
+      ],
+      "ocr_votes": 0
+    },
+    {
+      "step": 3,
+      "char": "一",
+      "glyph_index": 1,
+      "box": [
+        60,
+        76,
+        65,
+        34
+      ],
+      "center": [
+        84.8,
+        85.3
+      ],
+      "ocr_votes": 8
+    },
+    {
+      "step": 4,
+      "char": "举",
+      "glyph_index": 3,
+      "box": [
+        151,
+        73,
+        30,
+        37
+      ],
+      "center": [
+        166.3,
+        90.5
+      ],
+      "ocr_votes": 0
+    }
+  ],
+  "candidates": [
+    {
+      "idiom": "在此一举",
+      "score": 0.645,
+      "total": 0.586,
+      "prior": 0.412,
+      "cover": 2,
+      "top1": 2
+    },
+    {
+      "idiom": "乐在其中",
+      "score": 0.592,
+      "total": 0.567,
+      "prior": 0.744,
+      "cover": 2,
+      "top1": 1
+    },
+    {
+      "idiom": "一掷千金",
+      "score": 0.562,
+      "total": 0.533,
+      "prior": 0.705,
+      "cover": 2,
+      "top1": 1
+    },
+    {
+      "idiom": "一诺千金",
+      "score": 0.562,
+      "total": 0.527,
+      "prior": 0.646,
+      "cover": 2,
+      "top1": 1
+    },
+    {
+      "idiom": "焕然一新",
+      "score": 0.538,
+      "total": 0.523,
+      "prior": 0.852,
+      "cover": 2,
+      "top1": 1
+    }
+  ]
+}

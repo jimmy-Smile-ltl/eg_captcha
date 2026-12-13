@@ -1,0 +1,4 @@
+answer: ans="105,190"
+unit: 680×460 原图坐标（场景 340×230 的 2 倍）
+source: offline-solver (unverified)
+note: 目标=绿色数字「3」（侧对）；场景点 (52.5,95.0)、截图点 (62.5,159.0)；见 solve.png；未实机验证

@@ -1,0 +1,79 @@
+{
+  "case_id": "kgcaptcha/word-order/008",
+  "kind": "points+order",
+  "status": "solved",
+  "evidence": "unverified",
+  "confidence": "high",
+  "method": "DET+OCR+CV",
+  "method_detail": "flat-color clusters + connected components + size prior + multi-angle/multi-mask RapidOCR voting + word/idiom lexicon assignment (3-char words + 4-char idioms, unified scoring)",
+  "word": "赶时髦",
+  "word_len": 3,
+  "source": "word3",
+  "score": 2.164,
+  "total": 1.149,
+  "margin": 1.149,
+  "cover": 3,
+  "top1_hits": 3,
+  "n_glyphs": 4,
+  "order": [
+    {
+      "step": 1,
+      "char": "赶",
+      "glyph_index": 2,
+      "box": [
+        37,
+        18,
+        75,
+        55
+      ],
+      "center": [
+        56.0,
+        36.5
+      ],
+      "ocr_votes": 61
+    },
+    {
+      "step": 2,
+      "char": "时",
+      "glyph_index": 1,
+      "box": [
+        9,
+        91,
+        47,
+        130
+      ],
+      "center": [
+        28.0,
+        110.5
+      ],
+      "ocr_votes": 47
+    },
+    {
+      "step": 3,
+      "char": "髦",
+      "glyph_index": 3,
+      "box": [
+        104,
+        34,
+        146,
+        77
+      ],
+      "center": [
+        125.0,
+        55.5
+      ],
+      "ocr_votes": 24
+    }
+  ],
+  "candidates": [
+    {
+      "idiom": "赶时髦",
+      "total": 1.149,
+      "score": 2.164,
+      "prior": 0.555,
+      "cover": 3,
+      "top1": 3,
+      "src": "word3"
+    }
+  ]
+}

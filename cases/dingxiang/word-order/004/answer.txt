@@ -1,0 +1,5 @@
+answer: 绚丽多彩
+order: 绚(61.7,102.0) -> 丽(48.3,63.0) -> 多(209.9,90.8) -> 彩(108.2,77.4)
+unit: px
+source: offline-solver (unverified)
+note: 零 LLM 求解器预测，未实机验证；人工判读真值「迎刃而解」（high 置信），与预测不一致

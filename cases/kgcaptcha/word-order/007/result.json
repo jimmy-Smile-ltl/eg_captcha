@@ -1,0 +1,148 @@
+{
+  "case_id": "kgcaptcha/word-order/007",
+  "kind": "points+order",
+  "status": "solved",
+  "evidence": "unverified",
+  "confidence": "low",
+  "method": "DET+OCR+CV",
+  "method_detail": "flat-color clusters + connected components + size prior + multi-angle/multi-mask RapidOCR voting + word/idiom lexicon assignment (3-char words + 4-char idioms, unified scoring)",
+  "word": "一心一意",
+  "word_len": 4,
+  "source": "base",
+  "score": 0.695,
+  "total": 0.497,
+  "margin": 0.141,
+  "cover": 3,
+  "top1_hits": 2,
+  "n_glyphs": 5,
+  "order": [
+    {
+      "step": 1,
+      "char": "一",
+      "glyph_index": 1,
+      "box": [
+        101,
+        83,
+        136,
+        103
+      ],
+      "center": [
+        118.5,
+        93.0
+      ],
+      "ocr_votes": 10
+    },
+    {
+      "step": 2,
+      "char": "心",
+      "glyph_index": 4,
+      "box": [
+        242,
+        71,
+        280,
+        124
+      ],
+      "center": [
+        261.0,
+        97.5
+      ],
+      "ocr_votes": 10
+    },
+    {
+      "step": 3,
+      "char": "一",
+      "glyph_index": 2,
+      "box": [
+        102,
+        84,
+        136,
+        116
+      ],
+      "center": [
+        119.0,
+        100.0
+      ],
+      "ocr_votes": 17
+    }
+  ],
+  "candidates": [
+    {
+      "idiom": "一心一意",
+      "total": 0.497,
+      "score": 0.695,
+      "prior": 1.0,
+      "cover": 3,
+      "top1": 2,
+      "src": "base"
+    },
+    {
+      "idiom": "一秉大公",
+      "total": 0.356,
+      "score": 0.689,
+      "prior": 0.0,
+      "cover": 3,
+      "top1": 1,
+      "src": "base"
+    },
+    {
+      "idiom": "一德一心",
+      "total": 0.347,
+      "score": 0.695,
+      "prior": 0.0,
+      "cover": 3,
+      "top1": 2,
+      "src": "base"
+    },
+    {
+      "idiom": "一心一力",
+      "total": 0.347,
+      "score": 0.695,
+      "prior": 0.0,
+      "cover": 3,
+      "top1": 2,
+      "src": "base"
+    },
+    {
+      "idiom": "一心一德",
+      "total": 0.347,
+      "score": 0.695,
+      "prior": 0.0,
+      "cover": 3,
+      "top1": 2,
+      "src": "base"
+    },
+    {
+      "idiom": "一心一腹",
+      "total": 0.347,
+      "score": 0.695,
+      "prior": 0.0,
+      "cover": 3,
+      "top1": 2,
+      "src": "base"
+    },
+    {
+      "idiom": "一心一计",
+      "total": 0.347,
+      "score": 0.695,
+      "prior": 0.0,
+      "cover": 3,
+      "top1": 2,
+      "src": "base"
+    },
+    {
+      "idiom": "一心一路",
+      "total": 0.347,
+      "score": 0.695,
+      "prior": 0.0,
+      "cover": 3,
+      "top1": 2,
+      "src": "base"
+    }
+  ],
+  "missing": [
+    {
+      "position": 4,
+      "char": "意"
+    }
+  ]
+}

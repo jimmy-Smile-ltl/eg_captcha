@@ -25,10 +25,10 @@
     "notes": "ConvNeXt Tiny conv_0203_ft_0205_pl_0206；200 张标注 MAE 10.50°、acc@10° 81.0%；本案例预测误差 2.03°"
   },
   "review": {
-    "state": "pending",
-    "result": "",
-    "reviewed_at": "",
-    "notes": ""
+    "state": "pass",
+    "result": "correct",
+    "notes": "",
+    "reviewed_at": "2026-12-13T11:13:50.877Z"
   },
   "notes": "从 200 张标注样本中选取（角度覆盖 60°~301°）；solved.png 为模型预测回正；真值/预测/误差见 answer.txt 与 result.json",
   "method": "CV+PROTO",

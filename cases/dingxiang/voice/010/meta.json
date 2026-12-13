@@ -16,20 +16,23 @@
     "audio": "audio.mp3"
   },
   "answer_format": "text",
-  "status": "sample-only",
+  "status": "result-pending-review",
   "sample_state": "neutral",
   "solver": {
-    "status": "none",
-    "accuracy": "unknown",
-    "notes": "源记录为待做，未撰写求解器"
+    "status": "exists",
+    "accuracy": "high",
+    "notes": "零模型 DSP：能量 VAD + MFCC 平均模板 1-NN；源集留一 192/192 段级、24/24 样本级（真值为 ASR 转写）"
   },
   "review": {
-    "state": "not-applicable",
+    "state": "pending",
     "result": "",
     "reviewed_at": "",
     "notes": ""
   },
-  "notes": "覆盖批次：样本中立收录；结果未纳入。源记录为待做，未撰写求解器",
-  "method": "NONE(ASR)",
-  "method_note": "未撰写；建议 ASR"
+  "notes": "顶象语音验证 4 位数字；AUDIO(DSP) 求解器与 ASR 转写交叉一致；等待人工审查；未在线提交，未人工听音复核",
+  "method": "AUDIO",
+  "method_note": "零模型：能量 VAD + MFCC(13维,40帧) 平均模板 1-NN + 双遍逐位裁决",
+  "evidence": "offline-verified",
+  "confidence": "high",
+  "language": "en"
 }

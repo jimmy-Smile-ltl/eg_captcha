@@ -1,0 +1,142 @@
+{
+  "case_id": "kgcaptcha/word-order/022",
+  "kind": "points+order",
+  "status": "solved",
+  "evidence": "unverified",
+  "confidence": "medium",
+  "method": "DET+OCR+CV",
+  "method_detail": "flat-color clusters + connected components + size prior + multi-angle/multi-mask RapidOCR voting + word/idiom lexicon assignment (3-char words + 4-char idioms, unified scoring)",
+  "word": "拍马屁",
+  "word_len": 3,
+  "source": "word3",
+  "score": 2.051,
+  "total": 1.17,
+  "margin": 0.086,
+  "cover": 3,
+  "top1_hits": 3,
+  "n_glyphs": 8,
+  "order": [
+    {
+      "step": 1,
+      "char": "拍",
+      "glyph_index": 6,
+      "box": [
+        200,
+        114,
+        237,
+        148
+      ],
+      "center": [
+        218.5,
+        131.0
+      ],
+      "ocr_votes": 64
+    },
+    {
+      "step": 2,
+      "char": "马",
+      "glyph_index": 2,
+      "box": [
+        95,
+        87,
+        129,
+        125
+      ],
+      "center": [
+        112.0,
+        106.0
+      ],
+      "ocr_votes": 99
+    },
+    {
+      "step": 3,
+      "char": "屁",
+      "glyph_index": 4,
+      "box": [
+        170,
+        24,
+        206,
+        63
+      ],
+      "center": [
+        188.0,
+        43.5
+      ],
+      "ocr_votes": 40
+    }
+  ],
+  "candidates": [
+    {
+      "idiom": "拍马屁",
+      "total": 1.17,
+      "score": 2.051,
+      "prior": 0.922,
+      "cover": 3,
+      "top1": 3,
+      "src": "word3"
+    },
+    {
+      "idiom": "马屁拍",
+      "total": 1.083,
+      "score": 2.051,
+      "prior": 0.347,
+      "cover": 3,
+      "top1": 3,
+      "src": "word3"
+    },
+    {
+      "idiom": "马一人",
+      "total": 0.769,
+      "score": 1.182,
+      "prior": 0.183,
+      "cover": 3,
+      "top1": 3,
+      "src": "word3"
+    },
+    {
+      "idiom": "马上心",
+      "total": 0.643,
+      "score": 1.054,
+      "prior": 0.183,
+      "cover": 2,
+      "top1": 1,
+      "src": "word3"
+    },
+    {
+      "idiom": "一马一鞍",
+      "total": 0.487,
+      "score": 1.212,
+      "prior": 0.0,
+      "cover": 3,
+      "top1": 3,
+      "src": "base"
+    },
+    {
+      "idiom": "人山人海",
+      "total": 0.473,
+      "score": 0.571,
+      "prior": 1.0,
+      "cover": 3,
+      "top1": 2,
+      "src": "base"
+    },
+    {
+      "idiom": "上下一心",
+      "total": 0.38,
+      "score": 0.183,
+      "prior": 1.0,
+      "cover": 3,
+      "top1": 1,
+      "src": "base"
+    },
+    {
+      "idiom": "心上人",
+      "total": 0.409,
+      "score": 0.105,
+      "prior": 0.774,
+      "cover": 2,
+      "top1": 1,
+      "src": "word3"
+    }
+  ]
+}

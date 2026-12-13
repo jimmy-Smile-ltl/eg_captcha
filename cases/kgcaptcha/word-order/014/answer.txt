@@ -1,0 +1,6 @@
+answer: 败家子
+word_len: 3
+order: 败(44,68) -> 家(294,140) -> 子(262,121)
+unit: px
+source: offline-solver (unverified)
+note: 按词语语序点击；坐标为字形框中心；图中编号见 annotated.png；未实机验证

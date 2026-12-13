@@ -1,0 +1,47 @@
+{
+  "case_id": "dingxiang/voice/009",
+  "kind": "digits",
+  "status": "solved",
+  "evidence": "offline-verified",
+  "confidence": "medium",
+  "answer": {
+    "kind": "digits",
+    "unit": "digits4",
+    "text": "2806"
+  },
+  "solution": {
+    "language": "en",
+    "source_set": "18",
+    "method": "energy VAD -> MFCC(13 dims, 40 frames) mean-template 1-NN -> two-read digit arbitration",
+    "sample_rate": 22050,
+    "duration_s": 16.53,
+    "segments": 10,
+    "read1_digits": "2806",
+    "read2_digits": "2806",
+    "read1_margins": [
+      73.0,
+      68.89,
+      61.95,
+      91.47
+    ],
+    "read2_margins": [
+      71.91,
+      85.06,
+      68.11,
+      104.98
+    ],
+    "elapsed_ms": 27.0,
+    "validation": "LOOCV on the 24-sample source set: 192/192 segments, 24/24 samples (truth = ASR labels)",
+    "asr_truth": {
+      "model": "faster-whisper small",
+      "pass1": "2806",
+      "pass2": "",
+      "avg_logprob": [
+        -0.24,
+        -0.24
+      ]
+    },
+    "note": "离线结果；未在线提交，未人工听音复核；whisper 第二遍未输出数字（空），取第一遍 + 求解器一致；"
+  },
+  "notes": "顶象语音验证 4 位数字；AUDIO(DSP) 求解器与 ASR 转写交叉一致（whisper 第二遍未输出数字（空），取第一遍 + 求解器一致）；等待人工审查"
+}

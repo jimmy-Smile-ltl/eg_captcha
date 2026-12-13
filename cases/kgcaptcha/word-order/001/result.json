@@ -1,0 +1,176 @@
+{
+  "case_id": "kgcaptcha/word-order/001",
+  "kind": "points+order",
+  "status": "solved",
+  "evidence": "unverified",
+  "confidence": "high",
+  "method": "DET+OCR+CV",
+  "method_detail": "flat-color clusters + connected components + size prior + multi-angle/multi-mask RapidOCR voting + word/idiom lexicon assignment (3-char words + 4-char idioms, unified scoring)",
+  "word": "告老还乡",
+  "word_len": 4,
+  "source": "base",
+  "score": 3.373,
+  "total": 1.321,
+  "margin": 0.536,
+  "cover": 4,
+  "top1_hits": 4,
+  "n_glyphs": 8,
+  "order": [
+    {
+      "step": 1,
+      "char": "告",
+      "glyph_index": 1,
+      "box": [
+        45,
+        49,
+        84,
+        88
+      ],
+      "center": [
+        64.5,
+        68.5
+      ],
+      "ocr_votes": 35
+    },
+    {
+      "step": 2,
+      "char": "老",
+      "glyph_index": 4,
+      "box": [
+        237,
+        130,
+        277,
+        179
+      ],
+      "center": [
+        257.0,
+        154.5
+      ],
+      "ocr_votes": 39
+    },
+    {
+      "step": 3,
+      "char": "还",
+      "glyph_index": 7,
+      "box": [
+        287,
+        7,
+        326,
+        41
+      ],
+      "center": [
+        306.5,
+        24.0
+      ],
+      "ocr_votes": 51
+    },
+    {
+      "step": 4,
+      "char": "乡",
+      "glyph_index": 3,
+      "box": [
+        123,
+        75,
+        154,
+        104
+      ],
+      "center": [
+        138.5,
+        89.5
+      ],
+      "ocr_votes": 47
+    }
+  ],
+  "candidates": [
+    {
+      "idiom": "告老还乡",
+      "total": 1.321,
+      "score": 3.373,
+      "prior": 0.939,
+      "cover": 4,
+      "top1": 4,
+      "src": "base"
+    },
+    {
+      "idiom": "告老还家",
+      "total": 0.786,
+      "score": 2.451,
+      "prior": 0.0,
+      "cover": 3,
+      "top1": 3,
+      "src": "base"
+    },
+    {
+      "idiom": "老子山",
+      "total": 0.675,
+      "score": 0.935,
+      "prior": 0.183,
+      "cover": 3,
+      "top1": 2,
+      "src": "word3"
+    },
+    {
+      "idiom": "如出一辙",
+      "total": 0.578,
+      "score": 1.037,
+      "prior": 1.0,
+      "cover": 3,
+      "top1": 1,
+      "src": "base"
+    },
+    {
+      "idiom": "爱民如子",
+      "total": 0.491,
+      "score": 0.771,
+      "prior": 0.834,
+      "cover": 3,
+      "top1": 1,
+      "src": "base"
+    },
+    {
+      "idiom": "安如泰山",
+      "total": 0.478,
+      "score": 0.812,
+      "prior": 0.634,
+      "cover": 3,
+      "top1": 0,
+      "src": "base"
+    },
+    {
+      "idiom": "爱如己出",
+      "total": 0.436,
+      "score": 1.068,
+      "prior": 0.0,
+      "cover": 3,
+      "top1": 0,
+      "src": "base"
+    },
+    {
+      "idiom": "如出一口",
+      "total": 0.428,
+      "score": 1.037,
+      "prior": 0.0,
+      "cover": 3,
+      "top1": 1,
+      "src": "base"
+    },
+    {
+      "idiom": "安如太山",
+      "total": 0.383,
+      "score": 0.812,
+      "prior": 0.0,
+      "cover": 3,
+      "top1": 0,
+      "src": "base"
+    },
+    {
+      "idiom": "号令如山",
+      "total": 0.282,
+      "score": 0.415,
+      "prior": 0.0,
+      "cover": 3,
+      "top1": 0,
+      "src": "base"
+    }
+  ]
+}

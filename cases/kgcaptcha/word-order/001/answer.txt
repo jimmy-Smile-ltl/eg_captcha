@@ -1,0 +1,6 @@
+answer: 告老还乡
+word_len: 4
+order: 告(64,68) -> 老(257,154) -> 还(306,24) -> 乡(138,90)
+unit: px
+source: offline-solver (unverified)
+note: 按词语语序点击；坐标为字形框中心；图中编号见 annotated.png；未实机验证

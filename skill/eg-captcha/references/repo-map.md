@@ -23,13 +23,13 @@
 |---|---|---|---:|---:|---|
 | `geetest` | 极验 GeeTest | `docs/geetest.md` | 4 | 48 | CV（slide/icon）、PROTO（棋盘） |
 | `yidun` | 网易易盾 | `docs/yidun.md` | 12 | 120 | CV、DET+OCR+VLM、DET+CV+OCR、DET+OCR+CV |
-| `tencent` | 腾讯云验证码 | `docs/tencent.md` | 5 | 48 | CV、DET+OCR+VLM；invisible 仅文档 |
+| `tencent` | 腾讯云验证码 | `docs/tencent.md` | 5 | 48 | CV、DET+OCR+VLM；spatial 零 LLM CV（12/12 离线）；invisible 仅文档 |
 | `shumei` | 数美 | `docs/shumei.md` | 5 | 56 | CV、DET+OCR+VLM、DET+OCR+CV（word-order 零 LLM） |
-| `dingxiang` | 顶象 | `docs/dingxiang.md` | 13 | 156 | CV、CV+VLM、VLM；rotate/voice/word-order 无求解器 |
+| `dingxiang` | 顶象 | `docs/dingxiang.md` | 13 | 156 | CV、CV+VLM、CV+OCR、VLM、AUDIO；rotate 无求解器 |
 | `tianai` | 天爱 | `docs/tianai.md` | 14 | 156 | CV、CV+VLM、VLM+ACT、DET+OCR+VLM；pow 仅文档 |
 | `cup` | 中国银联 | `docs/cup.md` | 5 | 48 | CV、VLM、CV+VLM；slide-no-image 仅文档 |
 | `qingtongbu` | 企讯通 | `docs/qingtongbu.md` | 6 | 84 | CV、DET+OCR+CV、CV+ACT；rotate 无求解器 |
-| `kgcaptcha` | 凯格 | `docs/kgcaptcha.md` | 5 | 60 | DET+CV+OCR（文字点选 weak）；其余 NONE |
+| `kgcaptcha` | 凯格 | `docs/kgcaptcha.md` | 5 | 72 | DET+CV+OCR（文字点选 weak）、DET+OCR+CV（语序点选 exists）；其余 NONE |
 | `meituan` | 美团 Yoda | `docs/meituan.md` | 5 | 60 | CV、DET+OCR（全部 partial：图像解完、提交未通） |
 | `amazon` | Amazon AWS WAF | `docs/amazon.md` | 3 | 24 | VLM（grid）、ASR（audio）；token 仅文档 |
 | `recaptcha` | Google reCAPTCHA | `docs/recaptcha.md` | 4 | 36 | VLM（网格）、ASR（音频）；token/v3 仅文档 |
@@ -66,8 +66,8 @@
 
 ## 快照统计
 
-- 19 家厂商、94 个厂商×类型组合（87 个有案例 + 7 个 documented-only）、1009 个案例。
-- 案例状态：617 `sample-only` + 330 `result-pending-review` + 62 `solved`。
-- 人工审查：通过 738 / 部分正确 17 / 未通过 40 / 待审 109 / 不适用 105。
-- 求解器（案例级）：`exists` 682 / `weak` 80 / `partial` 72 / `none` 168 / `browser` 7。
+- 19 家厂商、94 个厂商×类型组合（87 个有案例 + 7 个 documented-only）、1021 个案例。
+- 案例状态：571 `sample-only` + 388 `result-pending-review` + 62 `solved`。
+- 人工审查：通过 782 / 部分正确 17 / 未通过 38 / 待审 127 / 不适用 57。
+- 求解器（案例级）：`exists` 742 / `weak` 80 / `partial` 72 / `none` 120 / `browser` 7。
 - 以 `README.md` 当前数字为准，更新仓库后请重读。
