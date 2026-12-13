@@ -14,7 +14,7 @@ description: 查询与使用 eg_captcha 验证码知识库：按厂商/类型给
 - 求解器状态：`none` / `exists` / `weak` / `partial` / `browser`
 - 人工审查状态：`pending` / `not-applicable`（等待回填）
 
-当前快照（以仓库 README 为准）：18 家厂商、93 个厂商×类型组合、995 个案例（617 个 `sample-only` + 330 个 `result-pending-review` + 48 个 `solved`）；已审查 781 组（通过 724 / 部分正确 17 / 未通过 40）、待审 109、不适用 105。
+当前快照（以仓库 README 为准）：19 家厂商、94 个厂商×类型组合、1009 个案例（617 个 `sample-only` + 330 个 `result-pending-review` + 62 个 `solved`）；已审查 795 组（通过 738 / 部分正确 17 / 未通过 40）、待审 109、不适用 105。
 
 ## 定位仓库
 
@@ -95,6 +95,6 @@ description: 查询与使用 eg_captcha 验证码知识库：按厂商/类型给
 
 ## 参考文件
 
-- `references/repo-map.md` — 18 家厂商的索引：厂商文档、类型数、样本数、方法重点、documented-only 与快照统计（类型页正文仍从 `docs/types.md` 进入）。
+- `references/repo-map.md` — 19 家厂商的索引：厂商文档、类型数、样本数、方法重点、documented-only 与快照统计（类型页正文仍从 `docs/types.md` 进入）。
 - `references/method-cost.md` — 方法标签、选型规则、成本模型。
 - `references/review-workflow.md` — `meta.json` 字段、审查状态机、校验清单。

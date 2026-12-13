@@ -1,0 +1,22 @@
+{
+  "case_id": "xiaohongshu/slide/011",
+  "kind": "slide",
+  "status": "solved",
+  "evidence": "offline-verified",
+  "confidence": "high",
+  "answer": {
+    "kind": "curve-slide",
+    "dx": 258,
+    "target_x": 324,
+    "target_y": 155
+  },
+  "solution": {
+    "piece_size": 88,
+    "target_ncc": 0.9757,
+    "decoy_x": 164,
+    "decoy_y": 45,
+    "decoy_ncc": 0.1102,
+    "method": "alpha-mask chroma NCC"
+  },
+  "notes": "双缺口判别取真目标；solved.png 以拼图块原始亮度按 alpha 合成；曲线映射与轨迹不公开"
+}

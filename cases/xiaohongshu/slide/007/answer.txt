@@ -1,0 +1,4 @@
+answer: dx=87, target_x=187, target_y=85
+unit: px
+source: offline-verified
+note: 背景 560x336；拼图块 94x94；dx 为滑块水平位移；target 为拼图块 PNG 左上角落点（含左侧透明边）

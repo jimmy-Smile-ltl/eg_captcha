@@ -39,7 +39,7 @@ cases/<vendor>/<type>/
 
 - `<vendor>`：小写英文 slug，见下表。
 - `<type>`：受控主 slug，见下表；变体写进 `meta.json`，不建子目录。
-- `<NNN>`：三位编号，先精选后编号，入库后不重排、不复用；默认每类最多 12 组，超过时按多样性精选（例外：`qingtongbu/curve` 24 组 = 旧 12 + 新 12，`shumei/icon-click` 14 组）。
+- `<NNN>`：三位编号，先精选后编号，入库后不重排、不复用；默认每类最多 12 组，超过时按多样性精选（例外：`qingtongbu/curve` 24 组 = 旧 12 + 新 12，`shumei/icon-click` 14 组，`xiaohongshu/slide` 14 组）。
 - `README.md`：每个有案例目录的类型必须有且只有一个 `.md`；图片引用同目录相对路径，案例链接写 `[001](001/)`。
 
 ### 厂商 slug
@@ -64,6 +64,7 @@ cases/<vendor>/<type>/
 | `mtcaptcha` | MTCaptcha |
 | `baidu` | 百度（爱企查 wappass） |
 | `bilibili` | 哔哩哔哩 B站（极验实现） |
+| `xiaohongshu` | 小红书（rednote） |
 
 ### 类型 slug（主名 + 别名）
 
@@ -288,7 +289,7 @@ note: 缺口左上角坐标 (178, 96)，图为 320x160
 - [ ] 文档无可执行代码/命令
 - [ ] 图片相对路径全部存在
 - [ ] README 计数与目录实际一致
-- [ ] 全库体积 ≤450MB（当前约 433MB）
+- [ ] 全库体积 ≤450MB（当前约 443MB）
 
 ## 九、外部项目并入流程
 
@@ -301,13 +302,13 @@ note: 缺口左上角坐标 (178, 96)，图为 320x160
 5. **全局索引**：`docs/types.md` 厂商覆盖链到类型页；新厂商补 README 厂商总览、`docs/demos.md`、NOTICE 来源、本文厂商 slug 表；重算 README 的厂商/类型/案例/审查计数。
 6. **skill**：更新 `skill/eg-captcha/references/repo-map.md` 的厂商表、类型页路径与快照统计；`SKILL.md` 路由保持「厂商索引 → 类型页 → meta.json」。
 7. **校验**：仓库外脚本检查 README 覆盖、链接/图片、8 列表格、代码围栏；用 meta 重算样本数与审查统计。
-8. **viewer**：在 viewer 仓库重新构建（命令与数据路径解析见该仓库 README），确认厂商数 / 厂商×类型数 / 案例数符合预期（当前 18 / 93 / 995，其中 7 个 documented-only），并打开类型页与案例页检查布局。
+8. **viewer**：在 viewer 仓库重新构建（命令与数据路径解析见该仓库 README），确认厂商数 / 厂商×类型数 / 案例数符合预期（当前 19 / 94 / 1009，其中 7 个 documented-only），并打开类型页与案例页检查布局。
 
 **外部并入检查清单**：
 
 - [ ] 新增/变更的类型都有 `README.md`，且没有第二个 `.md`
 - [ ] 厂商索引 8 列表格第 4 列与案例目录数一致；documented-only 仍为 0
-- [ ] `docs/types.md` 链接数 = 有案例的厂商×类型数（当前 86）
+- [ ] `docs/types.md` 链接数 = 有案例的厂商×类型数（当前 87）
 - [ ] 案例媒体/答案/结果没有被外部项目的临时文件、模型或原始报文污染
 - [ ] viewer 构建输出与 README/skill 统计一致
 - [ ] 三个仓库已按「强制同步规则」一起更新

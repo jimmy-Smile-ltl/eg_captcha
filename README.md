@@ -1,15 +1,15 @@
 # eg_captcha — 验证码知识库（无可执行代码）
 
-![vendors](https://img.shields.io/badge/vendors-18-brightgreen?style=flat-square)
-![vendor types](https://img.shields.io/badge/vendor_types-93-blue?style=flat-square)
-![type pages](https://img.shields.io/badge/type_pages-86-9cf?style=flat-square)
-![cases](https://img.shields.io/badge/cases-995-blueviolet?style=flat-square)
+![vendors](https://img.shields.io/badge/vendors-19-brightgreen?style=flat-square)
+![vendor types](https://img.shields.io/badge/vendor_types-94-blue?style=flat-square)
+![type pages](https://img.shields.io/badge/type_pages-87-9cf?style=flat-square)
+![cases](https://img.shields.io/badge/cases-1009-blueviolet?style=flat-square)
 ![code](https://img.shields.io/badge/runnable_code-0-red?style=flat-square)
 ![review](https://img.shields.io/badge/review-109_pending-orange?style=flat-square)
 ![license](https://img.shields.io/badge/license-CC_BY--NC--SA_4.0-lightgrey?style=flat-square)
 [![live viewer](https://img.shields.io/badge/live-viewer-5eead4?style=flat-square)](https://eg-captcha-viewer.jimmysmileltl.workers.dev/)
 
-> **18 家厂商 · 93 个厂商×类型 · 86 个类型页 · 995 组真实样本 · 0 可执行代码**
+> **19 家厂商 · 94 个厂商×类型 · 87 个类型页 · 1009 组真实样本 · 0 可执行代码**
 >
 > 一个不发放武器、只沉淀知识的验证码档案库：样本、方法、成本、失败原因，按厂商与类型整理。文档分层：`docs/<vendor>.md` 是索引，`cases/<vendor>/<type>/README.md` 是详解（可含 `text` 伪代码/公式，不含可运行脚本）。
 >
@@ -17,16 +17,16 @@
 
 **一句话**：按厂商/类型查样本，按类型页看思路与结果，按方法/成本选路线，按审查状态看可信度。
 
-**English**：A zero-code CAPTCHA knowledge base — 18 vendors, 93 vendor×type combinations, 995 real samples, method tags (CV/DET/OCR/VLM/ASR/PROTO/ACT), cost notes, and honest failure records.
+**English**：A zero-code CAPTCHA knowledge base — 19 vendors, 94 vendor×type combinations, 1009 real samples, method tags (CV/DET/OCR/VLM/ASR/PROTO/ACT), cost notes, and honest failure records.
 
 > ⭐ 如果这个库帮你省下收集样本或技术选型的时间，点个 Star，让更多人找到它。
 >
-> **在线浏览**：[eg-captcha-viewer.jimmysmileltl.workers.dev](https://eg-captcha-viewer.jimmysmileltl.workers.dev/) — 首页按类型聚合（93 个类型，含 7 个仅文档），类型页附官方体验入口，详情左原始数据、右最终结果，支持人工审核、音频与 ↑↓ 切换。
+> **在线浏览**：[eg-captcha-viewer.jimmysmileltl.workers.dev](https://eg-captcha-viewer.jimmysmileltl.workers.dev/) — 首页按类型聚合（94 个类型，含 7 个仅文档），类型页附官方体验入口，详情左原始数据、右最终结果，支持人工审核、音频与 ↑↓ 切换。
 
 ## 为什么值得收藏
 
-- **18 家厂商，一张地图**：极验、易盾、腾讯、数美、顶象、天爱、百度、银联、企讯通、凯格、美团、Amazon、reCAPTCHA、hCaptcha、HUMAN、DataDome、MTCaptcha、哔哩哔哩 B站，主流与长尾都在。
-- **995 组真实样本，不是手绘示意图**：来自公开 demo、体验页或公开挑战页；每组都有来源、类型、方法和状态。
+- **19 家厂商，一张地图**：极验、易盾、腾讯、数美、顶象、天爱、百度、银联、企讯通、凯格、美团、Amazon、reCAPTCHA、hCaptcha、HUMAN、DataDome、MTCaptcha、哔哩哔哩 B站、小红书，主流与长尾都在。
+- **1009 组真实样本，不是手绘示意图**：来自公开 demo、体验页或公开挑战页；每组都有来源、类型、方法和状态。
 - **方法 + 成本，一起给**：CV / DET / OCR / VLM / ASR / PROTO / ACT，标明是否借助多模态 LLM，以及量大时该不该换路线。
 - **失败也归档**：22 个类型没有求解器（15 个有案例，7 个仅文档）、6 个效果差、6 个部分进展、2 个只能靠浏览器；为什么没解，往往比“能解”更有信息量。
 - **0 可执行代码，分享无压力**：没有 solver、token、密钥、原始报文或命令；类型页只含 `text` 伪代码/公式，适合在公司内部、课堂和团队里传阅。
@@ -38,15 +38,15 @@
 
 | 指标 | 数值 |
 |---|---|
-| 厂商 | 18 家 |
-| 厂商×类型 | 93 个（44 个主类型，含无图/仅文档类型） |
-| 案例 | 995 组（617 个纯样本 + 330 个结果待审 + 48 个已解） |
-| 人工审核 | 781 组已审（通过 724 / 部分正确 17 / 未通过 40）；待审 109 / 不适用 105 |
-| 类型页 | 86 篇（每个有案例的厂商×类型一篇） |
-| 厂商索引 | 18 篇（+ 类型清单、方法论、体验入口共 21 篇 docs） |
-| 类型级求解器 | 有 55 / 混合 2 / 无 22（含 7 个仅文档类型）/ 效果差 6 / 部分进展 6 / 需浏览器 2 |
+| 厂商 | 19 家 |
+| 厂商×类型 | 94 个（44 个主类型，含无图/仅文档类型） |
+| 案例 | 1009 组（617 个纯样本 + 330 个结果待审 + 62 个已解） |
+| 人工审核 | 795 组已审（通过 738 / 部分正确 17 / 未通过 40）；待审 109 / 不适用 105 |
+| 类型页 | 87 篇（每个有案例的厂商×类型一篇） |
+| 厂商索引 | 19 篇（+ 类型清单、方法论、体验入口共 22 篇 docs） |
+| 类型级求解器 | 有 56 / 混合 2 / 无 22（含 7 个仅文档类型）/ 效果差 6 / 部分进展 6 / 需浏览器 2 |
 | 可执行代码 | 0（无 py/js/html/sh；类型页可含 `text` 伪代码） |
-| 体积 | 约 433 MB（以图片、音频与过程图为主） |
+| 体积 | 约 443 MB（以图片、音频与过程图为主） |
 
 > 这些数字不是 KPI：`sample-only` 只代表有样本，`result-pending-review` 也不代表已通过。准确率来自源记录；人工审核结论单独记录在每个案例的 `review` 字段，未审案例为 `pending` / `not-applicable`。
 
@@ -77,7 +77,7 @@
 
 > 查一个类型的「题面长什么样、怎么解、结果如何」→ 进 `cases/<vendor>/<type>/README.md`；查某厂商有哪些类型、整体强弱 → 进 `docs/<vendor>.md`。
 
-## 18 家厂商，一眼看全
+## 19 家厂商，一眼看全
 
 每家厂商一张代表图；完整图库见 `docs/<vendor>.md`。
 
@@ -97,9 +97,9 @@
 |---|---|---|---|
 | <img src="cases/hcaptcha/area-select/001/bg.png" width="150" alt="hCaptcha 区域点选验证码样本"> | <img src="cases/human-security/press-hold/001/bg.png" width="150" alt="HUMAN Security 按压验证样本"> | <img src="cases/datadome/slide/001/bg.png" width="150" alt="DataDome 滑块验证码样本"> | <img src="cases/mtcaptcha/text/001/bg.gif" width="150" alt="MTCaptcha 字符验证码样本"> |
 
-| 百度 | 哔哩哔哩 B站 |
-|---|---|
-| <img src="cases/baidu/rotate/001/bg.png" width="150" alt="百度 旋转验证码样本"> | <img src="cases/bilibili/icon-click/001/bg.jpg" width="150" alt="哔哩哔哩 B站 图标点选验证码样本"> |
+| 百度 | 哔哩哔哩 B站 | 小红书 |
+|---|---|---|
+| <img src="cases/baidu/rotate/001/bg.png" width="150" alt="百度 旋转验证码样本"> | <img src="cases/bilibili/icon-click/001/bg.jpg" width="150" alt="哔哩哔哩 B站 图标点选验证码样本"> | <img src="cases/xiaohongshu/slide/001/bg.png" width="150" alt="小红书 双缺口滑块验证码样本"> |
 
 ## 先看哪里
 
@@ -176,9 +176,11 @@
 | MTCaptcha | 1 | 12 | ASR+OCR+VLM | [mtcaptcha.md](docs/mtcaptcha.md) |
 | 百度 Baidu | 1 | 12 | CV+PROTO | [baidu.md](docs/baidu.md) |
 | 哔哩哔哩 B站 | 2 | 18 | CV（极验 v3 word / v4 icon-pixel） | [bilibili.md](docs/bilibili.md) |
+| 小红书 rednote | 1 | 14 | CV+ACT+PROTO（双缺口 / 曲线映射） | [xiaohongshu.md](docs/xiaohongshu.md) |
 
 ## 最近更新
 
+- **2026-12-13**：新增小红书滑块 `xiaohongshu/slide` 14 组（`solved`）。题型是**双缺口**：背景里一个真目标、一个由背景其他内容压暗的干扰缺口；拼图块横向位移由逐题生成的平滑非线性曲线映射，纵向位置随横向进度走弧线。源记录双缺口判别 14/14（top1 NCC 0.800–0.977、次峰 ≤0.566）、线上通过 4 次；14 组收录 `solved.png` / `answer.txt` / `result.json`，`solved.png` 以拼图块原始亮度按 alpha 合成（源概览图缺口偏暗，未采用），最终 `dx` 与落点可逐组核对；审查 `pass` 14（correct 14）。**不公开曲线闭式与生成常量**；001 另附单轮 `mark.png` 轨迹图，仅作可视化，不提供轨迹坐标数组。新增厂商索引 `docs/xiaohongshu.md`，同步 `docs/types.md`、`docs/demos.md`、NOTICE、CONTRIBUTING 与 skill；viewer 重建（19 厂商 / 94 厂商×类型 / 1009 案例）。
 - **2026-12-05**：网易易盾空间推理 `yidun/spatial` **改为零 LLM 本地 CV 求解器，12/12 离线全对**。放弃 VLM+CV 路线（旧一轮 12 组里 3 组点错，005/011 人工审查判错）；新求解器沿用「分割 → 属性 → 规则选目标」架构：颜色类分割 + 每字 k-means(K=4) 拆 3D 正面/暗侧面（`side_ratio` = 暗侧面/正面，≥0.12 判侧向）+ 6 种粗黑字体模板匹配定字 + 直接/参照两类题面规则选目标。12 组结果按本地解算重写（`annotated.png` / `answer.txt` / `result.json`），002/009 补正向/侧向与参照筛选过程图；005/011 由 fail 改判 pass，审查统计 12 通过 / 0 错误。类型页八节、`docs/yidun.md`、README/skill 统计与 samples README 同步；viewer 重建。
 
 - **2026-11-25**：Google reCAPTCHA 图片题完成**本地 VLM 闭环线上复核**：两次会话均在 4–5 题内收口（**2/2 会话**），但 3×3 单格 **2/6**、4×4 未线上；外部论文 `Breaking-reCAPTCHAv2` 的 YOLO 代码本机不可直接运行，检测器线上 **30 题 0 收口**。结论按两个口径分开：论文「100%」是会话级（答错换题）而非单格；可用路线是 VLM 读格 + 动态换图复判 + 会话级重试，动态换图后旧选中未可靠取消仍是失败来源。`docs/recaptcha.md` 与两个 grid 类型页已同步。
@@ -295,7 +297,7 @@
 
 不能。它是知识库，不含求解器、API、token、签名或调用代码；类型页只有不可执行的 `text` 伪代码/公式。它帮你判断题型、方法、成本与可信度；需要实现请自行编写或使用对应的 solver 项目。
 
-**Q：995 组样本都能商用吗？**
+**Q：1009 组样本都能商用吗？**
 
 不能。样本版权归各厂商，仅用于研究与教学；文档采用 CC BY-NC-SA 4.0，样本不在文档许可范围内。
 
@@ -324,7 +326,7 @@
 
 ## 关键词
 
-> 验证码、验证码识别、验证码样本、验证码数据集、滑块验证码、点选验证码、九宫格验证码、音频验证码、行为验证码、人机验证、风控、极验、网易易盾、腾讯云验证码、数美、顶象、天爱、中国银联、企讯通、凯格、美团 Yoda、HUMAN Security、DataDome、MTCaptcha。
+> 验证码、验证码识别、验证码样本、验证码数据集、滑块验证码、点选验证码、九宫格验证码、音频验证码、行为验证码、人机验证、风控、极验、网易易盾、腾讯云验证码、数美、顶象、天爱、中国银联、企讯通、凯格、美团 Yoda、HUMAN Security、DataDome、MTCaptcha、小红书。
 
 > CAPTCHA, CAPTCHA dataset, CAPTCHA recognition, CAPTCHA solver benchmark, reCAPTCHA, hCaptcha, GeeTest, AWS WAF, DataDome, MTCaptcha, visual reasoning, multimodal LLM.
 

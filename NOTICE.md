@@ -38,6 +38,7 @@
 | MTCaptcha | <https://service.mtcaptcha.com/mtcv1/demo/> |
 | 百度 Baidu | <https://aiqicha.baidu.com/>（wappass spin，触发式） |
 | 哔哩哔哩 B站 | <https://passport.bilibili.com/login>（极验 GeeTest v3/v4） |
+| 小红书 rednote | <https://www.rednote.com/zh>（登录触发滑块；双缺口 + 曲线映射） |
 
 ## 四、无可执行代码声明
 

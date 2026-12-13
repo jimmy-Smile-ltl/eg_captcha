@@ -31,6 +31,7 @@
 | HUMAN Security | <https://www.humansecurity.com/platform/features/human-challenge/> | 官方产品页，无公开 demo；本库有按压/无感截图 |
 | 美团 Yoda | <https://verify.meituan.com/v2> | 真实业务挑战页，不是 demo；请勿做未授权测试 |
 | 哔哩哔哩 B站 | <https://passport.bilibili.com/login> | 极验 v3 word（历史，已不再下发）/ v4 icon-pixel（现行）；真实登录页，请勿做未授权测试 |
+| 小红书 rednote | <https://www.rednote.com/zh> | 登录触发滑块；双缺口 + 曲线映射；真实业务页，请勿做未授权测试 |
 
 ## 第三方验证码解决商 demo
 

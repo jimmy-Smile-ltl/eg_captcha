@@ -1,0 +1,40 @@
+{
+  "case_id": "xiaohongshu/slide/014",
+  "vendor": "xiaohongshu",
+  "vendor_name": "小红书（rednote）",
+  "type": "slide",
+  "type_name": "滑动拼图",
+  "variant": "dual-gap/curved",
+  "media": [
+    "image"
+  ],
+  "source_url": "https://www.rednote.com/zh",
+  "source_path": "redcaptcha/sets/set_14",
+  "collected_at": "2026-12-11",
+  "prompt": "拖动滑块，将拼图块补入缺口",
+  "pass_criteria": "松手后拼图块与目标缺口对齐，服务端校验通过",
+  "roles": {
+    "bg": "bg.png",
+    "aux": "aux-01.png",
+    "solved": "solved.png"
+  },
+  "answer_format": "offset-x",
+  "method": "CV+ACT+PROTO",
+  "method_note": "CV 双缺口判别 + 程序化拖动；最终落点与拼合结果已收录，曲线映射、常量与逐组轨迹不公开",
+  "status": "solved",
+  "sample_state": "neutral",
+  "solver": {
+    "status": "exists",
+    "accuracy": "high",
+    "notes": "源记录双缺口判别 14/14、线上通过 4 次；本库已复核 14/14 拼合结果"
+  },
+  "review": {
+    "state": "pass",
+    "result": "correct",
+    "reviewed_at": "2026-12-13",
+    "notes": "维护者复核：拼合结果正确"
+  },
+  "notes": "背景 560x336，拼图块 88x88；solved.png 以拼图块原始亮度按 alpha 合成；曲线映射、常量与轨迹不公开",
+  "evidence": "offline-verified",
+  "confidence": "high"
+}

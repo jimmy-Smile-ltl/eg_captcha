@@ -10,7 +10,7 @@
 
 | 类型 | 中文 | 厂商覆盖 |
 |---|---|---|
-| `slide` | 滑动拼图 | [极验](../cases/geetest/slide/README.md) / [腾讯](../cases/tencent/slide/README.md) / [数美](../cases/shumei/slide/README.md) / [顶象](../cases/dingxiang/slide/README.md) / [天爱](../cases/tianai/slide/README.md) / [银联](../cases/cup/slide/README.md) / [企讯通](../cases/qingtongbu/slide/README.md) / [凯格](../cases/kgcaptcha/slide/README.md) / [美团](../cases/meituan/slide/README.md) / [DataDome](../cases/datadome/slide/README.md) |
+| `slide` | 滑动拼图 | [极验](../cases/geetest/slide/README.md) / [腾讯](../cases/tencent/slide/README.md) / [数美](../cases/shumei/slide/README.md) / [顶象](../cases/dingxiang/slide/README.md) / [天爱](../cases/tianai/slide/README.md) / [银联](../cases/cup/slide/README.md) / [企讯通](../cases/qingtongbu/slide/README.md) / [凯格](../cases/kgcaptcha/slide/README.md) / [美团](../cases/meituan/slide/README.md) / [DataDome](../cases/datadome/slide/README.md) / [小红书](../cases/xiaohongshu/slide/README.md) |
 | `slide-no-image` | 无图滑块 | 银联（仅文档） |
 | `slide-inference` | 滑动推理 | [美团](../cases/meituan/slide-inference/README.md) |
 | `slide-restore` | 滑动还原 | [顶象](../cases/dingxiang/slide-restore/README.md) / [天爱](../cases/tianai/slide-restore/README.md) |

@@ -1,4 +1,4 @@
-# 仓库索引（快照 2026-12-05）
+# 仓库索引（快照 2026-12-13）
 
 > 以下路径均相对仓库根目录 `EG_CAPTCHA_ROOT`。
 > 数字与状态以仓库 `README.md` 和各案例 `meta.json` 为准；这里只做路由，不复制正文。
@@ -39,8 +39,9 @@
 | `mtcaptcha` | MTCaptcha | `docs/mtcaptcha.md` | 1 | 12 | ASR+OCR+VLM |
 | `baidu` | 百度 | `docs/baidu.md` | 1 | 12 | CV+PROTO（旋转） |
 | `bilibili` | 哔哩哔哩 B站 | `docs/bilibili.md` | 2 | 18 | CV（极验 v3 word / v4 icon-pixel） |
+| `xiaohongshu` | 小红书（rednote） | `docs/xiaohongshu.md` | 1 | 14 | CV+ACT+PROTO（双缺口 / 曲线映射） |
 
-> “类型数”含 documented-only 类型；有案例的 86 个类型页见 `docs/types.md`，案例总数见文末快照。
+> “类型数”含 documented-only 类型；有案例的 87 个类型页见 `docs/types.md`，案例总数见文末快照。
 
 ## 无题面媒体 / documented-only
 
@@ -65,8 +66,8 @@
 
 ## 快照统计
 
-- 18 家厂商、93 个厂商×类型组合（86 个有案例 + 7 个 documented-only）、995 个案例。
-- 案例状态：617 `sample-only` + 330 `result-pending-review` + 48 `solved`。
-- 人工审查：通过 724 / 部分正确 17 / 未通过 40 / 待审 109 / 不适用 105。
-- 求解器（案例级）：`exists` 668 / `weak` 80 / `partial` 72 / `none` 168 / `browser` 7。
+- 19 家厂商、94 个厂商×类型组合（87 个有案例 + 7 个 documented-only）、1009 个案例。
+- 案例状态：617 `sample-only` + 330 `result-pending-review` + 62 `solved`。
+- 人工审查：通过 738 / 部分正确 17 / 未通过 40 / 待审 109 / 不适用 105。
+- 求解器（案例级）：`exists` 682 / `weak` 80 / `partial` 72 / `none` 168 / `browser` 7。
 - 以 `README.md` 当前数字为准，更新仓库后请重读。
