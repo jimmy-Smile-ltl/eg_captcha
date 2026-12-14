@@ -76,7 +76,7 @@
 | 厂商索引 | 19 篇（另有类型清单、方法论、体验入口，共 22 篇 docs） |
 | 类型级求解器 | 有 60 / 混合 2 / 无 18（含 7 个仅文档类型）/ 效果差 6 / 部分进展 6 / 需浏览器 2 |
 | 可执行代码 | 0（无 py/js/html/sh；类型页仅 `text` 伪代码/公式） |
-| 仓库体积 | 约 472 MiB（以图片、音频与过程图为主） |
+| 仓库体积 | 约 474 MiB（以图片、音频与过程图为主） |
 
 > 这些数字不是 KPI：`sample-only` 只代表有样本，`result-pending-review` 也不代表已通过。准确率来自源记录；人工审核结论单独记录在每个案例的 `review` 字段，未审案例为 `pending` / `not-applicable`。
 
@@ -173,6 +173,7 @@ eg_captcha/
 ├── NOTICE.md                  # 来源、版权与免责声明
 ├── LICENSE                    # CC BY-NC-SA 4.0
 ├── docs/
+│   ├── screenshots/           # README 界面截图（在线浏览器运行截图）
 │   ├── <vendor>.md            # 厂商索引（19 篇）：类型总表、代表样本、厂商级结论
 │   ├── types.md               # 全量类型清单：按交互族分组，链接到 87 个类型页
 │   ├── demos.md               # 官方 / 第三方体验入口
@@ -219,6 +220,16 @@ eg_captcha/
 ## 在线浏览器与体验入口
 
 [验证码样本在线浏览器](https://eg-captcha-viewer.jimmysmileltl.workers.dev/) 按类型浏览全部案例，左侧原始数据、右侧最终结果，支持音频播放、人工审核与 ↑↓ 切换；类型页附官方体验入口。
+
+### 界面截图
+
+| 首页：按厂商 × 类型浏览 | 类型页：同类型全部案例与官方体验入口 |
+|---|---|
+| [<img src="docs/screenshots/viewer-home.png" width="430" alt="eg_captcha 在线验证码样本浏览器首页：19 家厂商、94 个厂商×类型、1021 组样本">](docs/screenshots/viewer-home.png) | [<img src="docs/screenshots/viewer-type.png" width="430" alt="eg_captcha 在线浏览器类型页：极验 GeeTest 滑动拼图 12 组案例与官方体验入口">](docs/screenshots/viewer-type.png) |
+
+| 案例详情：左侧原始验证码样本，右侧最终求解结果与答案 |
+|---|
+| [<img src="docs/screenshots/viewer-detail.png" width="880" alt="eg_captcha 在线浏览器案例详情页：小红书双缺口滑块的原始数据与求解结果对照、答案与人工审核">](docs/screenshots/viewer-detail.png) |
 
 ### 热门体验入口
 
