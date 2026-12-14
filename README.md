@@ -17,6 +17,8 @@
 
 **在线浏览验证码样本**：[eg-captcha-viewer.jimmysmileltl.workers.dev](https://eg-captcha-viewer.jimmysmileltl.workers.dev/) — 首页按类型聚合（94 个厂商×类型，含 7 个仅文档），类型页附官方体验入口；详情页左原始样本、右求解结果，支持音频播放、人工审核与 ↑↓ 切换案例。
 
+> **国内访问提示**：在线浏览器部署在 Cloudflare Workers（`*.workers.dev`），中国大陆部分网络可能无法直连或速度较慢；如打不开，可直接从 [docs/types.md](docs/types.md) 进入类型页，或在克隆本仓库后本地查看样本与文档。
+
 **English**：[English Overview](#english-overview) — A zero-code CAPTCHA knowledge base: 19 vendors, 94 vendor×type combinations, 1,021 real samples, method/cost tags and honest failure records.
 
 > ⭐ 如果这个库帮你省下收集验证码样本或技术选型的时间，点个 Star，让更多人找到它。
