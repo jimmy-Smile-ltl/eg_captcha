@@ -14,7 +14,7 @@ description: 查询与使用 eg_captcha 验证码知识库：按厂商/类型给
 - 求解器状态：`none` / `exists` / `weak` / `partial` / `browser`
 - 人工审查状态：`pending` / `not-applicable`（等待回填）
 
-当前快照（以仓库 README 为准）：19 家厂商、94 个厂商×类型组合、1021 个案例（571 个 `sample-only` + 388 个 `result-pending-review` + 62 个 `solved`）；已审查 837 组（通过 782 / 部分正确 17 / 未通过 38）、待审 127、不适用 57。
+当前快照（以仓库 README 为准）：19 家厂商、94 个厂商×类型组合、1021 个案例（571 个 `sample-only` + 388 个 `result-pending-review` + 62 个 `solved`）；已审查 866 组（通过 798 / 部分正确 17 / 未通过 51）、待审 98、不适用 57。
 
 ## 定位仓库
 

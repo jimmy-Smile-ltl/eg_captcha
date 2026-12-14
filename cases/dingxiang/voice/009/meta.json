@@ -24,10 +24,10 @@
     "notes": "零模型 DSP：能量 VAD + MFCC 平均模板 1-NN；源集留一 192/192 段级、24/24 样本级（真值为 ASR 转写）"
   },
   "review": {
-    "state": "pending",
-    "result": "",
-    "reviewed_at": "",
-    "notes": ""
+    "state": "pass",
+    "result": "correct",
+    "notes": "",
+    "reviewed_at": "2026-12-14T13:03:08.169Z"
   },
   "notes": "顶象语音验证 4 位数字；AUDIO(DSP) 求解器与 ASR 转写交叉一致（whisper 第二遍未输出数字（空），取第一遍 + 求解器一致）；等待人工审查；未在线提交，未人工听音复核",
   "method": "AUDIO",

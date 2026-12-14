@@ -5,7 +5,7 @@
 ![type pages](https://img.shields.io/badge/type_pages-87-9cf?style=flat-square)
 ![cases](https://img.shields.io/badge/cases-1021-blueviolet?style=flat-square)
 ![code](https://img.shields.io/badge/runnable_code-0-red?style=flat-square)
-![review](https://img.shields.io/badge/review-127_pending-orange?style=flat-square)
+![review](https://img.shields.io/badge/review-98_pending-orange?style=flat-square)
 ![license](https://img.shields.io/badge/license-CC_BY--NC--SA_4.0-lightgrey?style=flat-square)
 [![live viewer](https://img.shields.io/badge/live-viewer-5eead4?style=flat-square)](https://eg-captcha-viewer.jimmysmileltl.workers.dev/)
 
@@ -71,7 +71,7 @@
 | 厂商 | 19 家 |
 | 厂商×类型 | 94 个（87 个有案例 + 7 个仅文档） |
 | 案例 | 1021 组（571 个纯样本 `sample-only` + 388 个结果待审 `result-pending-review` + 62 个已解 `solved`） |
-| 人工审核 | 837 组已审（通过 782 / 部分正确 17 / 未通过 38）；待审 127 / 不适用 57 |
+| 人工审核 | 866 组已审（通过 798 / 部分正确 17 / 未通过 51）；待审 98 / 不适用 57 |
 | 类型页 | 87 篇（每个有案例的厂商×类型一篇） |
 | 厂商索引 | 19 篇（另有类型清单、方法论、体验入口，共 22 篇 docs） |
 | 类型级求解器 | 有 60 / 混合 2 / 无 18（含 7 个仅文档类型）/ 效果差 6 / 部分进展 6 / 需浏览器 2 |
@@ -279,7 +279,7 @@ eg_captcha/
 
 ### 准确率数字可信吗？
 
-文档里的准确率来自源记录，未经本库复核；人工审核结论单独记录在每个案例的 `meta.json` 的 `review` 字段。当前 127 个结果待人工审查、57 个案例无结果可审；`sample-only` 只代表有样本，不代表已解；`result-pending-review` 也不代表已通过。
+文档里的准确率来自源记录，未经本库复核；人工审核结论单独记录在每个案例的 `meta.json` 的 `review` 字段。当前 98 个结果待人工审查、57 个案例无结果可审；`sample-only` 只代表有样本，不代表已解；`result-pending-review` 也不代表已通过。
 
 ### 验证码样本可以商用吗？版权如何？
 

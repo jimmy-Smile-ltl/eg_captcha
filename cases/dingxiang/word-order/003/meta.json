@@ -26,10 +26,10 @@
     "notes": "本组与人工判读真值不一致：预测「水漫金山」，真值「依山傍水」；置信度 medium，cover=3，top1=2；未实机验证"
   },
   "review": {
-    "state": "pending",
-    "result": "",
-    "reviewed_at": "",
-    "notes": ""
+    "state": "fail",
+    "result": "incorrect",
+    "notes": "",
+    "reviewed_at": "2026-12-14T13:03:51.176Z"
   },
   "notes": "覆盖批次：样本中立收录；零 LLM 求解器已跑通 12 组（对照人工判读真值 7/12）；旧 LLM 标注已被求解器标注替换；结果待审",
   "method": "CV+OCR",

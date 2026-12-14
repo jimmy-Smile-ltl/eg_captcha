@@ -27,10 +27,10 @@
     "notes": "定位 7 个字框；OCR+词库命中「应用文」（3 字 word3）[high]；score 1.755 / total 1.006 / margin 0.540；cover 3 / top1 3；未实机验证；待人工审查"
   },
   "review": {
-    "state": "pending",
-    "result": "",
+    "state": "pass",
+    "result": "correct",
     "notes": "",
-    "reviewed_at": ""
+    "reviewed_at": "2026-12-14T13:02:08.854Z"
   },
   "notes": "覆盖批次：样本中立收录；零 LLM 求解器按图给候选或拒答（读字证据不足时不发答案）；三字词与四字成语统一处理；结果待审，不代表线上通过率",
   "method": "DET+OCR+CV",
