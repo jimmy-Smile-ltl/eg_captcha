@@ -289,7 +289,7 @@ note: 缺口左上角坐标 (178, 96)，图为 320x160
 - [ ] 文档无可执行代码/命令
 - [ ] 图片相对路径全部存在
 - [ ] README 计数与目录实际一致
-- [ ] 全库体积 ≤450MB（当前约 443MB）
+- [ ] 全库体积控制在 450 MiB 以内（当前约 472 MiB，已超出；新增素材时优先压缩或清理重复媒体）
 
 ## 九、外部项目并入流程
 
@@ -299,7 +299,7 @@ note: 缺口左上角坐标 (178, 96)，图为 320x160
 2. **案例落地**：`cases/<vendor>/<type>/<NNN>/` + `meta.json` + 媒体；有结果时放 `answer.txt` / `result.json` / `annotated.png`；`sample-only` 只放 meta+媒体，不伪造答案。
 3. **类型页**：写 `cases/<vendor>/<type>/README.md` 八节；A/B/C 分档；4–8 张图；统计从 `meta.json` 现算；准确率标「源记录」；失败写「现象 → 根因 → 证据 → 结论」；伪代码只 `text`。
 4. **厂商索引**：`docs/<vendor>.md` 保持 8 列类型表（第 4 列纯数字；documented-only 行写 0 且第 8 列纯文本）；第 8 列链到类型页；补代表样本、厂商级结论、来源。
-5. **全局索引**：`docs/types.md` 厂商覆盖链到类型页；新厂商补 README 厂商总览、`docs/demos.md`、NOTICE 来源、本文厂商 slug 表；重算 README 的厂商/类型/案例/审查计数。
+5. **全局索引**：`docs/types.md` 厂商覆盖链到类型页；新厂商补 README 厂商总览、`docs/demos.md`、NOTICE 来源、本文厂商 slug 表；重算 README 的厂商/类型/案例/审查计数；在 `CHANGELOG.md` 追加一条变更记录（README 的「更新日志」只保留最近几条摘要）。
 6. **skill**：更新 `skill/eg-captcha/references/repo-map.md` 的厂商表、类型页路径与快照统计；`SKILL.md` 路由保持「厂商索引 → 类型页 → meta.json」。
 7. **校验**：仓库外脚本检查 README 覆盖、链接/图片、8 列表格、代码围栏；用 meta 重算样本数与审查统计。
 8. **viewer**：在 viewer 仓库重新构建（命令与数据路径解析见该仓库 README），确认厂商数 / 厂商×类型数 / 案例数符合预期（当前 19 / 94 / 1021，其中 7 个 documented-only），并打开类型页与案例页检查布局。
