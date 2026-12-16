@@ -109,5 +109,6 @@
 - 厂商索引：[docs/tianai.md](../../../docs/tianai.md)
 - 全量类型：[docs/types.md](../../../docs/types.md) · 方法论：[docs/00-methodology.md](../../../docs/00-methodology.md)
 - 同厂商对照：[jigsaw](../jigsaw/)（2×2 交换）、[slide-restore](../slide-restore/)（错位条带还原）
+- 外部参考：[FuckCaptcha · Slider CAPTCHA](https://github.com/vsmutok/FuckCaptcha/blob/main/docs/captchas/slider.md)（英文社区指南：识别信号、难度评级、工具生态；CC0 1.0）
 - 案例：[001](001/) – [012](012/)（v1 含 `bg` / `aux` / `restored` / `solved`；v2 另含 `mark`，007–009 含 `trajectory`）
 - 来源：<https://captcha.tianai.cloud/>；样本版权归天爱所有，仅用于研究与教学。

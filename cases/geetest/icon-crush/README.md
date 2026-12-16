@@ -112,5 +112,6 @@ for (a, b) in combinations(cells, 2):      # C(9,2) = 36
 - 厂商索引：[docs/geetest.md](../../../docs/geetest.md)
 - 全量类型：[docs/types.md](../../../docs/types.md) · 方法论：[docs/00-methodology.md](../../../docs/00-methodology.md)
 - 同厂商对照：[slide](../slide/)（滑动拼图）、[icon-click](../icon-click/)（图标点选）、[gobang](../gobang/)（五子棋）
+- 外部参考：[FuckCaptcha · 极验 GeeTest](https://github.com/vsmutok/FuckCaptcha/blob/main/docs/captchas/geetest.md)（英文社区指南：识别信号、难度评级、工具生态；CC0 1.0）
 - 案例：[001](001/) – [012](012/)（每组含 `meta.json` / `answer.txt` / `result.json` / `bg.png` / `annotated.png`）
 - 来源：<https://www.geetest.com/en/adaptive-captcha-demo>；样本采集于 2026-07-23，版权归极验所有，仅用于研究与教学。

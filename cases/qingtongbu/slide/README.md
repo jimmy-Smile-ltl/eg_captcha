@@ -130,5 +130,6 @@ if not consensus or best.score < threshold:
 - 全量类型：[docs/types.md](../../../docs/types.md) · 方法论：[docs/00-methodology.md](../../../docs/00-methodology.md)
 - 同厂商对照：[text-click](../text-click/)（文字点选）、[icon-click](../icon-click/)（图标点选）、[rotate](../rotate/)（旋转补图）
 - 跨厂商对照：[极验 slide](../../geetest/slide/)、[银联 slide](../../cup/slide/)
+- 外部参考：[FuckCaptcha · Slider CAPTCHA](https://github.com/vsmutok/FuckCaptcha/blob/main/docs/captchas/slider.md)（英文社区指南：识别信号、难度评级、工具生态；CC0 1.0）
 - 案例：[001](001/) – [012](012/)（每组含 `meta.json`、`bg.jpg`、`aux-01.png`、`solved.png`、`answer.txt`、`result.json`）
 - 来源：<http://www.qingtongbu.com/#experience>；样本版权归企讯通所有，仅用于研究与教学。

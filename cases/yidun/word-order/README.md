@@ -124,6 +124,7 @@ click(order_of(best.idiom, best.assign))               # 按成语语序点击
 
 - 厂商索引：[docs/yidun.md](../../../docs/yidun.md)
 - 全量类型：[docs/types.md](../../../docs/types.md) · 方法论：[docs/00-methodology.md](../../../docs/00-methodology.md)
+- 外部参考：[FuckCaptcha · 网易易盾](https://github.com/vsmutok/FuckCaptcha/blob/main/docs/captchas/yidun.md)（英文社区指南：识别信号、难度评级、工具生态；CC0 1.0）
 - 案例：[001](001/) – [012](012/)（每组含 `meta.json`；有结果的含 `answer.txt` / `result.json` / `annotated.png`）
 - 同源对照：`yidun/text-click`（标准文字点选）、`yidun/word-group`（语序选词）
 - 来源：<https://dun.163.com/trial>；样本版权归网易易盾所有，仅用于研究与教学。

@@ -58,6 +58,7 @@
 - **难点**：`grid-split` 的切缝会切断目标，模型需要理解相邻块的连续性；本批实际是 4×4=16 格，不能按「九宫格」三个字硬编码 9 格。`grid-independent` 则有相似物体与无关格子的干扰。
 - **已暴露的弱点**：动态换图后，被替换的旧选中格可能变成非目标，当前 harness 复判了新图但没有可靠取消旧选中，仍是失败来源；2026 demo 还出现风格化/描边网格，固定类别检测器（外部 YOLO）在 30 次挑战中 0 收口。音频边缘标点会带入转写（002/009 的 `...`、005 的尾逗号）；本库未对句尾静音做核验，省略号按 ASR 原文保留。
 - **证据边界**：`audio` 的 `evidence` 均为 `unverified`，人工审查只核对转写文本，不等同线上提交；grid 类型无逐题结果，源记录不可重算。2026-11-25 的线上复核是 samples 侧记录，不是本库案例的逐题审查；`grid-split` 的 4×4 本轮线上未跑。
+- **识别信号与版本（借鉴 [FuckCaptcha · Google reCAPTCHA](https://github.com/vsmutok/FuckCaptcha/blob/main/docs/captchas/recaptcha.md)，英文，CC0 1.0）**：脚本 `google.com/recaptcha/api.js`（Enterprise 为 `enterprise.js`）；容器 `div.g-recaptcha` + `data-sitekey`；隐藏 `textarea` 名 `g-recaptcha-response`；iframe 路径 `/recaptcha/api2/anchor` 与 `/recaptcha/api2/bframe`；无感 v2 由按钮触发 `grecaptcha.execute`。FuckCaptcha 按 v2 复选框 ★★★ / v2 无感、v3 ★★★★ / Enterprise ★★★★★ 分档，记录 token 一次性、约 120 秒过期、v3 以 0.0–1.0 评分并绑定 `action`；v2 变体含 3×3 静态格、3×3 动态消逝格、4×4 网格与音频题。
 
 ## 五、统计口径
 

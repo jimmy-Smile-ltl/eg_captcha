@@ -63,3 +63,7 @@
 ## 八、免责声明
 
 本库是验证码形态与求解思路的研究性档案，不是工具，不提供可直接运行的求解器，不提供密钥、参数或接口构造细节。样本仅用于研究、评论与教学展示。使用者应自行遵守当地法律及目标站点的服务条款；因使用本库内容产生的任何后果由使用者自行承担。
+
+## 九、外部参考与致谢
+
+部分重合厂商的索引与类型页在「识别信号」「外部参考」中借鉴了英文社区项目 [FuckCaptcha](https://github.com/vsmutok/FuckCaptcha)（vsmutok/FuckCaptcha，CC0 1.0 公有领域贡献）的公开文档，仅整理事实性识别线索（脚本、容器、域名、Cookie 等特征）、版本分档与难度评级，不复制其样本、图片或工具列表；本库的样本、题目、结果与审查数据均来自自身采集与审查。重合厂商：Amazon AWS WAF、DataDome、GeeTest、hCaptcha、HUMAN Security、MTCaptcha、Google reCAPTCHA、数美、腾讯云验证码、网易易盾；另有通用 Slider / Text / Audio 指南链接（对应其它厂商的 slide/rotate/angle、text、voice 类型页）与 B站 GeeTest 变体页的 GeeTest 指南链接。

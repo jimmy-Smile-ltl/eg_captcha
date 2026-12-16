@@ -134,4 +134,5 @@
 - 代表案例：[001](001/)、[005](005/)、[009](009/)、[013](013/)
 - 同交互族： [极验 slide](../../geetest/slide/README.md)、[腾讯 slide](../../tencent/slide/README.md)、[天爱 curve](../../tianai/curve/README.md)（可见参考曲线，机制不同）
 - 整理规则与案例契约：[CONTRIBUTING.md](../../../CONTRIBUTING.md)
+- 外部参考：[FuckCaptcha · Slider CAPTCHA](https://github.com/vsmutok/FuckCaptcha/blob/main/docs/captchas/slider.md)（英文社区指南：识别信号、难度评级、工具生态；CC0 1.0）
 - 来源：`redcaptcha/sets/set_01`–`set_14`，采集于 2026-12-11；公开入口 <https://www.rednote.com/zh>

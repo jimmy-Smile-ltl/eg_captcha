@@ -90,5 +90,6 @@
 - 厂商索引：[docs/datadome.md](../../../docs/datadome.md)
 - 全量类型：[docs/types.md](../../../docs/types.md) · 方法论：[docs/00-methodology.md](../../../docs/00-methodology.md)
 - 同厂商对照：[slide](../slide/)（滑动验证，实际为 noPuzzle）
+- 外部参考：[FuckCaptcha · DataDome](https://github.com/vsmutok/FuckCaptcha/blob/main/docs/captchas/datadome.md) · [Audio CAPTCHAs](https://github.com/vsmutok/FuckCaptcha/blob/main/docs/captchas/audio.md)（英文社区指南：识别信号、难度评级、工具生态；CC0 1.0）
 - 案例：[001](001/) – [012](012/)（每组含 `meta.json` + `audio.wav`）
 - 来源：<https://www.klook.com/>；样本版权归 DataDome 所有，仅用于研究与教学。

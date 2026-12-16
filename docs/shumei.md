@@ -58,6 +58,7 @@
 - **滑动拼图卡在行为层**：CV 能找到缺口（001 `gap_x=329`、005 `gap_x=319`），服务端轨迹 ML 拒绝模拟轨迹，图像答案没有独立价值。
 - **空间推理样本少、证据薄**：CV 规则只记录 2/2，10 组标注齐但无逐组结果；「最小」依赖投影面积，遮挡与透视是主要风险。
 - **证据边界**：只有 `icon-click` 有 14 组 `answer.txt` / `result.json` 与 `evidence=offline-verified`；`word-order` 新增 10 组答案/结果但为 `unverified`；其余三类没有答案/结果文件，准确率只能标「源记录」。
+- **识别信号（借鉴 [FuckCaptcha · Shumei Captcha](https://github.com/vsmutok/FuckCaptcha/blob/main/docs/captchas/shumei.md)，英文，CC0 1.0）**：请求域名 `captcha.fengkongcloud.cn`；参数 `organization` / `appId` / `model` / `rversion` / `sdkver`；容器类 `smCaptcha` / `sm-button` / `sm-slider`；题面文案「请完成安全验证」。FuckCaptcha 还列出 rotate（旋转）与 word（输入字符）变体，本库尚未收录；难度 ★★★☆☆。挑战绑定 `rid`，答案一次性、快速过期，失败后同一 `rid` 不复用。
 
 ## 六、来源与版权
 

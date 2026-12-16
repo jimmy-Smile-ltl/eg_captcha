@@ -111,5 +111,6 @@ upright = rotate(image, 360 - angle)     # PIL 逆时针回正
 - 全量类型：[docs/types.md](../../../docs/types.md) · 方法论：[docs/00-methodology.md](../../../docs/00-methodology.md)
 - 同厂商对照：[rotate](../rotate/)（旋转补图，无求解器）、[slide](../slide/)（拼图缺口）
 - 跨厂商对照：[天爱 angle](../../tianai/angle/)、[百度 rotate](../../baidu/rotate/)
+- 外部参考：[FuckCaptcha · Slider CAPTCHA](https://github.com/vsmutok/FuckCaptcha/blob/main/docs/captchas/slider.md)（英文社区指南：识别信号、难度评级、工具生态；CC0 1.0）
 - 案例：[001](001/) – [012](012/)（每组含 `meta.json`、`bg.jpg`、`solved.png`、`process-01-compare-methods.jpg`、`answer.txt`、`result.json`）
 - 来源：<http://www.qingtongbu.com/#experience>；样本版权归企讯通所有，仅用于研究与教学。

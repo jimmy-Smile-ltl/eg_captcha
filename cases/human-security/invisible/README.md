@@ -82,5 +82,6 @@
 - 厂商索引：[docs/human-security.md](../../../docs/human-security.md)
 - 全量类型：[docs/types.md](../../../docs/types.md) · 方法论：[docs/00-methodology.md](../../../docs/00-methodology.md)
 - 同厂商对照：[press-hold](../press-hold/)（按压）、[accessible-email](../accessible-email/)（无障碍邮件码）
+- 外部参考：[FuckCaptcha · HUMAN (PerimeterX)](https://github.com/vsmutok/FuckCaptcha/blob/main/docs/captchas/human.md)（英文社区指南：识别信号、难度评级、工具生态；CC0 1.0）
 - 案例：[001](001/) – [002](002/)（001 含 `bg` + `aux`，002 只有 `bg`）
 - 来源：<https://www.walmart.com/blocked>；样本版权归 HUMAN Security / Walmart 所有，仅用于研究与教学。

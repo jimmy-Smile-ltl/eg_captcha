@@ -119,5 +119,6 @@ click(order_by_prompt(answer))
 - 厂商索引：[docs/yidun.md](../../../docs/yidun.md)
 - 全量类型：[docs/types.md](../../../docs/types.md) · 方法论：[docs/00-methodology.md](../../../docs/00-methodology.md)
 - 同厂商对照：[text-click-enhanced](../text-click-enhanced/)（重叠双字）、[word-order](../word-order/)（语序点选）、[icon-click](../icon-click/)（图标点选）
+- 外部参考：[FuckCaptcha · 网易易盾](https://github.com/vsmutok/FuckCaptcha/blob/main/docs/captchas/yidun.md)（英文社区指南：识别信号、难度评级、工具生态；CC0 1.0）
 - 案例：[001](001/) – [006](006/)、[013](013/) – [018](018/)（每组含 `meta.json` / `bg.jpg` / `annotated.png` / `process-01-compare.png`）
 - 来源：<https://dun.163.com/trial>；样本版权归网易易盾所有，仅用于研究与教学。

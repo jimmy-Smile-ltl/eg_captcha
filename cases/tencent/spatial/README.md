@@ -136,6 +136,7 @@ elif q.对应大小写: 源 = 颜色=q.颜色 的大写;  答案 = 画面里对�
 - 全量类型：[docs/types.md](../../../docs/types.md) · 方法论：[docs/00-methodology.md](../../../docs/00-methodology.md)
 - 同厂商对照：[slide](../slide/)（滑动拼图）、[text-click](../text-click/)（文字点选）、[icon-click](../icon-click/)（图标点选）
 - 同类对照：[易盾 spatial](../../yidun/spatial/)（零 LLM 本地 CV，带过程图）、[数美 spatial](../../shumei/spatial/)、[顶象 spatial](../../dingxiang/spatial/)、[凯格 spatial](../../kgcaptcha/spatial/)
+- 外部参考：[FuckCaptcha · 腾讯云验证码](https://github.com/vsmutok/FuckCaptcha/blob/main/docs/captchas/tencent.md)（英文社区指南：识别信号、难度评级、工具生态；CC0 1.0）
 - 案例：[001](001/) – [012](012/)（每组 `bg.png` + `solve.png` + `answer.txt` + `result.json` + `meta.json`）；来源：<https://cloud.tencent.com/product/captcha>；样本版权归腾讯云所有。
 
 > 统计截至 2026-12-13，以案例 `meta.json` 为准。

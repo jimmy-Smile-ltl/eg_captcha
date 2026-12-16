@@ -22,7 +22,7 @@
 | `spatial` | 空间推理 | classic | 12 | CV | 有求解器（exists）· 高（总表 12/12 / 类型表 —） | 12 通过 | 6 族指令；受光比平面/立体判别 + 字形匹配；无 LLM。[类型页](../cases/dingxiang/spatial/README.md) |
 | `rotate` | 旋转验证 | classic | 12 | NONE(CV+VLM) | 无求解器（none）· 未知 | 12 通过（无求解器） | 圆形补片旋入黑洞；建议 CV 角度估计 + VLM 兜底。[类型页](../cases/dingxiang/rotate/README.md) |
 | `voice` | 语音验证 | classic | 12 | AUDIO | 有求解器（exists）· 高（离线 12/12，ASR 交叉） | 12 通过 | 两遍朗读同一组 4 位数字；能量 VAD + MFCC 平均模板 1-NN；零模型；2026-12-14 人工听音复核 12/12 通过。[类型页](../cases/dingxiang/voice/README.md) |
-| `word-order` | 语序点选 | classic | 12 | CV+OCR | 有求解器（exists）· 中（源记录：离线 7/12，对照人工判读真值） | 4 通过 / 8 未通过 | 4 个毛笔字排成语语序；零 LLM：切字 48/48 + 8 变体×25 角度多模型投票 + 29,502 条成语库 24 排列打分；空心描边字不可读。[类型页](../cases/dingxiang/word-order/README.md) |
+| `word-order` | 语序点选 | classic | 12 | CV+OCR | 有求解器（exists）· 中（源记录：离线 7/12，对照人工判读真值） | 4 通过 / 8 未通过 | 4 个毛笔字排成语语序；零 LLM：切字 48/48 + 8 变体×25 角度多模型投票 + 29,502 条成语库 24 排列打分；空心描边字不可读（2026-12-14 围合填充重试无效）。[类型页](../cases/dingxiang/word-order/README.md) |
 
 > 方法标签：`CV`=传统视觉；`DET`=目标检测；`OCR`=文字识别；`VLM`=多模态 LLM；`AUDIO`=音频 DSP/模板；`ASR`=语音识别；`NONE`=无求解器（括号内为建议路线）。准确率一律为**源记录**，不代表本库已复核；审查统计按案例 `meta.review` 现算（截至 2026-12-14，以案例 meta 为准）。
 >

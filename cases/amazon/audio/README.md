@@ -135,5 +135,6 @@ agreement = high if models_agree(words) else medium
 - 厂商索引：[docs/amazon.md](../../../docs/amazon.md)
 - 全量类型：[docs/types.md](../../../docs/types.md) · 方法论：[docs/00-methodology.md](../../../docs/00-methodology.md)
 - 同厂商对照：[grid](../grid/)（九宫格多选，VLM）
+- 外部参考：[FuckCaptcha · Amazon WAF](https://github.com/vsmutok/FuckCaptcha/blob/main/docs/captchas/aws.md) · [Audio CAPTCHAs](https://github.com/vsmutok/FuckCaptcha/blob/main/docs/captchas/audio.md)（英文社区指南：识别信号、难度评级、工具生态；CC0 1.0）
 - 案例：[001](001/) – [012](012/)（每组含 `meta.json` / `audio.aac` / `answer.txt` / `result.json`；001 另有 `bg.png`）
 - 来源：wuxuwang 公开音频题页 <https://www.wuxuwang.com/yljg>；样本版权归 Amazon 所有，仅用于研究与教学。

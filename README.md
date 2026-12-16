@@ -1,4 +1,8 @@
+![eg_captcha — 验证码知识库与真实验证码样本档案](docs/screenshots/banner.webp)
+
 # eg_captcha — 验证码知识库与真实验证码样本档案
+
+**语言 / Language**：**简体中文** · [English](README.en.md)
 
 ![vendors](https://img.shields.io/badge/vendors-19-brightgreen?style=flat-square)
 ![vendor types](https://img.shields.io/badge/vendor_types-94-blue?style=flat-square)
@@ -19,7 +23,7 @@
 
 > **国内访问提示**：在线浏览器部署在 Cloudflare Workers（`*.workers.dev`），中国大陆部分网络可能无法直连或速度较慢；如打不开，可直接从 [docs/types.md](docs/types.md) 进入类型页，或在克隆本仓库后本地查看样本与文档。
 
-**English**：[English Overview](#english-overview) — A zero-code CAPTCHA knowledge base: 19 vendors, 94 vendor×type combinations, 1,021 real samples, method/cost tags and honest failure records.
+**English**：[README.en.md](README.en.md) — A zero-code CAPTCHA knowledge base: 19 vendors, 94 vendor×type combinations, 1,021 real samples, method/cost tags and honest failure records.
 
 > ⭐ 如果这个库帮你省下收集验证码样本或技术选型的时间，点个 Star，让更多人找到它。
 
@@ -173,7 +177,7 @@ eg_captcha/
 ├── NOTICE.md                  # 来源、版权与免责声明
 ├── LICENSE                    # CC BY-NC-SA 4.0
 ├── docs/
-│   ├── screenshots/           # README 界面截图（在线浏览器运行截图）
+│   ├── screenshots/           # README 横幅（banner*.webp）与在线浏览器界面截图
 │   ├── <vendor>.md            # 厂商索引（19 篇）：类型总表、代表样本、厂商级结论
 │   ├── types.md               # 全量类型清单：按交互族分组，链接到 87 个类型页
 │   ├── demos.md               # 官方 / 第三方体验入口
@@ -263,6 +267,8 @@ eg_captcha/
 
 **eg_captcha** is a zero-executable-code **CAPTCHA knowledge base and real-sample archive**. It covers 19 CAPTCHA vendors (GeeTest, NetEase Yidun, Tencent Captcha, Shumei, Dingxiang, Tianai, UnionPay, Qingtongbu, KgCaptcha, Meituan Yoda, Amazon AWS WAF, Google reCAPTCHA, hCaptcha, HUMAN Security, DataDome, MTCaptcha, Baidu, Bilibili, Xiaohongshu/Rednote), 94 vendor×type combinations and 1,021 real samples across slider, click, grid, rotate, audio and behavioral CAPTCHAs. Every type page documents the challenge prompt, sample images, solving approach (CV / DET / OCR / VLM / ASR / PROTO / ACT), cost notes, solver status, manual review results and failure modes — without solver code, SDKs, tokens or credentials. Browse samples in the [online viewer](https://eg-captcha-viewer.jimmysmileltl.workers.dev/) or query the repository with the bundled Claude Code skill.
 
+Full English README: [README.en.md](README.en.md)（完整英文版，含目录、厂商总览、方法成本、FAQ 与延伸阅读）。
+
 ## 常见问题
 
 ### eg_captcha 是什么？能直接帮我过验证码吗？
@@ -287,7 +293,7 @@ eg_captcha/
 
 ### 和 CAPTCHA solver / 模型仓库有什么区别？
 
-其他仓库多半直接给求解器或模型；这里给可读的知识索引：样本、方法、成本、失败原因，连“没解出来”也归档，适合选型、教学和团队分享。
+其他仓库多半直接给求解器或模型；这里给可读的知识索引：样本、方法、成本、失败原因，连“没解出来”也归档，适合选型、教学和团队分享。英文社区项目 [FuckCaptcha](https://github.com/vsmutok/FuckCaptcha) 侧重识别信号、难度评级与工具生态，与本库互补；重合厂商的索引与类型页已附外部参考。
 
 ### 怎么贡献新厂商或新类型？
 
@@ -295,8 +301,11 @@ eg_captcha/
 
 ## 更新日志
 
-完整历史（71 条，2026-11 至今）见 [CHANGELOG.md](CHANGELOG.md)。
+完整历史（76 条，2026-11 至今）见 [CHANGELOG.md](CHANGELOG.md)。
 
+- **2026-12-16**：README 顶部新增中英文横幅图（`docs/screenshots/banner.webp` / `banner-en.webp`）：深色渐变 + 真实验证码样本拼贴，标注 19 家厂商 / 94 厂商×类型 / 87 类型页 / 1021 组样本 / 0 可执行代码。
+- **2026-12-16**：新增英文版 README [README.en.md](README.en.md)，与中文 README 同步；两份 README 顶部支持语言切换（简体中文 / English）。
+- **2026-12-16**：参考英文社区项目 FuckCaptcha 为重合类型补外部参考：10 家重合厂商索引加「识别信号」（脚本/容器/域名/Cookie 线索、版本分档与 token 生命周期），55 个类型页第八节加指南链接（37 个重合厂商类型页 + 16 个通用 Slider/Text/Audio 类型页 + 2 个 B站极验变体页），docs/types.md、docs/bilibili.md、README 与 NOTICE 同步说明。
 - **2026-12-14**：凯格语序点选 `kgcaptcha/word-order` 全量 24 组统一重跑，去噪增强后 5 组答案经用户确认正确（22/24 出答案）。详见[类型页](cases/kgcaptcha/word-order/README.md)。
 - **2026-12-13**：新增小红书双缺口滑块 `xiaohongshu/slide` 14 组（`solved`）；腾讯空间推理、顶象语序点选、顶象语音、凯格语序点选升级为零 LLM 本地求解器。
 - **2026-12-05**：网易易盾空间推理 `yidun/spatial` 改为零 LLM 本地 CV 求解器，12/12 离线全对。
@@ -323,7 +332,9 @@ eg_captcha/
 | [docs/types.md](docs/types.md) | 全量类型清单（按交互族，厂商名直达类型页） |
 | [docs/00-methodology.md](docs/00-methodology.md) | 方法标签、成本、证据等级、失败档案 |
 | [docs/demos.md](docs/demos.md) | 全部官方 / 第三方体验入口 |
-| [CHANGELOG.md](CHANGELOG.md) | 完整更新历史（71 条） |
+| [README.en.md](README.en.md) | English README（与中文版同步，顶部可切换语言） |
+| [FuckCaptcha](https://github.com/vsmutok/FuckCaptcha) | 英文社区验证码类型指南（CC0 1.0）：40+ 类型的识别信号、难度评级与开源/商业工具生态；与本库互补，重合厂商的索引与类型页已附外部参考 |
+| [CHANGELOG.md](CHANGELOG.md) | 完整更新历史（76 条） |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | 目录 / 命名 / 案例契约 / 文档规则 |
 | [NOTICE.md](NOTICE.md) | 来源、版权、免责、删除渠道 |
 | [skill/eg-captcha/SKILL.md](skill/eg-captcha/SKILL.md) | Claude Code skill |

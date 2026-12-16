@@ -58,3 +58,5 @@ B站登录页接入极验 GeeTest。本库按「极验代际 + 站点渲染」�
 ## 六、来源与版权
 
 来源：<https://passport.bilibili.com/login>（B站登录入口，极验 GeeTest v3/v4）。文字点选采集于 2026-07-03，图标点选采集于 2026-11-21；样本版权归哔哩哔哩/极验所有，仅用于研究与教学展示。统计截至 2026-11-21，以案例 `meta.json` 为准。
+
+- **外部参考（GeeTest）**：B站两类是极验 GeeTest v3/v4 的站点变体；通用识别信号（v3 `gt` / `challenge`，v4 `gcaptcha4.js` + `captcha_id` / `lot_number` / `payload` / `w` 与 PoW）见 [FuckCaptcha · GeeTest](https://github.com/vsmutok/FuckCaptcha/blob/main/docs/captchas/geetest.md)（英文，CC0 1.0）；站点定制渲染差异以本库两类页面为准。

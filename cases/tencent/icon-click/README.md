@@ -107,6 +107,7 @@ for ref in refs:
 - 厂商索引：[docs/tencent.md](../../../docs/tencent.md)
 - 全量类型：[docs/types.md](../../../docs/types.md) · 方法论：[docs/00-methodology.md](../../../docs/00-methodology.md)
 - 同厂商对照：[slide](../slide/)（滑动拼图）、[text-click](../text-click/)（文字点选）、[spatial](../spatial/)（空间推理）
+- 外部参考：[FuckCaptcha · 腾讯云验证码](https://github.com/vsmutok/FuckCaptcha/blob/main/docs/captchas/tencent.md)（英文社区指南：识别信号、难度评级、工具生态；CC0 1.0）
 - 案例：[001](001/) – [012](012/)（每组含 `meta.json` + `bg.png` / `aux-01.png` / `annotated.png`；001–010 另有 `process-02-compare.png`，011/012 只有 `process-01-split.png`）
 - 来源：<https://cloud.tencent.com/product/captcha>；样本版权归腾讯云所有，仅用于研究与教学。
 

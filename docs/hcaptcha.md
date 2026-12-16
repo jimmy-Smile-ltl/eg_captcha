@@ -51,6 +51,7 @@
 - **形态差异大**：同一 prompt 族下的图像分布也不同；整页图与交互卡片的坐标体系不同，读题必须用带指令的卡片。
 - **难点**：开放语义、目标数可变、时序题（移动动物）、拖拽动作未记录；这四类问题都不是单一 CV 模型能覆盖的。
 - **证据状态**：22 个题面族只有 12–12–12 组样本，不代表完整题面空间；不要用样本数推断成功率。
+- **识别信号（借鉴 [FuckCaptcha · hCaptcha](https://github.com/vsmutok/FuckCaptcha/blob/main/docs/captchas/hcaptcha.md)，英文，CC0 1.0）**：容器 `<div class="h-captcha" data-sitekey="...">`、脚本 `https://js.hcaptcha.com/1/api.js`、iframe 来自 `hcaptcha.com` / `newassets.hcaptcha.com`、隐藏字段 `h-captcha-response`、页脚「Protected by hCaptcha」，默认是「I am human」复选框。FuckCaptcha 另列 checkbox/被动、audio（无障碍备选）与 Enterprise 评分模式，本库目前只收 area-select / binary / drag-drop；难度 ★★★☆☆。验证通过后 token 写入 `h-captcha-response`，一次性且快速过期，需同一会话提交。
 
 ## 六、审查与证据
 

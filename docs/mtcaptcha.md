@@ -45,6 +45,7 @@
 - **有源结果但未复核**：12 组 `review=pending`，本库没有逐组答案或 `result.json`；26/26 只能标「源记录（开发集）」。
 - **难点**：背景纹理、字符遮挡、字符集/长度规则未记录、音频与图像字符是否一致未记录；不能把 26/26 当泛化或线上通过率。
 - **后续优先**：独立批次验证与逐组人工复核；在此之前保持 `unverified`。
+- **识别信号（借鉴 [FuckCaptcha · MTCaptcha](https://github.com/vsmutok/FuckCaptcha/blob/main/docs/captchas/mtcaptcha.md)，英文，CC0 1.0）**：脚本 `service.mtcaptcha.com/mtcv1/client/mtcaptcha.min.js`（或 `service2.mtcaptcha.com/.../mtcaptcha2.min.js`）；全局 `mtcaptchaConfig`（含 `sitekey`）；容器 `<div class="mtcaptcha"></div>`；隐藏输入 `mtcaptcha-verifiedtoken`；JS API `mtcaptcha.getVerifiedToken()`。FuckCaptcha 另列 checkbox、image-grid 与 invisible 模式（本库未收录），难度 ★★☆☆☆；token 仅数分钟有效且只能校验一次（防重放）。
 
 ## 六、审查与证据
 

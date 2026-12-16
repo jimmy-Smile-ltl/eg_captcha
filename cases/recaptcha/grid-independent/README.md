@@ -119,5 +119,6 @@
 - 厂商索引：[docs/recaptcha.md](../../../docs/recaptcha.md)
 - 全量类型：[docs/types.md](../../../docs/types.md) · 方法论：[docs/00-methodology.md](../../../docs/00-methodology.md)
 - 同厂商对照：[grid-split](../grid-split/)（整图切分 4×4）、[audio](../audio/)（音频听写）
+- 外部参考：[FuckCaptcha · Google reCAPTCHA](https://github.com/vsmutok/FuckCaptcha/blob/main/docs/captchas/recaptcha.md)（英文社区指南：识别信号、难度评级、工具生态；CC0 1.0）
 - 案例：[001](001/) – [012](012/)（每组含 `meta.json` / `bg.jpg` / `solved.png`）
 - 来源：Google reCAPTCHA `/sorry` 公开页，采集于 2026-11-01；样本版权归 Google 所有，仅用于研究与教学。

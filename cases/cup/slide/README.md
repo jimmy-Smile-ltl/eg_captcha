@@ -124,5 +124,6 @@ gap = (best.x, best.y)
 - 全量类型：[docs/types.md](../../../docs/types.md) · 方法论：[docs/00-methodology.md](../../../docs/00-methodology.md)
 - 同厂商对照：[click](../click/)（文字点选，无求解器）、[rotate](../rotate/)（旋转，效果差）、[scene-click](../scene-click/)（场景语义点选）
 - 跨厂商对照：[极验 slide](../../geetest/slide/)、[企讯通 slide](../../qingtongbu/slide/)
+- 外部参考：[FuckCaptcha · Slider CAPTCHA](https://github.com/vsmutok/FuckCaptcha/blob/main/docs/captchas/slider.md)（英文社区指南：识别信号、难度评级、工具生态；CC0 1.0）
 - 案例：[001](001/) – [012](012/)（每组含 `meta.json`、`bg.png`、`aux-01.png`、`solved.png`）
 - 来源：<https://captcha.cup.com.cn/>；样本版权归中国银联所有，仅用于研究与教学。

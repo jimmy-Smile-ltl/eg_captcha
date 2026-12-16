@@ -53,6 +53,7 @@
 - **样本用途**：48 组中两个棋盘类型占 24 组，主要验证枚举；slide 12 组验证梯度匹配；icon-click 12 组用于暴露 CV 边界，不能当作稳定求解器。
 - **方法成本**：四类都可纯 CPU 离线跑，无 LLM 调用；成本最低的是两个棋盘枚举，最高的是 icon-click（候选多、需人工复核）。
 - **未覆盖**：接口调用、轨迹生成、提交链路都不在本库；不要据离线答案推断线上成功率。
+- **识别信号（借鉴 [FuckCaptcha · GeeTest](https://github.com/vsmutok/FuckCaptcha/blob/main/docs/captchas/geetest.md)，英文，CC0 1.0）**：v3 请求 `api.geetest.com` / `static.geetest.com`，带 `gt` + `challenge`；v4 加载 `gcaptcha4.js`，带 `captcha_id` / `lot_number` / `payload` 与加密参数 `w`，并含 PoW 步骤。FuckCaptcha 评级 v3 ★★★☆☆、v4 ★★★★☆；本库样本为 v4 自适应 demo，B站变体另见 bilibili.md；指南另记 v3/v4 的 token 均一次性、很快过期。
 
 ## 五、相关索引
 

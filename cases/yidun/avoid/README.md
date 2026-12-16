@@ -121,5 +121,6 @@ answer = path                                 # 路径点序列
 - 厂商索引：[docs/yidun.md](../../../docs/yidun.md)
 - 全量类型：[docs/types.md](../../../docs/types.md) · 方法论：[docs/00-methodology.md](../../../docs/00-methodology.md)
 - 同厂商对照：[icon-click](../icon-click/)（图标点选）、[word-order](../word-order/)（语序点选）、[jigsaw](../jigsaw/)（缺口滑块）
+- 外部参考：[FuckCaptcha · 网易易盾](https://github.com/vsmutok/FuckCaptcha/blob/main/docs/captchas/yidun.md)（英文社区指南：识别信号、难度评级、工具生态；CC0 1.0）
 - 案例：[001](001/) – [012](012/)（每组含 `meta.json` / `answer.txt` / `result.json` / `aux-01.png` / `solved.png` / `process-01-crop.png`）
 - 来源：<https://dun.163.com/trial>；样本版权归网易易盾所有，仅用于研究与教学。

@@ -77,4 +77,5 @@
 - 厂商索引：[docs/qingtongbu.md](../../../docs/qingtongbu.md) · 全量类型：[docs/types.md](../../../docs/types.md) · 方法论：[docs/00-methodology.md](../../../docs/00-methodology.md)
 - 同厂商对照：[angle](../angle/)（有求解器的旋转回正）、[slide](../slide/)（拼图缺口）
 - 跨厂商对照：[银联 rotate](../../cup/rotate/)（同为弱/无求解器）、[天爱 rotate](../../tianai/rotate/)
+- 外部参考：[FuckCaptcha · Slider CAPTCHA](https://github.com/vsmutok/FuckCaptcha/blob/main/docs/captchas/slider.md)（英文社区指南：识别信号、难度评级、工具生态；CC0 1.0）
 - 来源：<http://www.qingtongbu.com/#experience>；样本版权归企讯通所有，仅用于研究与教学。

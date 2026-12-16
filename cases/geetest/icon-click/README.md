@@ -119,5 +119,6 @@ click(order=icons, points=[centroid(regions[assign[i]]) for i in icons])
 - 全量类型：[docs/types.md](../../../docs/types.md) · 方法论：[docs/00-methodology.md](../../../docs/00-methodology.md)
 - 同厂商对照：[slide](../slide/)（masked Sobel + NCC）、[gobang](../gobang/) / [icon-crush](../icon-crush/)（棋盘枚举）
 - 跨站变体：B站登录的 v4 `icon-pixel` 渲染不同，见 [bilibili/icon-click](../../bilibili/icon-click/)
+- 外部参考：[FuckCaptcha · 极验 GeeTest](https://github.com/vsmutok/FuckCaptcha/blob/main/docs/captchas/geetest.md)（英文社区指南：识别信号、难度评级、工具生态；CC0 1.0）
 - 案例：[001](001/) – [012](012/)（每组含 `meta.json`；有结果的含 `answer.txt` / `result.json` / `annotated.png` / `process-*.png`）
 - 来源：<https://www.geetest.com/en/adaptive-captcha-demo>；样本采集于 2026-07-23，版权归极验所有，仅用于研究与教学。

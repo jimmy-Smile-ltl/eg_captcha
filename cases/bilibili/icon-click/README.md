@@ -124,5 +124,6 @@ click(order=template_order, points=centers(assign))
 - 全量类型：[docs/types.md](../../../docs/types.md) · 方法论：[docs/00-methodology.md](../../../docs/00-methodology.md)
 - 同站对照：[text-click](../text-click/)（v3 word 历史样本，已停发）
 - 同产品对照：[geetest/icon-click](../../geetest/icon-click/)（极验官方 demo 图标点选，3 个 48×48 图标、300×200 背景）
+- 外部参考：[FuckCaptcha · 极验 GeeTest](https://github.com/vsmutok/FuckCaptcha/blob/main/docs/captchas/geetest.md)（英文社区指南：识别信号、难度评级、工具生态；CC0 1.0）
 - 案例：[001](001/) – [012](012/)（每组含 `meta.json` / `answer.txt` / `result.json` / `bg.jpg` / `aux-01.png` / `icon0.png` / `icon1.png` / `icon2.png` / `solve.png` / `process-01…06` 过程图）
 - 来源：<https://passport.bilibili.com/login>；采集于 2026-11-21；样本版权归哔哩哔哩/极验所有，仅用于研究与教学。

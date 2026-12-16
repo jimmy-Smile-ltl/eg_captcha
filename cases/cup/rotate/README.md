@@ -103,5 +103,6 @@
 - 全量类型：[docs/types.md](../../../docs/types.md) · 方法论：[docs/00-methodology.md](../../../docs/00-methodology.md)
 - 同厂商对照：[slide](../slide/)（有源求解器）、[click](../click/)（无求解器）、[scene-click](../scene-click/)（VLM 场景点选）
 - 跨厂商对照：[企讯通 angle](../../qingtongbu/angle/)（有双模型对比）、[企讯通 rotate](../../qingtongbu/rotate/)（无求解器）
+- 外部参考：[FuckCaptcha · Slider CAPTCHA](https://github.com/vsmutok/FuckCaptcha/blob/main/docs/captchas/slider.md)（英文社区指南：识别信号、难度评级、工具生态；CC0 1.0）
 - 案例：[001](001/) – [012](012/)（001–006 有 `solved.png`；全部只有 `bg.png` + `meta.json`）
 - 来源：<https://captcha.cup.com.cn/>；样本版权归中国银联所有，仅用于研究与教学。

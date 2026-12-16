@@ -51,6 +51,7 @@
 - **数据缺口**：`accessible-email` 复用了 `press-hold` 入口页，没有任何邮件码图像；该类型目前只能记录「形态确认、未复现」。
 - **证据边界**：截图能证明页面形态，不能证明通过率；不要把 `accuracy=high` 当成已复核的数值。
 - **后续优先**：先补真实浏览器交互记录（含时间线/Cookie）与邮件码界面，再谈效果。
+- **识别信号（借鉴 [FuckCaptcha · HUMAN (PerimeterX)](https://github.com/vsmutok/FuckCaptcha/blob/main/docs/captchas/human.md)，英文，CC0 1.0）**：元素 `#px-captcha` 与「Press & Hold」按钮；Cookie `_px3` / `_pxvid` / `_pxhd` / `_pxde` / `pxcts`；请求域名 `px-cloud.net` / `px-cdn.net`；部分站点要求 `X-PX-Authorization` 请求头；拦截页标题「Access to this page has been denied」。FuckCaptcha 评级 ★★★★★，指出真正决策来自采集浏览器/行为信号的传感器脚本，许多部署全程无感；指南提醒 `_px3` 在失败挑战时也会下发，有 Cookie 不等于已通过。
 
 ## 六、审查与证据
 

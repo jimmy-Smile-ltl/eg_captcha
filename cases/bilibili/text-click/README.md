@@ -106,5 +106,6 @@ click([center(boxes[assign[i]]) for i in order(chars)])
 - 全量类型：[docs/types.md](../../../docs/types.md) · 方法论：[docs/00-methodology.md](../../../docs/00-methodology.md)
 - 同站对照：[icon-click](../icon-click/)（v4 icon-pixel，当前题型）
 - 同产品对照：[geetest/icon-click](../../geetest/icon-click/)（极验官方 demo 图标点选）
+- 外部参考：[FuckCaptcha · 极验 GeeTest](https://github.com/vsmutok/FuckCaptcha/blob/main/docs/captchas/geetest.md)（英文社区指南：识别信号、难度评级、工具生态；CC0 1.0）
 - 案例：[001](001/) – [006](006/)（每组含 `meta.json` / `answer.txt` / `result.json` / `bg.jpg` / `text_prompt.png` / `solve_result.jpg`）
 - 来源：<https://passport.bilibili.com/login>；采集于 2026-07-03；样本版权归哔哩哔哩/极验所有，仅用于研究与教学。

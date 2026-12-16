@@ -46,6 +46,7 @@
 - **不要混淆两条线**：音频是听写，滑动是行为交互；方法、答案格式和失败模式完全不同。
 - **难点**：音频切分/数字混淆、滑动轨迹与风控；源记录没有给出失败样本或参数细节。
 - **后续优先**：给音频补逐组真值，给滑动补真实提交闭环；在两者完成前不做效果宣称。
+- **识别信号（借鉴 [FuckCaptcha · DataDome](https://github.com/vsmutok/FuckCaptcha/blob/main/docs/captchas/datadome.md)，英文，CC0 1.0）**：iframe/脚本来自 `captcha-delivery.com` 或 `js.datadome.co`；响应头 `x-dd-b`、Cookie `datadome`；403 小页面或「Please verify you are a human」/「Press & Hold」文案；挑战请求指向 `geo.captcha-delivery.com`。FuckCaptcha 评级 ★★★★★，称 Press & Hold 为其最常见形态（本库未收录）——CAPTCHA 只是设备指纹、行为、IP 与 TLS 指纹评分后的最后手段；`datadome` Cookie 绑定 IP、User-Agent 与指纹，跨客户端复用会失败，且会话期间可能被重新评估过期。
 
 ## 六、审查与证据
 

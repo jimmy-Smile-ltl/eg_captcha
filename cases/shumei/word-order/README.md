@@ -140,6 +140,7 @@ click(order_of(best.word, best.assign))             # 按词语语序点击
 
 - 厂商索引：[docs/shumei.md](../../../docs/shumei.md)
 - 全量类型：[docs/types.md](../../../docs/types.md) · 方法论：[docs/00-methodology.md](../../../docs/00-methodology.md)
+- 外部参考：[FuckCaptcha · 数美 Shumei](https://github.com/vsmutok/FuckCaptcha/blob/main/docs/captchas/shumei.md)（英文社区指南：识别信号、难度评级、工具生态；CC0 1.0）
 - 案例：[001](001/) – [010](010/)（每组含 `meta.json` + `bg.jpg`；有结果的含 `answer.txt` / `result.json` / `annotated.png`，以及 `detect_stages.png` / `cv_annotated.png` / `cv_glyphs.png` / `ocr_votes.png` / `order_candidates.png` 过程图）
 - 同厂商对照：[text-click](../text-click/)（文字点选）、[icon-click](../icon-click/)（图标点选）、[spatial](../spatial/)（空间推理）、[slide](../slide/)（滑动拼图）
 - 同类对照：[易盾 word-order](../../yidun/word-order/)（同一求解思路的源头实现）

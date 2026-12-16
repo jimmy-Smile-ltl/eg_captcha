@@ -51,6 +51,7 @@
 - **特色**：`audio` 不是普通听写，而是「女声出题 + 男声朗读文章」的双人混音。关键是先用 SepFormer 分出女声，再用 F0 确认角色（女声约 157–250 Hz、男声约 101–114 Hz），最后用三模型 ASR + 原混音复核定两个词。
 - **已暴露的弱点**：音频第二词容易被分离失真带偏（003 的 `I mean it`、008 的 `connect/smart/right`、011 的 `please`），必须回到混音复核；12 组已全部人工复核通过。`grid` 本库只收样本，没有复制逐题结果，`solved.png` 只是源标注截图，不能当 ground truth。
 - **证据边界**：`audio` 的 `evidence` 为 `unverified`，45/46 轮与 61 次提交 45 成功均为源记录；`grid` 的准确率同样是源记录，本库没有逐题答案，不能重算。
+- **识别信号（借鉴 [FuckCaptcha · Amazon WAF CAPTCHA](https://github.com/vsmutok/FuckCaptcha/blob/main/docs/captchas/aws.md)，英文，CC0 1.0）**：请求域名 `*.token.awswaf.com` / `captcha.awswaf.com` / `*.awswaf.com`；Cookie `aws-waf-token`、请求头 `x-aws-waf-token`；脚本名含 `challenge.js` / `captcha.js` / `awswaf`；响应含 `AWSWAF`。FuckCaptcha 把 AWS WAF 的可见 CAPTCHA 与静默 Challenge 分开说明（★★★☆☆），并另列 Amazon 经典文字验证码（`amazon.com/errors/validateCaptcha`、`field-keywords`，★☆☆☆☆）——那是另一产品，本库尚未收录。FuckCaptcha 另记 `aws-waf-token` 绑定客户端上下文，换 IP 或 UA 通常失效。
 
 ## 五、统计口径
 

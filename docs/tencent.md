@@ -56,6 +56,7 @@
 - **空间推理由零 LLM CV 求解**：12 组同一套流水线（颜色分割 + 复合体行切分 + 2D 前视模板定字 + 侧对分 + 几何体模板 + 题面文法）重算，12/12 与人工锁定答案一致、偏差 ≤3px；每组带 `solve.png`（点击点标注）、`answer.txt`、`result.json`（top-5 字形、侧对分、模板得分、候选清单）。**未实机提交**（挑战已过期、单次机会），证据标 `unverified`。已知弱点：侧对弱样本边际薄（007 0.131）、形近字 top-1 混淆（Q→o、X→z、R→k、G→a，靠 top-5 锁锚）、复合体只支持竖直堆叠。
 - **证据边界**：`spatial` 已有 `answer.txt` / `result.json` / `evidence: unverified`；其余类型没有 `answer.txt` / `result.json` / `evidence`，所有 100%、12/12、5/5、3/3 都只能标「源记录」。
 - **典型失败模式**：图标重叠/宽底座切分、边界缺口、行为轨迹校验；前两类在类型页有明确修复记录，轨迹类没有本库数据。
+- **识别信号（借鉴 [FuckCaptcha · Tencent Captcha](https://github.com/vsmutok/FuckCaptcha/blob/main/docs/captchas/tencent.md)，英文，CC0 1.0）**：脚本 `turing.captcha.qcloud.com/TCaptcha.js` 或 `ssl.captcha.qq.com/TCaptcha.js`；全局 `TencentCaptcha(appId, callback)`；请求域名 `turing.captcha.qcloud.com` / `captcha.qq.com`；字段 `aid` / `appid` / `sess` / `ticket` / `randstr`，成功后表单提交 `ticket` + `randstr`。FuckCaptcha 列出滑块拼图、图标点选、一键（无题面行为验证）与无感四种形态，难度 ★★★☆☆；`ticket` 一次性、有时效。
 
 ## 六、来源与版权
 

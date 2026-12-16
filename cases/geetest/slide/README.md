@@ -122,5 +122,6 @@ answer = (best_x, ypos)                    # gap_x, gap_y
 - 厂商索引：[docs/geetest.md](../../../docs/geetest.md)
 - 全量类型：[docs/types.md](../../../docs/types.md) · 方法论：[docs/00-methodology.md](../../../docs/00-methodology.md)
 - 同厂商对照：[icon-click](../icon-click/)（颜色连通 + chamfer）、[gobang](../gobang/) / [icon-crush](../icon-crush/)（棋盘枚举）
+- 外部参考：[FuckCaptcha · 极验 GeeTest](https://github.com/vsmutok/FuckCaptcha/blob/main/docs/captchas/geetest.md) · [Slider CAPTCHA](https://github.com/vsmutok/FuckCaptcha/blob/main/docs/captchas/slider.md)（英文社区指南：识别信号、难度评级、工具生态；CC0 1.0）
 - 案例：[001](001/) – [012](012/)（每组含 `meta.json`；有结果的含 `answer.txt` / `result.json` / `annotated.png` / `solved.png`）
 - 来源：<https://www.geetest.com/en/adaptive-captcha-demo>；样本版权归极验所有，仅用于研究与教学。

@@ -89,5 +89,6 @@
 - 厂商索引：[docs/meituan.md](../../../docs/meituan.md)
 - 全量类型：[docs/types.md](../../../docs/types.md) · 方法论：[docs/00-methodology.md](../../../docs/00-methodology.md)
 - 同厂商对照：[slide-inference](../slide-inference/)（滑动暴露计数）、[icon-click](../icon-click/) / [line-connect](../line-connect/)（背景还原类）、[text](../text/)（低准确率 OCR）
+- 外部参考：[FuckCaptcha · Slider CAPTCHA](https://github.com/vsmutok/FuckCaptcha/blob/main/docs/captchas/slider.md)（英文社区指南：识别信号、难度评级、工具生态；CC0 1.0）
 - 案例：[001](001/) – [012](012/)（每组含 `meta.json` + `bg.jpg` / `aux-01.png` / `solved.png`）
 - 来源：<https://verify.meituan.com/v2>；样本版权归美团所有，仅用于研究与教学。
